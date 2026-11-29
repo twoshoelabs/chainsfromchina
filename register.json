@@ -5617,17 +5617,19 @@
    "chain": "chagee",
    "market": "PH",
    "status": "present",
-   "locations": 21,
+   "locations": 22,
    "first_opened": null,
    "precision": null,
    "confidence": "medium",
-   "reviewed": "2026-10-18",
-   "note": "21 open Philippines outlets per CHAGEE's own store locator (global.chagee.com/ph, Oct 2026) — Metro Manila (Quezon City, Makati, Taguig/BGC, Pasig/Ortigas, Pasay/MOA, Parañaque, San Juan): SM Sta Mesa, Arca South, Gateway, Uptown, Serendra, TriNoMa, Glorietta 4, NU MOA, SM North EDSA, etc. (First-party store locator — useful but not definitive; cross-check against operator-observed.)",
+   "reviewed": "2026-11-29",
+   "note": "22 open Philippines outlets, all Metro Manila: the 21 on CHAGEE's own store locator (global.chagee.com/ph, re-read 29 Nov 2026, unchanged from Oct 2026) plus the first Philippines FLAGSHIP at B8 Bonifacio High Street, Bonifacio Global City, Taguig, which the locator does not yet list. The flagship opened in Nov 2026 (Inside Retail Asia, 13 Nov 2026): interior drawn from traditional Filipino homes and textiles, a mural by Filipino artist Raxenne Maniquiz, an exclusive pastry range, a Philippines-only baro't saya look for the Teadore mascot and the launch of Bo·Ya Mango Jasmine Green. Seen operating on Google as 'CHAGEE - Flagship Bonifacio High Street' (4.4 / 13 reviews, open, closes 11 PM), hand-observed 29 Nov 2026 (owner screenshot). Locator stores span Quezon City, Makati, Taguig/BGC, Pasig/Ortigas, Pasay/MOA, Parañaque, San Juan and Manila: SM Sta Mesa, Arca South, Gateway, Uptown, Serendra, TriNoMa, Glorietta 4, NU MOA, SM North EDSA, etc. (First-party locator: useful but it lags, as the flagship shows.)",
    "sources": [
     "https://www.nasdaq.com/press-release/chagee-releases-2025-year-end-tea-friends-review-global-stores-span-8-countries",
-    "https://global.chagee.com/ph/en/stores"
+    "https://global.chagee.com/ph/en/stores",
+    "https://insideretail.asia/2026/11/13/chagee-opens-manila-flagship-with-filipino-flair/",
+    "Google listing (CHAGEE - Flagship Bonifacio High Street), hand-observed 29 Nov 2026"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "chagee",
@@ -13132,16 +13134,17 @@
    "chain": "liuyishou",
    "market": "CA",
    "status": "present",
-   "locations": 9,
+   "locations": 8,
    "locations_as_of": "2026-11",
    "first_opened": "2014-08",
    "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-11-14",
-   "note": "Official NA site lists 9 Canadian outlets: Vancouver (Robson St downtown), Richmond BC, Burnaby, Edmonton, Ottawa, Montreal, Toronto downtown, Richmond Hill, Scarborough. Entered North America via Richmond BC Aug 2014.",
+   "reviewed": "2026-11-29",
+   "note": "8 open Canadian outlets: Vancouver (Robson St downtown), Richmond BC, Edmonton, Ottawa, Montreal, Toronto downtown, Richmond Hill, Scarborough. The official NA site still lists a ninth, Burnaby (5507 Kingsway; page live with no closure notice when read 29 Nov 2026), but that restaurant has closed for good after about nine years: it had carried a 'Closed for Renovations' notice, a commercial agent has since posted that the unit was sold, and a Korean BBQ restaurant now appears at the address (Noms Magazine, 13 Nov 2026). Brand site lags. Entered North America via Richmond BC Aug 2014.",
    "sources": [
     "https://www.liuyishouna.com/our-story",
-    "https://www.destinationvancouver.com/places-to-eat/liuyishou-hot-pot-burnaby"
+    "https://www.destinationvancouver.com/places-to-eat/liuyishou-hot-pot-burnaby",
+    "https://nomsmagazine.com/liuyishou-burnaby-kingsway-closure/"
    ]
   },
   {
