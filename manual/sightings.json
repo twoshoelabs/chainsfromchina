@@ -204,7 +204,10 @@
      "name": "Honolulu (Pearl City)",
      "address": "1000 Kamehameha Hwy Suite C, Pearl City, HI 96782",
      "confidence": "confirmed",
-     "verified_by": "Yelp (80 reviews) + Pearl Highlands Center tenant page + Uber Eats (27 Sep 2026)"
+     "verified_by": "Google listing 'Cotti Coffee - Pearl Highlands' (4.5 / 20 reviews, coffee shop, located in Pearl Highlands Center, phone (808) 207-3999, posted hours, order pickup and delivery), hand-observed 29 Nov 2026 (owner screenshot). Earlier basis: Yelp (80 reviews) + Pearl Highlands Center tenant page + Uber Eats (27 Sep 2026)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/cotti-pearl-highlands_google_2026-11-29.png",
+     "evidence_sha256": "b5db4c3659b29535eeb7fee03da3e91ab7c97d15902784b1cc21e626a9715aac"
     },
     {
      "name": "Chicago (Loop)",
@@ -2294,9 +2297,12 @@
      "name": "Brooklyn (8th Ave)",
      "address": "6315 8th Ave, Brooklyn, NY 11220",
      "confidence": "confirmed",
-     "verified_by": "Google listing open (Closes 4 AM), 132 reviews (4 Oct 2026)",
+     "verified_by": "Google listing 'ZHENGXIN CHICKEN STEAK 8th Ave' (4.0 / 197 reviews, phone (718) 986-8992, posted hours, order pickup and delivery, storefront photo with 正新鸡排 signage), hand-observed 29 Nov 2026 (owner screenshot). Earlier basis: Google listing open (Closes 4 AM), 132 reviews (4 Oct 2026)",
      "lat": 40.633647,
-     "lon": -74.011383
+     "lon": -74.011383,
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/zhengxin-brooklyn-8th-ave_google_2026-11-29.png",
+     "evidence_sha256": "ae34d60e9e306d7af75affc4e27015615dee74cb454782497783e54f7d3df91a"
     },
     {
      "name": "Brooklyn (86th St)",

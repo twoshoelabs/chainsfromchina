@@ -994,7 +994,7 @@
    "name": "M Stand",
    "name_zh": "M Stand",
    "format": "coffee",
-   "global": "Shanghai specialty-coffee chain (founded 2017); first overseas store in Japan.",
+   "global": "Shanghai specialty-coffee chain (founded 2017); first overseas store in Japan (Kyoto, 2025), then Indonesia (Jakarta, Oct 2026).",
    "operating_model": "company_owned",
    "franchise_available_us": 0,
    "fdd_available": 0,
@@ -4180,15 +4180,18 @@
    "market": "MY",
    "status": "present",
    "locations": 1,
-   "first_opened": "2025-08",
-   "precision": "month",
+   "first_opened": "2025-08-21",
+   "precision": "day",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "First overseas store in Puchong, Selangor ~Aug 2025 (1 open + 4 announced, franchise), part of Mixue's overseas push. 幸运咖 is Mixue's coffee sub-brand.",
+   "reviewed": "2026-11-29",
+   "note": "First overseas store: 43, Jalan Kenari 17c, Bandar Puchong Jaya, 47100 Puchong, Selangor, opened 21 Aug 2025 (KrASIA; EqualOcean reported close to 2,000 cups on opening day). Seen operating on Google as 'Lucky Cup Bandar Puchong Jaya' (4.4 / 460 reviews, open, closes 10 PM), hand-observed 29 Nov 2026 (owner screenshot). The count of 1 is a verified floor, not a current total: four more franchised outlets were announced in Aug 2025 (near UTAR, Kota Damansara and Jalan Tun Perak), and the 1 Utama mall directory carries a Lucky Cup listing (lot G626), none of them checked. All Malaysian stores run under a franchise model. 幸运咖 is Mixue's coffee sub-brand, not Luckin.",
    "sources": [
-    "https://equalocean.com/news/2025082621640"
+    "https://equalocean.com/news/2025082621640",
+    "https://equalocean.com/news/2025082621640-lucky-cup-opens-first-overseas-store-selangor-malaysia",
+    "https://kr-asia.com/pulses/156848",
+    "Google listing (Lucky Cup Bandar Puchong Jaya), hand-observed 29 Nov 2026"
    ],
-   "locations_as_of": "2025-08"
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "yujianxiaomian",
@@ -5259,6 +5262,22 @@
    "sources": [
     "https://www.waug.com/en/magazines/1521",
     "https://tabelog.com/en/kyoto/A2601/A260301/26043410/"
+   ],
+   "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "mstand",
+   "market": "ID",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2026-10",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-29",
+   "note": "First Indonesia store, in Pantai Indah Kapuk (PIK), North Jakarta: Jl. Pantai Indah Kapuk Pantai Maju No. A2, Kamal Muara, Penjaringan, Jakarta 14470, a standalone building by Chinatown PIK. The brand's own Instagram (mstand.official, 25 Sep 2026) announced 'M Stand Indonesia's First Store' for October 2026; the opening month is taken from that announcement, the exact day not confirmed. Seen operating on Google as 'M Stand PIK Jakarta' (4.5 / 166 reviews, open, closes 10 PM), hand-observed 29 Nov 2026 (owner screenshots). Second overseas market after Japan.",
+   "sources": [
+    "M Stand official Instagram (mstand.official), post of 25 Sep 2026",
+    "Google listing (M Stand PIK Jakarta), hand-observed 29 Nov 2026"
    ],
    "locations_as_of": "2026-11"
   },
