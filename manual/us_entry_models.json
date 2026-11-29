@@ -15,9 +15,9 @@
   "",
   "confidence = high (explicit first-party/FDD/press evidence), medium (strong inference), low.",
   "`operators` = US ventures that run one or more China brands; importer_group ones are the headline.",
-  "Only chains with US outlets are classified. as_of 2026-11-13."
+  "Only chains with US outlets are classified. as_of 2026-11-29."
  ],
- "as_of": "2026-11-13",
+ "as_of": "2026-11-29",
  "operators": {
   "chubby_group": {
    "name": "Chubby Group",
@@ -524,6 +524,46 @@
    "model": "unknown",
    "confidence": "low",
    "basis": "US sites (fenghotpotus.com, fenghotpot.com) name no legal entity and carry a franchise page; Taiwan was entered through a local agent. US operator not identified."
+  },
+  "singchoikee": {
+   "model": "us_franchise",
+   "confidence": "high",
+   "basis": "US franchisor Sing Choi Kee Franchise Inc. with a 2024 FDD (US$30K fee, 7% royalty); the Fujian operator runs an explicit 'Sing Choi Kee America' program pitched to franchise and EB-5 investors."
+  },
+  "vivaia": {
+   "model": "direct_subsidiary",
+   "confidence": "high",
+   "basis": "Brand-run stores: Retail Dive called SoHo (Apr 2025) its first wholly owned store, and the later US stores (Roosevelt Field, Garden State Plaza, Valley Fair, Florida Mall) are announced as its own openings. Department-store concessions and wholesale are excluded. 'DTC-to-US-physical' Brand Flagship (no China B&M)."
+  },
+  "olight": {
+   "model": "direct_subsidiary",
+   "confidence": "medium",
+   "basis": "Olight's own releases present the Fashion Show Las Vegas 'flashlight experience store' (Sep 2024) as the company's first store and a pilot for more (CMO, Vegas Inc); the legal ownership is not stated. Other US sales run through resellers, not counted. Brand Flagship."
+  },
+  "tongrentang": {
+   "model": "direct_subsidiary",
+   "confidence": "medium",
+   "basis": "US stores opened by Beijing Tong Ren Tang itself (New York and San Francisco, 2016, China Daily) and sit under its Hong Kong-listed overseas arm (HKEX 3613), with a US corporate office in Manhattan. Whether each US unit is wholly owned or a joint venture with a local partner is not confirmed."
+  },
+  "smfk": {
+   "model": "authorized_partner",
+   "confidence": "low",
+   "basis": "World Journal's report on the Beverly Hills flagship quotes a US partner on the brand's US push (seen in a search summary; article not read in full). In China the brand runs its ~50 boutiques directly, and its own locator lists only Century City. Partner's identity and terms not established."
+  },
+  "balabala": {
+   "model": "unknown",
+   "confidence": "low",
+   "basis": "One US store (Stoneridge, Pleasanton CA) with its own @balabala_california account. Semir's European entry used a local partner that runs store operations while the brand keeps product and marketing, and Balabala's own 2025 review speaks of overseas partners, so a partner-run store is likely but the US operator is not identified."
+  },
+  "chanbaimei": {
+   "model": "unknown",
+   "confidence": "low",
+   "basis": "Flushing head store plus mall counters in five states. No US franchise filing, franchise page or named operator found; could be a single US operator or early franchising."
+  },
+  "taning": {
+   "model": "unknown",
+   "confidence": "low",
+   "basis": "A franchise brand at home and in other markets (franchise recruiting seen in New Zealand). Three US stores (Flushing, Brooklyn, Sunnyvale); an Instagram account named for the US East suggests a regional operator, but no operator or US franchise program is confirmed."
   }
  }
 }
