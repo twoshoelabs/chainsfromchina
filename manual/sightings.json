@@ -3346,9 +3346,9 @@
   {
    "chain": "huaxiaoxiao",
    "supplied_on": "2026-10-14",
-   "reviewed": "2026-10-14",
+   "reviewed": "2026-11-29",
    "source": "Google Business 'Hwa ShooShoo Xinjiang Fried Rice Noodles' (Tangram, Flushing); brand material (Zhihu/Baidu Baike) documenting the NY store as 花小小's overseas-first store (Feb 2025).",
-   "scope": "Hwa ShooShoo's (花小小 新疆炒米粉) sole confirmed US outlet — Flushing, NY (Tangram food court). 花小小 is a China-origin Xinjiang fried-rice-noodle fast-casual chain (~3,500–4,000+ stores; HQ Beijing, 四有青年餐创集团). The Flushing store is the brand's documented overseas-first store (Feb 2025) and carries the genuine brand identity (red plum-blossom chef-girl seal + HWA SHOOSHOO / 新疆炒米粉); confirmed OPERATING. US scale beyond this one store not yet independently confirmed.",
+   "scope": "Hwa ShooShoo's (花小小 新疆炒米粉) three US outlets. 花小小 is a China-origin Xinjiang fried-rice-noodle fast-casual chain (~3,500–4,000+ stores; HQ Beijing, 四有青年餐创集团). (1) Flushing, NY (Tangram food court): its own storefront, the brand's documented overseas-first store (Feb 2025), carrying the genuine brand identity (red plum-blossom chef-girl seal + HWA SHOOSHOO / 新疆炒米粉). (2) Irvine, CA and (3) Koreatown Los Angeles, CA: an ODDITY, counted by the owner's decision of 29 Nov 2026. In both, Hwa Shoo Shoo trades as a second brand from another China-origin chain's unit (Ten Seconds in Irvine, same address and phone; Fish With You in Koreatown, takeout and delivery only, described by a diner as a ghost kitchen), with its own listings and ordering pages but no storefront of its own. Each host outlet is also counted under its own chain, so these two units carry two counted brands each. Eater LA calls Irvine the first US location and Koreatown the second, which overlooks Flushing.",
    "locations": [
     {
      "name": "Flushing (Tangram food court)",
@@ -3357,6 +3357,36 @@
      "verified_by": "Google Business 'Hwa ShooShoo Xinjiang Fried Rice Noodles' operating (4.6 / 134 reviews), located in Tangram; brand's own content reports it as 花小小's overseas-first store (Feb 2025); storefront signage matches the genuine brand identity (14 Oct 2026)",
      "lat": 40.7601185,
      "lon": -73.8348018
+    },
+    {
+     "name": "Los Angeles (Koreatown, inside Fish With You; takeout and delivery only)",
+     "address": "3470 W 6th St Ste 5, Los Angeles, CA 90020",
+     "lat": 34.06353,
+     "lon": -118.297185,
+     "confidence": "confirmed",
+     "verified_by": "Eater LA's openings map (updated 23 Nov 2026) reports Hwa Shoo Shoo opened in Koreatown in late 2026, operating inside Fish With You as takeout and delivery only; a Grubhub listing 'Hua Xiaoxiao Xinjiang Fried Rice Noodles Koreatown' exists at this address; and a diner's Instagram post of 20 Nov 2026 describes ordering from it and calls it a ghost kitchen inside Fish With You's Koreatown location (owner screenshot, 29 Nov 2026). Same unit as the counted Fish With You outlet. COUNTED by the owner's decision of 29 Nov 2026, with the oddity noted: this is a second brand trading from another China-origin chain's unit, not a standalone storefront.",
+     "coord_src": "US Census geocoder",
+     "sources": [
+      "https://la.eater.com/maps/all-the-new-restaurant-openings-to-know-in-los-angeles"
+     ],
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/huaxiaoxiao-koreatown_instagram-post_2026-11-29.webp",
+     "evidence_sha256": "fb4da4c383221f6d2b80a34f17804e56e9163d5737e89e149fe5fb7292596e82"
+    },
+    {
+     "name": "Irvine (Campus Plaza, inside Ten Seconds; co-located)",
+     "address": "4535 Campus Dr, Irvine, CA 92612",
+     "lat": 33.648703,
+     "lon": -117.831535,
+     "confidence": "confirmed",
+     "verified_by": "Google lists '花小小新疆炒米粉' (5.0 / 5 reviews, order pickup and delivery, menu site hwashooshooxinjiangfriedricenoodles.com) at the same address and the same phone, (949) 527-1009, as the counted Ten Seconds Yunnan Rice Noodles (4.7 / 210 reviews, Campus Plaza), hand-observed 29 Nov 2026 (owner screenshots). The storefront photo shows Ten Seconds signage only. Two China-origin brands trading from one unit. Its own site (hwashooshooxinjiangfriedricenoodles.com, read 29 Nov 2026) is a single-location online-ordering page for Irvine only: same address and phone, hours labelled 'Takeout', pickup and delivery; it names no other US location and does not mention Ten Seconds. COUNTED by the owner's decision of 29 Nov 2026, with the oddity noted: this is a second brand trading from another China-origin chain's unit, not a standalone storefront.",
+     "coord_src": "US Census geocoder",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/huaxiaoxiao-irvine-4535-campus-dr_google_2026-11-29.webp",
+     "evidence_sha256": "deadcf1103559ca2d57146d25649be3320cea487cf7c22e8b31e19de0929ac06",
+     "sources": [
+      "https://www.hwashooshooxinjiangfriedricenoodles.com/"
+     ]
     }
    ]
   },
