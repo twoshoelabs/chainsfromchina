@@ -17,9 +17,15 @@
   "LEGACY (`sweeps`): the earlier method captured only tenants a mall TAGGED 'New' / 'Coming Soon' on the sweep date.",
   "It has no defined time frame (each mall decides how long a store stays tagged), so it is no longer the headline; it is",
   "published as `tagged`, dated, only until the first snapshot comparison exists. 'complete': true = the sweep captured",
-  "the mall's full tagged set."
+  "the mall's full tagged set.",
+  "",
+  "PUBLISH GATE (owner, 29 Nov 2026): `publish` is false, so export writes only a {\"published\": false} stub to",
+  "map/data/mall_openings.json and the homepage section stays hidden. Collection is unaffected: the monthly snapshots",
+  "keep running and `python -m chain_atlas mall-openings` still reports internally. Set `publish` to true once the",
+  "comparisons carry meaningful data (owner's estimate: around April 2027)."
  ],
  "as_of": "2026-11-22",
+ "publish": false,
  "universe_label": "25 of the top US malls",
  "malls": [
   {

@@ -888,12 +888,14 @@ function animateGrandTotal(outlets, prevTotal){
     '<figcaption><b>' + s.chain + '</b>, ' + s.city + '<br><span class="meta">' + sCredit(s) + '</span></figcaption></figure>').join('');
 })();
 </script>
-<!-- China-origin share of new mall openings (self-contained; data/mall_openings.json) -->
+<!-- China-origin share of new mall openings (self-contained; data/mall_openings.json).
+     Held back since 29 Nov 2026: export writes a {"published": false} stub until `publish` is set true
+     in manual/mall_openings.json, and this script then leaves the section hidden. -->
 <script>
 (async function () {
   const DATAV = window.CFC_DATA_V || '';
   let m; try { m = await fetch('data/mall_openings.json' + DATAV).then(r => r.json()); } catch (e) { return; }
-  if (!m || m.method !== 'snapshot' || !m.malls_baselined) return;
+  if (!m || m.published === false || m.method !== 'snapshot' || !m.malls_baselined) return;
   const sec = document.getElementById('mallopen');
   const head = document.getElementById('mo-head');
   const foot = document.getElementById('mo-foot');

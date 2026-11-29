@@ -109,6 +109,12 @@ def export(out_dir: Path) -> str:
     is carried alongside as `tagged`, clearly dated, until the first comparison exists."""
     from . import mall_snapshots
     doc = load()
+    # Publish gate: until the owner sets `publish` true in manual/mall_openings.json, the public file
+    # is a stub and the homepage section stays hidden. Snapshots and the internal report carry on.
+    if not doc.get("publish", False):
+        (out_dir / "mall_openings.json").write_text(
+            json.dumps({"published": False}, ensure_ascii=False, indent=1), encoding="utf-8")
+        return "mall_openings: held back (publish is false in manual/mall_openings.json), stub written"
     m = mall_snapshots.compare(doc)
     m["tagged"] = compute(doc)
     (out_dir / "mall_openings.json").write_text(
