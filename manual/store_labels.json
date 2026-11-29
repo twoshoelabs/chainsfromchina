@@ -1,0 +1,19 @@
+{
+ "_readme": [
+  "Hand-kept labels for individual census stores whose format is worth naming on the map,",
+  "e.g. a MINISO LAND. A label is display only: the store stays an ordinary outlet of its chain",
+  "in every count and total.",
+  "Keyed by chain id, then by the store's code in the census (stores.store_code). Each entry needs",
+  "label, where, source and as_of. The export warns when a key no longer matches an open store."
+ ],
+ "labels": {
+  "miniso": {
+   "USHV:columbus": {
+    "label": "Land",
+    "where": "Easton Town Center, Columbus, OH",
+    "source": "Easton Town Center tenant page 'MINISO Land' (175 Easton Town Center, Station Building, Level 1) and the mall's shopping directory, owner screenshots 29 Nov 2026; MINISO Q3 2026 earnings call (17 Nov 2026): first US MINISO LAND, Columbus, Ohio.",
+    "as_of": "2026-11-29"
+   }
+  }
+ }
+}

@@ -915,7 +915,7 @@ async function drawMap(feats, sector, id, name) {
       const addr = p.address ? `${esc(p.address)}<br>` : '';
       new maplibregl.Popup({ closeButton: false }).setLngLat(e.features[0].geometry.coordinates)
         .setHTML(`<div style="display:flex;gap:.55rem;align-items:center">${chip}<div>` +
-                 `<b>${esc(p.name)}</b><br>${addr}${esc([p.city, p.state].filter(Boolean).join(', '))}` +
+                 `<b>${esc(p.label ? p.name + ' ' + p.label : p.name)}</b><br>${addr}${esc([p.city, p.state].filter(Boolean).join(', '))}` +
                  `<br><span style="color:#666">${st}</span></div></div>`)
         .addTo(map);
     });

@@ -15,6 +15,8 @@ Each feature is a Point with:
   confidence  for sightings: 'confirmed' | 'uncertain'
   address     the street line (e.g. '174 Smith St'), when known
   city, state
+  label       only on a store named in manual/store_labels.json (e.g. 'Land' for a MINISO LAND):
+              a display tag for the pin, never a separate chain or count
 Counts are never baked in here; the map derives cluster counts from the features themselves.
 """
 import json
@@ -23,6 +25,28 @@ from pathlib import Path
 
 from . import register, sightings
 from .centers import _brand_meta
+
+
+LABELS_PATH = Path(__file__).resolve().parent.parent / "manual" / "store_labels.json"
+
+
+def store_labels(path: Path | None = None) -> dict:
+    """
+    name:      store_labels
+    purpose:   The hand-kept per-store display labels: {(chain_id, store_code): 'Land'}.
+    arguments: path — override for tests.
+    returns:   dict; empty when the file is absent.
+    effects:   Reads manual/store_labels.json.
+    other:     Display only. A labeled store keeps its chain, kind and status, so it is counted
+               exactly as before; the map just shows the label after the brand name.
+    """
+    p = path or LABELS_PATH
+    if not p.exists():
+        return {}
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    return {(chain, code): (e.get("label") or "").strip()
+            for chain, rows in (doc.get("labels") or {}).items()
+            for code, e in rows.items() if (e.get("label") or "").strip()}
 
 
 def _feature(lon, lat, props):
@@ -88,8 +112,10 @@ def build(con, d: dict | None = None) -> dict:
     d = d if d is not None else register.load()
     meta = _brand_meta(d)
     feats = []
+    labels = store_labels()
+    labeled = set()
     for r in con.execute(
-        "SELECT chain_id, name, lat, lon, addr_norm, addr_raw, city, state, zip, status FROM stores "
+        "SELECT chain_id, name, lat, lon, addr_norm, addr_raw, city, state, zip, status, store_code FROM stores "
         "WHERE country='US' AND lat IS NOT NULL AND status IN ('active','pre_opening') "
         # Unstaffed machines are not storefronts: kept in the data (stores.json), but off the map
         # and out of every count. POP MART ROBO SHOPs are the case this exists for.
@@ -108,6 +134,12 @@ def build(con, d: dict | None = None) -> dict:
             "address": _street(r["addr_raw"] or r["addr_norm"], r["city"], r["state"], r["zip"]),
             "city": r["city"], "state": r["state"],
         }))
+        lab = labels.get((r["chain_id"], r["store_code"]))
+        if lab:                                 # the key exists only on labeled stores
+            feats[-1]["properties"]["label"] = lab
+            labeled.add((r["chain_id"], r["store_code"]))
+    for chain, code in sorted(set(labels) - labeled):
+        print(f"WARNING: store label {chain}/{code} matches no open or announced store on the map")
     from .mapdata import census_points, census_covers
     cpts = census_points(con)
     for s in sightings.geocoded(cache_only=True):

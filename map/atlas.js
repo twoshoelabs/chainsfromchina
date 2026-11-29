@@ -603,7 +603,7 @@ async function init() {
       new maplibregl.Popup({ closeButton: false })
         .setLngLat(e.features[0].geometry.coordinates)
         .setHTML(`<div style="display:flex;gap:.55rem;align-items:center">${logo}<div>` +
-                 `<b>${esc(p.name)}</b><br>${addr}${cityState}` +
+                 `<b>${esc(pinTitle(p))}</b><br>${addr}${cityState}` +
                  `<br><span style="color:#666">${sec} · ${state}</span></div></div>`)
         .addTo(map);
     });
@@ -646,6 +646,10 @@ function nearestCenter(lng, lat) {
   return best;
 }
 
+// A store's display title: the brand name, plus its format label when it has one (a MINISO LAND
+// reads "MINISO Land"). The label is display only; counts and filters still go by p.chain.
+function pinTitle(p) { return p.label ? `${p.name} ${p.label}` : p.name; }
+
 function openPlacePanel(coords, leaves) {
   const el = document.getElementById('place-panel');
   if (!el || !leaves || !leaves.length) return;
@@ -664,7 +668,7 @@ function openPlacePanel(coords, leaves) {
     const st = p.status === 'coming_soon' ? t('map.pp.soon','coming soon') : t('map.pp.open','open');
     return `<a class="pp-row" href="chain/${esc(p.chain)}/">` +
       `<span class="ring${sq}" style="border-color:${SECTOR[p.sector] || OTHER}"></span>` +
-      `<span>${esc(p.name)}</span><span class="st">${st}</span></a>`;
+      `<span>${esc(pinTitle(p))}</span><span class="st">${st}</span></a>`;
   }).join('');
   // Nearby named clusters, by rough distance, so a reader can hop between centers.
   const near = CO_TENANCY
