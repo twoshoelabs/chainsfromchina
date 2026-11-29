@@ -56,6 +56,13 @@
    "lat": 28.468446,
    "lon": -81.63319,
    "note": "Hamlin / Horizon West (Winter Garden FL); Census has no match for Shoreside Way and OSM no house number, so anchored to the Hamlin Town Center development. Approximate. 5 Oct 2026."
+  },
+  {
+   "chain": "mollytea",
+   "address": "860 Festival St, Rockville, MD 20852",
+   "lat": 39.063187,
+   "lon": -77.124188,
+   "note": "Twinbrook Quarter (Rockville MD); Festival St is a new street and Census has no match for it. The point is the project's own on-site one (visit of 4 Nov 2026, Google Maps plus code 3V7G+78 decoded, as filed on the hand-verified row in sightings.json); the brand feed's published point for this row (39.06328, -77.12414) agrees to about 10 m. 29 Nov 2026."
   }
  ]
 }
