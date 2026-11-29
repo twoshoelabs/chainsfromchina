@@ -94,6 +94,18 @@ KNOWN_MISSING = [
         flags={"source": "Google Maps 'POP MART' Westfield Montgomery (Store, 5.0*, staffed, recent "
                           "reviews); API mis-tags as roboshop. Re-verified 2026-11-22",
                "manual_supplement": True}),
+    # Lehigh Valley Mall: the API lists only a "ROBO SHOP Lehigh Valley Mall" row (type 2) here, but
+    # a staffed store is open in the former Sugar Bear space on the first level. Confirmed open
+    # 2026-11-29: the mall's Facebook post "POP MART now open at Lehigh Valley Mall" and WFMZ's
+    # report of the brand's first Lehigh Valley store, both with photos of the open storefront
+    # (owner screenshots, filed), plus the mall directory listing; the owner states it is open.
+    StoreRecord(
+        store_code="manual-lehigh-valley-mall", name="POP MART",
+        addr_raw="250 Lehigh Valley Mall, Whitehall, PA 18052", city="Whitehall", state="PA",
+        zip="18052", lat=40.631184, lon=-75.47992, trading=True, format="standard",
+        flags={"source": "Lehigh Valley Mall Facebook post 'POP MART now open' + WFMZ report with "
+                          "storefront photos; owner-confirmed open 2026-11-29. API lists only a "
+                          "roboshop at this mall", "manual_supplement": True}),
 ]
 
 
