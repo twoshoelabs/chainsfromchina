@@ -1,0 +1,38 @@
+{
+ "_readme": [
+  "THE NEWS LEDGER (public half). Dated reports about the tracked chains and about this project. Three streams:",
+  "  chain    news about one chain that is NOT a new-outlet announcement (offerings, collaborations, themed stores, promotions, brand moves at its US stores). Public by default.",
+  "  filing   quarterly / interim / annual reports, results releases and earnings calls (English or Chinese) insofar as they mention the US; `us` is our summary of what the document says about US presence, plans and operations. ALWAYS tier 'pro'.",
+  "  mention  news stories that quote or reference chainsfromchina.com. Public by default.",
+  "",
+  "THIS FILE HOLDS PUBLIC-TIER ITEMS ONLY. It is committed to a public repository. Pro-tier items (every filing, and chain items kept as intelligence) live in the git-ignored pro/news.json; `news.load()` merges the two and `news.save()` files each item by tier. `news validate` fails if a Pro item is found here.",
+  "Stored: citation metadata plus OUR OWN summary (`summary`, optional `summary_zh` for the /zh/ site). Never article text (copyright); a short attributed `quote` (15 words at most) is optional.",
+  "Gate: tier ('public' | 'pro') and status ('published' | 'held' | 'rejected'). Only public + published items are written to map/data/news.json. Anything a routine finds, or the owner has not yet approved, is 'held'.",
+  "A public chain item must be about the chain's US business (us_relevant true); news about a tracked chain elsewhere is kept as tier 'pro' context.",
+  "Rules and field lists: chain_atlas/news.py. Check with `python -m chain_atlas news validate`; list with `python -m chain_atlas news [--chain X] [--stream S] [--held]`; approve with `news publish <id>`. Spec: docs/news_spec.md."
+ ],
+ "as_of": "2026-11-29",
+ "items": [
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
+   "chains": [
+    "miniso"
+   ],
+   "date": "2026-10-21",
+   "lang": "en",
+   "publisher": "Chain Store Age",
+   "author": "Zachary Russell",
+   "title": "First Look: Miniso Land debuts in U.S. — here's where",
+   "url": "https://chainstoreage.com/first-look-miniso-land-debuts-us-heres-where",
+   "topic": "theme",
+   "us_relevant": true,
+   "summary": "MINISO brought its large character-led MINISO LAND format to the US on 17 Oct 2026, at Easton Town Center in Columbus, Ohio. The store runs to about 15,000 sq ft and more than 5,500 products, over 60% of them licensed-character lines, with dedicated Hello Kitty and Disney zones.",
+   "summary_zh": "名创优品于2026年10月17日在俄亥俄州哥伦布市 Easton Town Center 开出美国首家 MINISO LAND 大店，面积约1.5万平方英尺，商品超过5,500款，其中IP商品占六成以上，并设有 Hello Kitty 与迪士尼主题专区。",
+   "note": "Approved public by the owner 29 Nov 2026: a format first counts as chain news, not as a plain opening.",
+   "added": "2026-11-29",
+   "id": "news_1d00bed0dc70"
+  }
+ ]
+}

@@ -19,7 +19,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import dossier
+from . import dossier, news
 
 TIERS = ("public", "observer", "pro", "intelligence")
 _RANK = {t: i for i, t in enumerate(TIERS)}
@@ -80,6 +80,9 @@ def _brand_slice(con, brand: str, tier: str) -> dict:
     out["worldwide_total"] = ({"n": home.get("total"), "as_of": home.get("as_of"),
                                "unverified": home.get("confidence") != "high"}
                               if home.get("total") is not None else None)
+    # News: public items only below Pro. select() reduces each item to that tier's allowlisted
+    # fields, so a Pro summary (a filing's US read-out) cannot ride along at a lower tier.
+    out["news"] = news.select(tier="public", chain=brand)
     if rank == _RANK["public"]:
         return out
 
@@ -95,6 +98,7 @@ def _brand_slice(con, brand: str, tier: str) -> dict:
     out["structure"] = d["structure"]
     out["narrative"] = d["narrative"]
     out["locator"] = _locator_map().get(brand)   # data-quality: how stale the brand's own locator is
+    out["news"] = news.select(tier="pro", chain=brand)   # + filings' US read-outs and Pro-held items
     if rank == _RANK["pro"]:
         return out
 

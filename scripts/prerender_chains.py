@@ -119,6 +119,9 @@ def summary_for(m, comp, outlets, soon, has_robos):
     return " ".join(sents).strip()
 
 
+_PROFILE = re.compile(r'<div id="profile">\s*<p class="loading"[^>]*>[^<]*</p>\s*</div>')
+
+
 def transform(template, cid, title, desc, canon, body):
     """Produce the per-chain HTML from the stamped chain.html template."""
     h = template
@@ -140,8 +143,12 @@ def transform(template, cid, title, desc, canon, body):
     h = re.sub(r'(<meta name="twitter:title" content=")[^"]*(">)', lambda mm: mm.group(1) + a(title) + mm.group(2), h, count=1)
     h = re.sub(r'(<meta name="twitter:description" content=")[^"]*(">)', lambda mm: mm.group(1) + a(desc) + mm.group(2), h, count=1)
     # 4. Static, crawlable body (JS overwrites #profile on hydration, so users get the full page).
-    h = h.replace('<div id="profile"><p class="loading">Loading…</p></div>',
-                  '<div id="profile">' + body + '</div>', 1)
+    # (Matched by pattern, not by exact text: the placeholder gained a data-i18n attribute once, the
+    # exact-string replace stopped matching, and every chain page shipped with an empty static body.)
+    h, hits = _PROFILE.subn(lambda _m: '<div id="profile">' + body + '</div>', h, count=1)
+    if not hits:
+        raise SystemExit("prerender_chains: #profile placeholder not found in chain.html; "
+                         "the static body would be dropped")
     return h
 
 
@@ -162,6 +169,27 @@ def main():
                         .replace('"inLanguage":"en-US"', '"inLanguage":"zh-CN"'))
     sj = json.loads((out_dir / "data" / "stores.json").read_text(encoding="utf-8"))
     gj = json.loads((out_dir / "data" / "stores.geojson").read_text(encoding="utf-8"))
+    # Chain news (approved public items only). Optional: the page's "In the news" section is built in
+    # JS, so the citations are also baked into the static body for a non-rendering crawler.
+    news_by = {}
+    try:
+        for it in json.loads((out_dir / "data" / "news.json").read_text(encoding="utf-8")).get("items", []):
+            if it.get("stream") == "chain" and it.get("title"):
+                for c in it.get("chains") or []:
+                    news_by.setdefault(c, []).append(it)
+    except (OSError, ValueError):
+        pass
+
+    def news_lines(cid, label, zh_side):
+        out = []
+        for it in sorted(news_by.get(cid, []), key=lambda x: str(x.get("date")), reverse=True)[:5]:
+            head = (f'<a href="{a(it["url"])}" rel="noopener">{t(it["title"])}</a>' if it.get("url")
+                    else t(it["title"]))
+            src = ", ".join(x for x in (it.get("publisher"), it.get("date")) if x)
+            text = (it.get("summary_zh") if zh_side else None) or it.get("summary") or ""
+            out.append(f'<p>{label}{head} ({t(src)}). {t(text)}</p>')
+        return out
+
     meta = sj.get("meta", {})
     collected = meta.get("chains", {}) or {}
     blocked = {b["chain_id"]: b for b in meta.get("blocked", []) if b.get("chain_id")}
@@ -236,6 +264,7 @@ def main():
             parts.append(f'<p>Open in the US: {t("; ".join(shown))}{t(more)}.</p>')
         if states:
             parts.append(f'<p>US states with {t(name)} outlets: {t(", ".join(states))}.</p>')
+        parts += news_lines(cid, "In the news: ", False)
         parts.append('<p><a href="/">Open the full US map →</a> · <a href="/intro.html">All chains →</a></p>')
         page = transform(template, cid, title, desc, canon, "".join(parts))
         page = page.replace('<link rel="canonical"', _alts(canon, zh_canon) + '<link rel="canonical"', 1)
@@ -262,6 +291,7 @@ def main():
             if state_codes:
                 st_zh = [cat.get("state." + c, STATE_NAMES.get(c, c)) for c in state_codes]
                 zparts.append(f'<p>已开门店所在州：{t("、".join(st_zh))}。</p>')
+            zparts += news_lines(cid, "相关报道：", True)
             zparts.append('<p><a href="/zh/">打开美国全图 →</a> · <a href="/zh/intro.html">全部品牌 →</a></p>')
             zdesc = (zcs + "。") if zcs else f"{nm_zh}：我们在美国追踪的中国品牌，含美国门店与海外分布。"
             zpage = transform(zh_tpl, cid, ztitle, zdesc, zh_canon, "".join(zparts))

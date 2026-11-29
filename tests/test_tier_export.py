@@ -57,7 +57,7 @@ def main():
     intel = T.export(con, "intelligence", brands=[BRAND])["brands"][BRAND]
 
     # --- field allowlist per tier ---
-    check("public keys", set(pub), {"brand", "name", "name_zh", "presence", "worldwide_total"})
+    check("public keys", set(pub), {"brand", "name", "name_zh", "presence", "worldwide_total", "news"})
     check("observer adds abroad (not economics)", set(obs) - set(pub), {"abroad"})
     check("pro adds the analytics layers", {"scale", "economics", "structure", "narrative"} <= set(pro), True)
     check("intelligence adds the dossier report", "dossier_markdown" in intel, True)

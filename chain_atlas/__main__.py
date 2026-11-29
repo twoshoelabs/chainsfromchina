@@ -153,6 +153,8 @@ def main(argv=None):
         print(geojson.export(con, out), "-> stores.geojson")
         print(demographics.export(out), "-> demographics.json")
         print(mall_openings.export(out), "-> mall_openings.json")
+        from . import news
+        print(news.export(out), "-> news.json")        # public + published items only
         return 0
 
     if cmd == "demographics":
@@ -389,6 +391,32 @@ def main(argv=None):
                 print("  " + e)
             return 2
         dossiers.report()
+        return 0
+
+    if cmd == "news":
+        from . import news
+        errs = news.validate()
+        if errs:
+            print("news.json invalid:")
+            for e in errs:
+                print("  " + e)
+            return 2
+        if len(argv) > 1 and argv[1] == "validate":
+            print(f"news.json ok — {len(news.load().get('items', []))} item(s)")
+            return 0
+        verbs = {"publish": "published", "hold": "held", "reject": "rejected"}
+        if len(argv) > 1 and argv[1] in verbs:               # the approval gate: news publish <id>
+            if len(argv) < 3:
+                print(f"usage: news {argv[1]} <id>")
+                return 2
+            try:
+                it = news.set_status(argv[2], verbs[argv[1]])
+            except ValueError as e:
+                print(e)
+                return 2
+            print(f"{it['id']} -> {it['status']} ({it['tier']}): {it['title']}")
+            return 0
+        news.report(chain=opt("--chain"), stream=opt("--stream"), held_only=("--held" in argv))
         return 0
 
     if cmd == "entry-models":

@@ -40,6 +40,11 @@
   .method-sec h2 { font: 700 20px/1.15 var(--serif); margin: 0 0 8px; }
   .method-sec p { font: 400 15.5px/1.6 var(--serif); color: var(--ink-2); margin: 0 0 12px; }
   .method-sec p .zh { font-family: var(--hans); }
+  .presslist { list-style: none; margin: 0 0 12px; padding: 0; }
+  .presslist li { padding: 10px 0; border-top: 1px solid var(--rule, #D7DAD5); font: 400 15.5px/1.5 var(--serif); }
+  .presslist .pmeta { display: block; font: 600 11px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 3px; }
+  .presslist a { font-weight: 700; }
+  .presslist .psum { display: block; color: var(--ink-2); margin-top: 3px; }
   .legendrow { display: flex; flex-wrap: wrap; gap: 14px 22px; margin: 2px 0 14px; }
   .legendrow .k { display: inline-flex; align-items: center; gap: 7px; font: 500 13.5px var(--sans); color: var(--ink-2); }
   .legendrow .m { width: 15px; height: 15px; border: 2px solid var(--ink); flex: none; box-sizing: border-box; }
@@ -121,10 +126,39 @@
       <p data-i18n="method.s9.p">Chains From China is a project of Twoshoe Labs LLC. Corrections, additions and a store we&rsquo;ve missed are welcome &mdash; <a href="contribute.html">submit info</a> or write to <a href="mailto:info@twoshoelabs.com">info@twoshoelabs.com</a>.</p>
     </section>
 
+    <!-- Stories that quote or cite this site (news ledger, stream "mention"). Stays hidden until
+         there is at least one approved item in data/news.json. -->
+    <section class="method-sec" id="press" hidden>
+      <h2 data-i18n="method.press.h">In the press</h2>
+      <p data-i18n="method.press.p">Reporting that has quoted or cited Chains From China. For press questions, write to <a href="mailto:info@twoshoelabs.com">info@twoshoelabs.com</a>.</p>
+      <ul class="presslist" id="presslist"></ul>
+    </section>
+
   </main>
 </div>
 
 <script src="site.js?v=20261120"></script>
+<script>
+(function () {
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); };
+  fetch('data/news.json' + (window.CFC_DATA_V || '')).then(function (r) { return r.json(); }).then(function (d) {
+    var items = (d.items || []).filter(function (n) { return n.stream === 'mention' && n.url; })
+      .sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    if (!items.length) return;
+    document.getElementById('presslist').innerHTML = items.map(function (n) {
+      var p = String(n.date || '').split('-').map(Number);
+      var when = p[0] && p[1] ? dfmt(new Date(p[0], p[1] - 1, p[2] || 1),
+        p[2] ? { year:'numeric', month:'short', day:'numeric' } : { year:'numeric', month:'short' }) : '';
+      var sum = (window.CFC_LANG === 'zh' && n.summary_zh) ? n.summary_zh : n.summary;
+      return '<li><span class="pmeta">' + [when, esc(n.publisher || '')].filter(Boolean).join(' &middot; ') + '</span>' +
+        '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a>' +
+        (sum ? '<span class="psum">' + esc(sum) + '</span>' : '') + '</li>';
+    }).join('');
+    document.getElementById('press').hidden = false;
+  }).catch(function () {});
+})();
+</script>
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ceecfc08f1ba44dc97d6d4edb056ee61"}'></script>
 <!-- End Cloudflare Web Analytics -->
