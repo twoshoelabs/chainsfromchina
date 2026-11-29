@@ -434,6 +434,34 @@ def feed_staleness(con) -> dict:
     return out
 
 
+def source_last_edit(con, chain_id: str) -> tuple[str, int] | None:
+    """
+    name:      source_last_edit
+    purpose:   When the chain itself last edited its store list, read from the newest capture.
+    arguments: con; chain_id
+    returns:   (date 'YYYY-MM-DD', days ago) or None when the feed carries no edit date, the
+               chain has no stored capture, or the capture cannot be read
+    effects:   Reads one archived raw file. No network.
+    other:     The companion to feed_staleness. That one measures from the first day WE saw the
+               bytes stand still, so it can never reach back before collection began; this one
+               asks the feed, and can. Never raises: it decorates a warning and must not be able
+               to take the status report down with it.
+    """
+    a = by_id(chain_id)
+    r = con.execute(
+        "SELECT raw_path FROM runs WHERE chain_id=? AND status='ok' AND raw_path IS NOT NULL"
+        " ORDER BY run_id DESC LIMIT 1", (chain_id,)).fetchone()
+    if a is None or r is None:
+        return None
+    try:
+        edited = a.source_last_edit(capture.read_raw(r["raw_path"]))
+        if not edited:
+            return None
+        return edited, (datetime.now(TZ).date() - date.fromisoformat(edited)).days
+    except Exception:                                           # noqa: BLE001 — see `other`
+        return None
+
+
 def status():
     """
     name:      status
@@ -478,7 +506,9 @@ def status():
     if frozen:
         print(f"\n⚠ feeds unchanged ≥{FEED_STALE_DAYS} days — verify the locator still prunes closings:")
         for cid, days, since in sorted(frozen, key=lambda t: -t[1]):
-            print(f"    {cid:10} {days} days byte-identical (since {since})")
+            edit = source_last_edit(con, cid)
+            print(f"    {cid:10} {days} days byte-identical (since {since})"
+                  + (f"; the chain last edited it {edit[0]}, {edit[1]} days ago" if edit else ""))
     ev = con.execute("SELECT event_type, COUNT(*) n FROM events GROUP BY 1 ORDER BY 2 DESC").fetchall()
     if ev:
         print("\nevents (census-detected): " + ", ".join(f"{r['event_type']}={r['n']}" for r in ev))

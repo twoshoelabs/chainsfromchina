@@ -94,3 +94,18 @@ class Adapter:
         other:     —
         """
         raise NotImplementedError
+
+    def source_last_edit(self, raw) -> str | None:
+        """
+        name:      source_last_edit
+        purpose:   The day the chain last edited the data behind a capture, when the capture
+                   itself carries that date.
+        arguments: raw — whatever fetch_raw returned, or a re-read raw file
+        returns:   'YYYY-MM-DD' (New York date), or None when the feed publishes no such date
+        effects:   None. Pure, like parse().
+        other:     A feed that has stopped moving tells us only how long WE have watched it sit
+                   still. This says how long the chain has left it untouched, which can be
+                   longer: MINISO's last edit predates the first census day by two weeks.
+                   Most locators publish no edit date, so the default is None.
+        """
+        return None

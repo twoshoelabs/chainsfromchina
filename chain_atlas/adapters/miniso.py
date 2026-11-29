@@ -45,9 +45,11 @@ public endpoint, once a day, with an identifying User-Agent.
 import json
 import math
 import re
+from datetime import datetime
 
 from .base import Adapter, StoreRecord
 from .. import capture
+from ..config import TZ
 from ..identity import norm_addr
 from ..usaddr import split_tail
 
@@ -57,6 +59,10 @@ GRID_APP_ID = "4fdbf1a9-6e82-4028-b0b9-ef4bf6824697"
 COLLECTION = "Locations"
 # The Velo app, whose session instance the CMS query accepts. Unauthenticated queries are 400.
 VELO_APP = "22bef345-3c5b-4c18-b782-74d4085112ff"
+# The site's sitemap index. Its entry for the /locations/<slug> pages carries a <lastmod>, which
+# is MINISO's own statement of when the store list last changed — an independent check on the
+# edit dates inside the capture. Read on demand by probe(), never by the daily pass.
+SITEMAP_URL = "https://www.miniso-us.com/sitemap.xml"
 PAGE = 500
 EXPECTED_MIN = 300
 SPLIT_KM = 2.0
@@ -164,6 +170,44 @@ def _created(item):
     return ((item.get("_createdDate") or {}).get("$date")) or ""
 
 
+def _updated(item):
+    return ((item.get("_updatedDate") or {}).get("$date")) or ""
+
+
+_SITEMAP_ENTRY = re.compile(r"<sitemap>\s*<loc>([^<]+)</loc>\s*(?:<lastmod>([^<]+)</lastmod>)?", re.S)
+
+
+def _sitemap_lastmod(xml) -> str | None:
+    """
+    name:      _sitemap_lastmod
+    purpose:   The <lastmod> of the store-pages entry in MINISO's sitemap index.
+    arguments: xml — the text of /sitemap.xml
+    returns:   'YYYY-MM-DD', or None when there is no such entry or it carries no date
+    effects:   None
+    other:     The entry is named dynamic-locations_p_<id>_0_5000-sitemap.xml; only the
+               "dynamic-locations" part is matched, since the id belongs to the page, not to us.
+    """
+    for loc, lastmod in _SITEMAP_ENTRY.findall(xml or ""):
+        if "/dynamic-locations" in loc:
+            return (lastmod or "").strip()[:10] or None
+    return None
+
+
+def sitemap_last_edit() -> str | None:
+    """
+    name:      sitemap_last_edit
+    purpose:   Ask MINISO's sitemap when its store pages last changed.
+    arguments: none
+    returns:   'YYYY-MM-DD' or None
+    effects:   One GET of /sitemap.xml (robots.txt names it as the site's sitemap).
+    other:     A cross-check for source_last_edit(), run by probe(). It is deliberately NOT part
+               of fetch_raw(): storing it in the capture would change the archived bytes and
+               reset the status report's byte-identical counter, hiding the very freeze it is
+               meant to explain.
+    """
+    return _sitemap_lastmod(capture.fetch(SITEMAP_URL).text)
+
+
 class MinisoAdapter(Adapter):
     chain_id, name, name_zh = "miniso", "MINISO", "名创优品"
     parent, format = "MINISO Group Holding", "lifestyle"
@@ -226,6 +270,18 @@ class MinisoAdapter(Adapter):
                 out.append(self._record(key if len(members) == len(cluster) else
                                         f"wix:{cluster[0]['_id']}", cluster))
         return _merge_same_store(out)
+
+    def source_last_edit(self, raw) -> str | None:
+        # Every CMS row carries when it was created and last updated. The newest of those is
+        # the last day anyone at MINISO touched the store list: 8 Sep 2026 in every capture from
+        # 21 Sep to 29 Nov 2026, while the rest of the site kept changing. A deleted row leaves
+        # no stamp behind, so this cannot see a removal; the byte comparison in run.py does.
+        d = json.loads(raw) if isinstance(raw, (str, bytes)) else raw
+        stamps = [s for r in (d.get("items") or []) for s in (_created(r), _updated(r)) if s]
+        if not stamps:
+            return None
+        newest = max(stamps)                    # ISO-8601 UTC strings sort chronologically
+        return datetime.fromisoformat(newest.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
 
     def _record(self, key, cluster) -> StoreRecord:
         # Prefer the row that can be placed on a map, then the most recently created: the
@@ -340,8 +396,19 @@ def _split_far(members):
 
 def probe():
     a = MinisoAdapter()
-    recs = a.parse(a.fetch_raw())
+    raw = a.fetch_raw()
+    recs = a.parse(raw)
     from collections import Counter
     print(f"  {len(recs)} stores; states: {len(set(r.state for r in recs if r.state))}")
+    # How fresh is the list itself? Two independent readings of the same fact.
+    edited = a.source_last_edit(raw)
+    try:
+        mapped = sitemap_last_edit()
+    except Exception as e:                                      # noqa: BLE001 — a cross-check only
+        mapped = f"unavailable ({type(e).__name__})"
+    from ..config import today_ny
+    age = (datetime.fromisoformat(today_ny()) - datetime.fromisoformat(edited)).days if edited else None
+    print(f"  store list last edited: {edited} per the capture"
+          + (f" ({age} days ago)" if age is not None else "") + f"; {mapped} per the sitemap")
     for st, n in Counter(r.state for r in recs).most_common(8):
         print(f"    {st}: {n}")

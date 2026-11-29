@@ -158,6 +158,49 @@ def main():
     check("a later store at the same mall address is still counted",
           [r.flags.get("code") for r in with_both if r.city == "Portland"], ["USZ9"])
 
+    # How fresh the store list itself is. MINISO stopped editing the CMS collection behind its
+    # locator on 8 Sep 2026 while the rest of its site kept changing, so every capture since has
+    # been the same bytes. The capture carries the evidence (each row's created/updated stamps);
+    # the site's sitemap index states the same date independently.
+    from chain_atlas.adapters.miniso import _sitemap_lastmod
+    ad = MinisoAdapter()
+    check("last edit read from the capture", ad.source_last_edit(RAW), "2026-09-08")
+    check("...and from the archived text form", ad.source_last_edit(json.dumps(RAW)), "2026-09-08")
+    check("no rows, no date", ad.source_last_edit({"items": []}), None)
+    check("rows without stamps, no date", ad.source_last_edit({"items": [{"_id": "x"}]}), None)
+    # Stamps are UTC; site dates are New York. 02:00 UTC on the 9th is still the 8th in New York.
+    check("a UTC stamp is dated in New York time", ad.source_last_edit({"items": [
+        {"_createdDate": {"$date": "2026-04-29T23:07:22.470Z"},
+         "_updatedDate": {"$date": "2026-09-09T02:00:00.000Z"}}]}), "2026-09-08")
+    check("a newer created stamp counts too", ad.source_last_edit({"items": [
+        {"_createdDate": {"$date": "2026-10-20T15:00:00.000Z"}},
+        {"_updatedDate": {"$date": "2026-09-08T23:32:54.598Z"}}]}), "2026-10-20")
+
+    # The sitemap index as MINISO served it on 29 Nov 2026, trimmed to three entries.
+    index = """<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap>
+<loc>https://www.miniso-us.com/blog-posts-sitemap.xml</loc>
+<lastmod>2026-10-17</lastmod>
+</sitemap>
+<sitemap>
+<loc>https://www.miniso-us.com/dynamic-locations_p_552358ee_bec5_4984_b4a9_142f445d2445_0_5000-sitemap.xml</loc>
+<lastmod>2026-09-08</lastmod>
+</sitemap>
+<sitemap>
+<loc>https://www.miniso-us.com/pages-sitemap.xml</loc>
+<lastmod>2026-11-24</lastmod>
+</sitemap>
+</sitemapindex>"""
+    check("sitemap: the store pages' lastmod, not a neighbor's", _sitemap_lastmod(index), "2026-09-08")
+    check("sitemap: a full timestamp is cut to its date",
+          _sitemap_lastmod(index.replace("<lastmod>2026-09-08</lastmod>",
+                                         "<lastmod>2026-12-01T08:15:00+00:00</lastmod>")), "2026-12-01")
+    check("sitemap: no store-pages entry", _sitemap_lastmod(index.replace("dynamic-locations", "x")), None)
+    check("sitemap: entry without a lastmod",
+          _sitemap_lastmod(index.replace("<lastmod>2026-09-08</lastmod>\n", "")), None)
+    check("sitemap: empty or missing text", [_sitemap_lastmod(""), _sitemap_lastmod(None)], [None, None])
+
     # Cross-key de-duplication: the CMS carries a few shops as two rows the identity key cannot
     # join — two different real codes, or one coded and one bare wix row — at one address. These
     # are the real double-counts the site showed; _merge_same_store folds them, but must never

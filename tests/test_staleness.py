@@ -70,6 +70,36 @@ def test_feed_staleness():
     check("gappy feed: 30 days but only 2 collected runs", st["gappy"], (30, (datetime.now(TZ).date()-timedelta(days=30)).isoformat(), 2))
 
 
+def test_source_last_edit():
+    # feed_staleness can only count from the first day WE saw a feed stand still. Where the feed
+    # dates its own rows, the status report also says when the chain last touched it. MINISO does;
+    # the fixture is a slice of a real capture whose newest row stamp is 8 Sep 2026.
+    import gzip
+    from chain_atlas import config
+    from chain_atlas.run import source_last_edit
+    con = db.connect()
+    fixture = (Path(__file__).parent / "fixtures" / "miniso_sample.json").read_bytes()
+    raw_path = config.DATA_DIR / "miniso_capture_for_test.json.gz"
+    with gzip.open(raw_path, "wb") as f:
+        f.write(fixture)
+    today = datetime.now(TZ).date()
+    con.execute("INSERT INTO runs (obs_date,chain_id,started,status,n_records,raw_sha256,raw_path)"
+                " VALUES (?,?,?, 'ok', 1, 'X', ?)", (today.isoformat(), "miniso", today.isoformat(), str(raw_path)))
+    con.execute("INSERT INTO runs (obs_date,chain_id,started,status,n_records,raw_sha256,raw_path)"
+                " VALUES (?,?,?, 'ok', 1, 'X', ?)", (today.isoformat(), "luckin", today.isoformat(), str(raw_path)))
+    con.execute("INSERT INTO runs (obs_date,chain_id,started,status,n_records,raw_sha256,raw_path)"
+                " VALUES (?,?,?, 'ok', 1, 'X', ?)",
+                (today.isoformat(), "popmart", today.isoformat(), str(config.DATA_DIR / "gone.json.gz")))
+    con.commit()
+    got = source_last_edit(con, "miniso")
+    check("source last edit comes from the newest capture", got and got[0], "2026-09-08")
+    check("...with its age in days", got and got[1], (today - date(2026, 9, 8)).days)
+    check("a feed that publishes no edit date reports none", source_last_edit(con, "luckin"), None)
+    check("a missing capture file is not an error", source_last_edit(con, "popmart"), None)
+    check("a chain with no capture reports none", source_last_edit(con, "mixue"), None)
+    check("an unknown chain reports none", source_last_edit(con, "no-such-chain"), None)
+
+
 def test_sightings_stale():
     today = datetime.now(TZ).date()
     d = {"sightings": [
@@ -96,6 +126,7 @@ def test_closings_summary():
 
 def main():
     test_feed_staleness()
+    test_source_last_edit()
     test_sightings_stale()
     test_closings_summary()
     print("\n" + ("ALL PASS" if not fails else f"{len(fails)} FAILED: {fails}"))
