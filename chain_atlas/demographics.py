@@ -351,6 +351,36 @@ def export(out_dir: Path, src: Path | None = None) -> dict:
     return {"present": True, "generated": data.get("generated")}
 
 
+def stale_reason(snapshot_path: Path | None = None, geojson_path: Path | None = None,
+                 today: str | None = None) -> str | None:
+    """
+    name:      stale_reason
+    purpose:   Say whether the committed snapshot has fallen behind the live roster, and why.
+    arguments: snapshot_path — demographics.json; geojson_path — map/data/stores.geojson;
+               today — the New York date (defaults to today_ny()), injectable for tests
+    returns:   None when the snapshot is current; otherwise a short reason string
+    effects:   Reads two local files. No network.
+    other:     Current means BOTH generated today (New York) AND analysed exactly the storefronts
+               the map counts now. The date alone is not enough: stores added later the same day
+               move the total, and the homepage footnote ("N of M storefronts") must move with it.
+    """
+    root = Path(__file__).resolve().parents[1]
+    snapshot_path = Path(snapshot_path or (root / "demographics.json"))
+    geojson_path = Path(geojson_path or (root / "map" / "data" / "stores.geojson"))
+    if not snapshot_path.exists():
+        return "no snapshot yet"
+    try:
+        snap = json.loads(snapshot_path.read_text(encoding="utf-8"))
+    except ValueError:
+        return "snapshot unreadable"
+    live = len(_outlets(geojson_path))
+    if snap.get("outlets_analyzed") != live:
+        return f"snapshot covers {snap.get('outlets_analyzed')} storefronts, the map now counts {live}"
+    if snap.get("generated") != (today or today_ny()):
+        return "not yet generated today, NY"
+    return None
+
+
 def run(out_path: Path | None = None, geojson_path: Path | None = None) -> int:
     """CLI entry: run the pass and write the committed snapshot at the repo root."""
     import sys

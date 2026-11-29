@@ -21,28 +21,30 @@ fi
 
 # The demographics snapshot (map/data/demographics.json) is a SLOW periodic job — a Census tract
 # lookup per outlet — not part of the daily census, so it drifts behind the live roster between runs.
-# Refresh it ONCE PER NY DAY (the census cadence), from the fresh stores.geojson export just wrote, so
-# its "N of M storefronts" tracks the live open-outlet count rather than going stale. The first deploy
-# of each NY day regenerates it; later deploys that day skip it. If an attempt is cut short (the Census
-# endpoint rate-limits bursts), it BACKS OFF ~4h before retrying, so repeated deploys don't hammer a
-# throttled endpoint and keep it from recovering — the cache means each attempt still makes progress.
-# Never fails the deploy.
-STALE="$("$PY" - <<'PYEOF' 2>/dev/null || echo yes
-import json, os, time
+# Refresh it whenever it has fallen behind the fresh stores.geojson export just wrote: on the first
+# deploy of each NY day, AND on any later deploy where the storefront count has moved (stores added or
+# removed the same day), so its "N of M storefronts" always matches the live open-outlet count. The
+# lookup cache makes a same-day refresh cheap: only the new coordinates are queried. If an attempt is
+# cut short (the Census endpoint rate-limits bursts), it BACKS OFF ~4h before retrying, so repeated
+# deploys don't hammer a throttled endpoint; a successful refresh clears that back-off. Never fails
+# the deploy.
+STALE="$("$PY" - <<'PYEOF' 2>/dev/null || echo "yes: staleness check failed"
+import os, time
 try:
-    from chain_atlas.config import today_ny
-    g = json.load(open("demographics.json")).get("generated", "")
-    if g and g == today_ny():
-        print("no")                                       # already fresh today
+    from chain_atlas import demographics
+    why = demographics.stale_reason()
+    if why is None:
+        print("no")                                       # generated today AND covers the live count
     else:
         last = os.path.getmtime(".demo_attempt") if os.path.exists(".demo_attempt") else 0
-        print("no" if (time.time() - last) < 4 * 3600 else "yes")   # back off 4h after an attempt
+        # .demo_attempt survives only a FAILED or capped attempt (a success removes it): back off 4h
+        print("no" if (time.time() - last) < 4 * 3600 else "yes: " + why)
 except Exception:
-    print("yes")
+    print("yes: staleness check failed")
 PYEOF
 )"
-if [ "$STALE" = "yes" ]; then
-  echo "refreshing demographics snapshot (not yet generated today, NY)…"
+if [ "${STALE%%:*}" = "yes" ]; then
+  echo "refreshing demographics snapshot (${STALE#yes: })…"
   touch .demo_attempt                                     # record the attempt for the 4h back-off
   # The Census pass can be very slow on a bad day, so CAP it — it must never hang the deploy. The
   # pass caches its coord/tract lookups as it goes, so a capped run still makes progress and the next
@@ -54,7 +56,7 @@ if [ "$STALE" = "yes" ]; then
   WATCH_PID=$!
   if wait "$DEMO_PID" 2>/dev/null; then
     "$PY" -c "from pathlib import Path; from chain_atlas import demographics as d; d.export(Path('map/data'))" >/dev/null 2>&1 \
-      && echo "  demographics refreshed" || echo "  demographics export skipped (error)"
+      && { rm -f .demo_attempt; echo "  demographics refreshed"; } || echo "  demographics export skipped (error)"
   else
     echo "  demographics pass capped or failed — keeping previous snapshot (cache progress saved)"
   fi

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from chain_atlas.demographics import summarize  # noqa: E402
+from chain_atlas.demographics import stale_reason, summarize  # noqa: E402
 
 
 def main():
@@ -54,6 +54,30 @@ def main():
     check("snapshot exposes no per-outlet rows key", "rows" in s, False)
     check("snapshot is aggregate-shaped (dict of stats)", set(s) >= {
         "asian_density", "metro", "university", "outlets_analyzed"}, True)
+
+    # The footnote "N of M storefronts" must keep pace with the map: the snapshot is stale when its
+    # count differs from the live roster, even if it was generated earlier the same New York day.
+    import json
+    import tempfile
+    tmp = Path(tempfile.mkdtemp())
+
+    def feat(status="open", lane=None):
+        return {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.9, 40.7]},
+                "properties": {"chain": "x", "status": status, "lane": lane, "state": "NY"}}
+
+    geo = tmp / "stores.geojson"
+    snapf = tmp / "demographics.json"
+    # 3 counted storefronts; an announced store and a brand flagship are not part of the count
+    geo.write_text(json.dumps({"features": [feat(), feat(), feat("sighting"),
+                                            feat("coming_soon"), feat(lane="brand_flagship")]}))
+    check("no snapshot yet -> stale", stale_reason(snapf, geo, today="2026-11-29"), "no snapshot yet")
+    snapf.write_text(json.dumps({"generated": "2026-11-29", "outlets_analyzed": 3}))
+    check("same day, same count -> current", stale_reason(snapf, geo, today="2026-11-29"), None)
+    check("older day, same count -> stale", stale_reason(snapf, geo, today="2026-11-30"),
+          "not yet generated today, NY")
+    snapf.write_text(json.dumps({"generated": "2026-11-29", "outlets_analyzed": 2}))
+    check("same day, a store added since -> stale", stale_reason(snapf, geo, today="2026-11-29"),
+          "snapshot covers 2 storefronts, the map now counts 3")
 
     print(f"\n{'ALL PASS' if not fails else 'FAILURES: ' + ', '.join(fails)}")
     return 1 if fails else 0
