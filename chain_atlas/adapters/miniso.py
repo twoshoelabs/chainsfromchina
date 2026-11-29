@@ -33,7 +33,8 @@ about 9%:
 
 IDENTITY is therefore (storeCode, city), which merges the re-import duplicates and keeps the
 same-name malls apart. Rows whose storeCode is not a real code ("#N/A", "Zootopia Pop-up") fall
-back to the Wix item id, which is unique. A group whose members turn out to be more than
+back to the Wix item id, which is unique. (The "Zootopia Pop-up" row itself is no longer in the
+roster: the pop-up ended in December 2025 — see PERMANENTLY_CLOSED_IDS.) A group whose members turn out to be more than
 SPLIT_KM apart is split back to per-row identity rather than silently merged: the key failing to
 discriminate must cost an unmerged duplicate, not a disappeared store.
 
@@ -75,6 +76,18 @@ PERMANENTLY_CLOSED = frozenset({
     "865 MARKET ST STE C18 SAN FRANCISCO CA 94103",
 })
 
+# The same, for a row whose address cannot safely stand as the key. Keyed by the Wix item `_id`,
+# which names exactly one CMS row, so nothing else at the site is hidden with it.
+PERMANENTLY_CLOSED_IDS = frozenset({
+    # storeCode "Zootopia Pop-up", Washington Square, 9585 SW Washington Square Rd, Portland OR
+    # 97223 — a temporary pop-up, not a store, which closed in December 2025 (operator call
+    # 2026-11-29). The CMS has carried the row unchanged in every capture since 21 Sep 2026, so
+    # it was counted as an open store from the first day of the census. Its address is the bare
+    # mall address with no suite: keyed by address, this entry would also swallow a permanent
+    # MINISO store opening anywhere in that mall, which is why it is keyed by row instead.
+    "a1a98ab3-899d-413f-9109-42585d282ced",
+})
+
 
 def _norm_row_addr(item) -> str:
     addr = (item.get("plainTextAddress") or
@@ -97,9 +110,54 @@ def _loc(item):
     return (lat, lon) if lat is not None and lon is not None else None
 
 
+# Spreadsheet debris the CMS carries where a store type should be: a failed lookup and a blank.
+_NO_TYPE = {"", "#N/A", "0"}
+# The wording a locator uses for a store it lists before it trades. No MINISO capture has ever
+# carried one (see _not_yet_open), so this is matched loosely rather than as one exact value.
+_SOON = re.compile(r"\b(coming|opening)\s+soon\b", re.I)
+
+
 def _type(item):
+    """
+    name:      _type
+    purpose:   The store-type label MINISO files a row under ("Mall", "Open Air", "Outlet", ...).
+    arguments: item — one CMS row
+    returns:   str, or None when the row carries no usable label
+    effects:   None
+    other:     `reference` arrives in TWO shapes in one feed. About three rows in four hold the
+               label as a plain string; the rest hold the referenced "type" item expanded into a
+               dict whose label is `title_fld` (`title`, the key this reader used to expect, is
+               kept as a fallback; no capture has carried it). Reading only dict["title"]
+               returned None for all 462 rows, which silently disabled the Coming Soon check
+               below. "#N/A" and "0" are import debris, not types, and read as None.
+    """
     r = item.get("reference")
-    return r.get("title") if isinstance(r, dict) else None
+    if isinstance(r, dict):
+        r = r.get("title_fld") or r.get("title")
+    if not isinstance(r, str):
+        return None
+    r = r.strip()
+    return None if r in _NO_TYPE else r
+
+
+def _not_yet_open(item) -> bool:
+    """
+    name:      _not_yet_open
+    purpose:   Whether the CMS marks a row as a store that is listed but not yet trading.
+    arguments: item — one CMS row
+    returns:   bool
+    effects:   None
+    other:     UNCONFIRMED VOCABULARY. Every capture from 21 Sep to 29 Nov 2026 was checked and
+               none holds a not-yet-open marker in any field, so the value MINISO would use is
+               not known. The type label is the natural home for it; `storeCode` is checked too
+               because this CMS already uses that field as a status slot ("Closed"), and the
+               title because other locators mark it there. When a real one appears, pin its
+               exact shape in tests/test_miniso.py.
+    """
+    r = item.get("reference")
+    label = (r.get("title_fld") or r.get("title")) if isinstance(r, dict) else r
+    return any(isinstance(v, str) and _SOON.search(v)
+               for v in (label, item.get("storeCode"), item.get("title_fld")))
 
 
 def _created(item):
@@ -150,6 +208,7 @@ class MinisoAdapter(Adapter):
         d = json.loads(raw) if isinstance(raw, (str, bytes)) else raw
         rows = [r for r in (d.get("items") or [])
                 if (r.get("storeCode") or "") != CLOSED_CODE
+                and r.get("_id") not in PERMANENTLY_CLOSED_IDS
                 and _norm_row_addr(r) not in PERMANENTLY_CLOSED]
 
         # Group by the identity key, then split any group whose members are too far apart to be
@@ -188,7 +247,7 @@ class MinisoAdapter(Adapter):
             store_code=key, name=best.get("title_fld"), addr_raw=addr,
             city=city, state=state, zip=zc,
             lat=loc[0] if loc else None, lon=loc[1] if loc else None,
-            trading=(kind != "Coming Soon"),
+            trading=not _not_yet_open(best),
             flags={"store_type": kind, "code": best.get("storeCode"),
                    "merged_rows": len(cluster) if len(cluster) > 1 else None})
 
