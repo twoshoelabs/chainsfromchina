@@ -2037,6 +2037,30 @@
      "confidence": "uncertain",
      "verified_by": "Gurnee Mills (Simon) directory tags MINISO 'Coming Soon' (Main Level, 13 Nov 2026) — not yet open, held out of count.",
      "coord_src": "US Census geocoder"
+    },
+    {
+     "name": "Kaneohe (Windward Mall)",
+     "address": "46-056 Kamehameha Hwy, Kaneohe, HI 96744",
+     "confidence": "confirmed",
+     "verified_by": "Windward Mall directory lists Miniso (lower level, windwardmall.com/stores/miniso) with no coming-soon tag while tagging another tenant 'Coming Soon', hand-observed 29 Nov 2026 (owner screenshot); owner confirms it is open. Listing logo uploaded Oct 2026, after Miniso's own locator stopped being edited (8 Sep 2026), which is why the feed misses it.",
+     "lat": 21.420091,
+     "lon": -157.80313,
+     "coord_src": "US Census geocoder (Windward Mall address)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/miniso-windward-mall_mall-directory_2026-11-29.png",
+     "evidence_sha256": "50bc0221cb0d5c85a16bca99853f9ccf8fb3d3c07f4f42a3a700d4306b1b4ccb"
+    },
+    {
+     "name": "Corpus Christi (La Palmera)",
+     "address": "5488 S Padre Island Dr Suite 1092, Corpus Christi, TX 78411",
+     "confidence": "confirmed",
+     "verified_by": "La Palmera's own tenant page for MINISO (lapalmera.com/miniso) gives a store phone, (361) 600-9608, and Suite #1092, with no coming-soon or opening note, hand-observed 29 Nov 2026 (owner screenshot; page also read the same day). Basis is the mall's page; not on Miniso's own locator, which has not been edited since 8 Sep 2026.",
+     "lat": 27.709385,
+     "lon": -97.372812,
+     "coord_src": "US Census geocoder (La Palmera mall address)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/miniso-la-palmera_mall-site_2026-11-29.webp",
+     "evidence_sha256": "f1f1556fc8216a91ec6f045c0b1eb18b76703355a8f955f8c71cff39354bc0cb"
     }
    ]
   },
