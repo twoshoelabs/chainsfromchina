@@ -2029,7 +2029,7 @@
      "lat": 40.859,
      "lon": -73.1194,
      "confidence": "uncertain",
-     "verified_by": "Smith Haven Mall (Simon) directory tags MINISO 'Coming Soon' (13 Nov 2026) — not yet open, held out of count.",
+     "verified_by": "Smith Haven Mall (Simon) directory tags MINISO 'Coming Soon' (13 Nov 2026); still 'Coming Soon' on 29 Nov 2026 (owner check of the mall's MINISO page) — not yet open, held out of count.",
      "coord_src": "manual (Smith Haven Mall centroid; Census no-match)"
     },
     {
@@ -2038,7 +2038,7 @@
      "lat": 42.383325,
      "lon": -87.954921,
      "confidence": "uncertain",
-     "verified_by": "Gurnee Mills (Simon) directory tags MINISO 'Coming Soon' (Main Level, 13 Nov 2026) — not yet open, held out of count.",
+     "verified_by": "Gurnee Mills (Simon) directory tags MINISO 'Coming Soon' (Main Level, 13 Nov 2026); still 'Coming Soon' on 29 Nov 2026 (owner check) — not yet open, held out of count.",
      "coord_src": "US Census geocoder"
     },
     {
@@ -2064,6 +2064,18 @@
      "evidence_status": "filed",
      "evidence_ref": "evidence/open-store-checks-2026-11/miniso-la-palmera_mall-site_2026-11-29.webp",
      "evidence_sha256": "f1f1556fc8216a91ec6f045c0b1eb18b76703355a8f955f8c71cff39354bc0cb"
+    },
+    {
+     "name": "Brea (Brea Mall)",
+     "address": "1065 Brea Mall, Brea, CA 92821",
+     "confidence": "confirmed",
+     "verified_by": "Brea Mall (Simon) directory shows MINISO with a 'NOW OPEN' badge and 'Open, 11AM - 8PM', and the mall's MINISO store page posts weekly hours; hand-observed 29 Nov 2026 (owner screenshots); owner confirms it is open. Also on Simon's MINISO mall list exported the same day. This is a NEW store: the earlier MINISO unit in the mall (Spc 2015) was seen permanently closed on Google on 13 Nov 2026 and is logged in closings.json. Unit number of the new store not yet known. Not on Miniso's own locator, which has not been edited since 8 Sep 2026.",
+     "lat": 33.9153,
+     "lon": -117.8868,
+     "coord_src": "manual (Brea Mall centroid, approximate; the Census geocoder matched the wrong street, N Brea Blvd)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/miniso-brea-mall_simon-directory-now-open_2026-11-29.png",
+     "evidence_sha256": "14cef1c2dc0d10a0e7144f6d970d41064c6fafa8571990a84d98d21ee27edf0a"
     }
    ]
   },

@@ -80,6 +80,10 @@ PERMANENTLY_CLOSED = frozenset({
     # San Francisco Centre #C18 — the ENTIRE mall (865 Market St) closed permanently in late
     # January 2026 (KTVU / ABC7); MINISO's locator still lists the unit. Operator call 2026-11-25.
     "865 MARKET ST STE C18 SAN FRANCISCO CA 94103",
+    # Woodfield Mall, Schaumburg IL (code US89) — gone from the mall's own (Simon) directory and
+    # from Simon's MINISO mall list on 2026-11-29; MINISO's locator, unedited since 8 Sep 2026,
+    # still lists it. Operator call 2026-11-29.
+    "5 WOODFIELD MALL SCHAUMBURG IL 60173",
 })
 
 # The same, for a row whose address cannot safely stand as the key. Keyed by the Wix item `_id`,

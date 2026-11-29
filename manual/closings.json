@@ -2199,7 +2199,7 @@
    "state": "CA",
    "opened": null,
    "closed_on": null,
-   "closed_note": "Permanently closed per Google (operator-observed, 13 Nov 2026). Surfaced during the Simon brand-page cross-check; was NOT in our roster (Miniso locator omitted it), so stats/provenance only. No count change.",
+   "closed_note": "Permanently closed per Google (operator-observed, 13 Nov 2026). Surfaced during the Simon brand-page cross-check; was NOT in our roster (Miniso locator omitted it), so stats/provenance only. No count change. UPDATE 29 Nov 2026: a NEW MINISO store is now trading in Brea Mall (Simon directory 'NOW OPEN', owner screenshots) and is counted as a hand row in sightings.json. This closing stands for the earlier unit, Spc 2015; the new store is not a re-add of it.",
    "sources": [
     "Google Maps 'MINISO USA' Brea Mall (1065 Brea Mall Spc 2015) — Permanently closed (13 Nov 2026)"
    ]
@@ -2702,6 +2702,34 @@
    "known_closed_on": "2026-11-25",
    "still_listed": true,
    "still_listed_through": "2026-11-25"
+  },
+  {
+   "chain": "miniso",
+   "name": "Woodfield Mall (Schaumburg)",
+   "address": "5 Woodfield Mall, Schaumburg, IL 60173",
+   "city": "Schaumburg",
+   "state": "IL",
+   "opened": null,
+   "closed_on": null,
+   "closed_note": "MINISO is no longer in Woodfield Mall: the mall's own (Simon) store directory lists no MINISO on 29 Nov 2026 (owner screenshot; the alphabetical listing runs Minarelle, Miss A with nothing between), and Woodfield is absent from Simon's MINISO mall list exported the same day (72 centers). Owner ruling 29 Nov 2026: closed. Close date unknown. DISCREPANCY: Miniso's own store locator still lists the store (code US89), but that locator has not been edited since 8 Sep 2026, so it had stayed in our count. Fix: DB row closed and the address added to miniso.py PERMANENTLY_CLOSED. Basis is the landlord's directory, not a Google 'Permanently closed' listing.",
+   "confidence": "confirmed",
+   "source": "Woodfield Mall (Simon) store directory, hand-observed 29 Nov 2026; Simon MINISO mall list export, 29 Nov 2026; still on MINISO's locator 2026-11-29.",
+   "known_closed_on": "2026-11-29",
+   "still_listed": true,
+   "still_listed_through": "2026-11-29",
+   "observations": [
+    {
+     "date": "2026-11-29",
+     "signal": "not_listed",
+     "source": "Woodfield Mall (Simon) store directory",
+     "source_type": "landlord_directory",
+     "method": "manual_screenshot",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/closure-checks-2026-11/miniso-woodfield-mall_simon-directory_2026-11-29.png",
+     "evidence_sha256": "1b4454286917f3c0b4ac21446d3f3fc132d8c579ae099f64e796e13520aab22a",
+     "note": "Owner hand screenshot, 2026-11-29 (NY): the mall's alphabetical store directory shows Michael Kors, Mida K-Beauty, Minarelle, Miss A, Momo Cafe; no MINISO card between Minarelle and Miss A."
+    }
+   ]
   },
   {
    "chain": "juewei",
