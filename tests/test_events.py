@@ -36,6 +36,15 @@ def _record_day(con, date, recs):
              r.city, r.state, r.zip, r.lat, r.lon, int(r.trading), int(r.temp_closed)))
 
 
+def _live_day(con, date, recs):
+    """One day in the order the live pass uses: the run row stays 'failed' until diff() returns."""
+    _record_day(con, date, recs)
+    con.execute("UPDATE runs SET status='failed' WHERE chain_id=? AND obs_date=?", (CHAIN, date))
+    counts = diff(con, CHAIN, date, N_DAYS, baseline=False)
+    con.execute("UPDATE runs SET status='ok' WHERE chain_id=? AND obs_date=?", (CHAIN, date))
+    return counts
+
+
 def s(code, trading=True, lat=40.75, lon=-73.99, addr="1 Main St, New York, NY 10001"):
     return StoreRecord(store_code=code, name=f"store {code}", addr_raw=addr,
                        city="New York", state="NY", zip="10001", lat=lat, lon=lon, trading=trading)
@@ -107,6 +116,39 @@ def main():
     diff(con, CHAIN, "2026-09-08", N_DAYS, baseline=False)
     still_open = con.execute("SELECT COUNT(*) n FROM stores WHERE status='active'").fetchone()["n"]
     check("failed day closes nothing", still_open, 5)
+
+    # The live pass marks a run 'ok' only after diff() returns. A store first seen that day must
+    # not look absent: until 29 Nov 2026 a new opening was closed the day it appeared and a new
+    # announcement was withdrawn for good (six Mixue announcements were lost that way).
+    def status(code):
+        return con.execute("SELECT status FROM stores WHERE store_key=?", (f"id:{code}",)).fetchone()["status"]
+
+    base = [s("A"), s("B"), s("C"), s("D"), s("F", lat=40.7511, lon=-73.99)]
+    g, h_soon = s("G", lat=41.0), s("H", trading=False, lat=41.2)
+    _live_day(con, "2026-09-09", base + [g, h_soon, s("E", trading=False)])
+    check("live day: new stores are not declared gone", kinds(con, "2026-09-09"),
+          ["announced", "announced", "opening"])
+    check("live day: new opening stays open", status("G"), "active")
+    check("live day: new announcement stays announced", status("H"), "pre_opening")
+    check("withdrawn store listed again is announced again", status("E"), "pre_opening")
+
+    # A row stranded as withdrawn (what the old bug left behind) that is now trading: an opening.
+    con.execute("UPDATE stores SET status='withdrawn' WHERE store_key='id:H'")
+    _live_day(con, "2026-09-10", base + [g, s("H", lat=41.2), s("E", trading=False)])
+    check("withdrawn store seen trading opens", kinds(con, "2026-09-10"), ["opening"])
+    row = con.execute("SELECT status,opened_on FROM stores WHERE store_key='id:H'").fetchone()
+    check("and is dated to that day", (row["status"], row["opened_on"]), ("active", "2026-09-10"))
+
+    # Closure still takes N collected days, the day being diffed included.
+    rest = base + [s("H", lat=41.2), s("E", trading=False)]
+    _live_day(con, "2026-09-11", rest)
+    _live_day(con, "2026-09-12", rest)
+    check("live day: two days absent declares nothing",
+          kinds(con, "2026-09-11") + kinds(con, "2026-09-12"), [])
+    _live_day(con, "2026-09-13", rest)
+    check("live day: third day absent is a closure", kinds(con, "2026-09-13"), ["closure"])
+    ev = con.execute("SELECT event_date FROM events WHERE detected_date='2026-09-13'").fetchone()
+    check("closure dated day after last seen (live)", (status("G"), ev["event_date"]), ("closed", "2026-09-11"))
 
     # Address identity: the same shop written three ways is one store, not three.
     keys = {norm_addr("133 4th Avenue, Manhattan, NY 10003"),

@@ -12,7 +12,8 @@ The rules, and why each one is conservative:
                day the collector failed is not absence: gaps are recorded, never inferred as
                closures, so a network outage cannot manufacture a wave of shutdowns.
   withdrawn    An announced store that disappeared without ever trading. A cancelled plan is
-               not a closure and must not be counted as one.
+               not a closure and must not be counted as one. A withdrawal is not final: if the
+               store is listed again it goes back to announced, or to open if it is trading.
   reopen       A closed store seen trading again.
   relocation   A closure and an opening by the same chain within R metres and D days. Emitted
                in addition to the pair, never instead of it: the pair is the evidence.
@@ -39,6 +40,25 @@ def _collected_days(con, chain_id: str, upto: str, n: int) -> list[str]:
         "SELECT DISTINCT obs_date FROM runs WHERE chain_id=? AND status='ok' AND obs_date<=?"
         " ORDER BY obs_date DESC LIMIT ?", (chain_id, upto, n)).fetchall()
     return [r["obs_date"] for r in rows]
+
+
+def _absence_window(con, chain_id: str, obs_date: str, n: int) -> list[str]:
+    """
+    name:      _absence_window
+    purpose:   The n collected days a store must be missing from before it is declared gone:
+               the day being diffed plus the n-1 successful days before it, newest first.
+    arguments: con, chain_id, obs_date (the day being diffed), n
+    returns:   list[str], shorter than n while the chain has too little history
+    effects:   None
+    other:     diff() runs only for a day whose observations are loaded, so that day is a
+               collected day whatever its run row says. The live pass marks the run 'ok' only
+               AFTER diff() returns; reading the runs table alone therefore left the day being
+               diffed out of the window, and every store first seen that day looked absent for n
+               days: a new opening was closed the day it appeared (and "reopened" the next), and
+               a new announcement was withdrawn for good. Fixed 29 Nov 2026.
+    """
+    earlier = [d for d in _collected_days(con, chain_id, obs_date, n) if d != obs_date]
+    return [obs_date] + earlier[:n - 1]
 
 
 def _emit(con, detected, event_date, chain_id, store_id, kind, details=None):
@@ -131,14 +151,28 @@ def diff(con, chain_id: str, obs_date: str, closure_n_days: int, baseline: bool)
             con.execute("UPDATE stores SET status='active' WHERE store_id=?", (sid,))
             _emit(con, obs_date, obs_date, chain_id, sid, "reopen", {"from": "temp_closed"})
             bump("reopen")
+        elif trading and prev["status"] == "withdrawn":
+            # A plan we wrote off, now trading. It never traded before, so this is its opening.
+            con.execute("UPDATE stores SET status='active', opened_on=? WHERE store_id=?", (obs_date, sid))
+            _emit(con, obs_date, obs_date, chain_id, sid, "opening",
+                  {"announced_on": prev["first_seen"], "from": "withdrawn"})
+            opened_today.append((sid, o))
+            bump("opening")
+        elif not trading and prev["status"] == "withdrawn":
+            # Listed as coming soon again: back in the pipeline, never stranded as withdrawn.
+            con.execute("UPDATE stores SET status='pre_opening' WHERE store_id=?", (sid,))
+            _emit(con, obs_date, obs_date, chain_id, sid, "announced",
+                  {"status": "coming_soon", "relisted_after": prev["last_seen"]})
+            bump("announced")
 
         if moved is not None and moved > RELOC_RADIUS_M:
             _emit(con, obs_date, obs_date, chain_id, sid, "relocation",
                   {"metres": round(moved), "same_key": True})
             bump("relocation")
 
-    # Absence. Only days we actually collected count toward the run of absences.
-    recent = _collected_days(con, chain_id, obs_date, closure_n_days)
+    # Absence. Only days we actually collected count toward the run of absences, and the day
+    # being diffed is one of them: a store seen today is never absent.
+    recent = _absence_window(con, chain_id, obs_date, closure_n_days)
     if len(recent) >= closure_n_days:
         placeholders = ",".join("?" * len(recent))
         gone = con.execute(
