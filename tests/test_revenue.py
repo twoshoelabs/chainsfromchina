@@ -192,6 +192,47 @@ def main():
     stores(con, "mn3", 10, fmt="standard")
     check("no NA anchors -> skipped", "skipped" in revenue.region_estimate(con, "mn3", "2025"), True)
 
+    # Case T1 — the trailing year. A seasonal chain is never annualized from one quarter: the
+    # estimating daily rate is the day-weighted mean of four disclosed quarters, so rate x 365 equals
+    # the four quarters added up.
+    qs, ttm = revenue.SUPERHI_QUARTERS, revenue.SUPERHI_TTM
+    val = {m: v for m, v, *_ in ttm["anchors"]}
+    by_q = [next(a[1] for a in q["anchors"] if a[0] == "auv") * q["days"] for q in qs]
+    check("four quarters cover one year", sum(q["days"] for q in qs), 365)
+    check("TTM daily rate x 365 == sum of the quarters (to rounding)",
+          abs(val["auv"] * 365 - sum(by_q)) < 0.01 * 365, True)
+    check("TTM rate sits between the weakest and strongest quarter",
+          min(b / q["days"] for b, q in zip(by_q, qs)) < val["auv"] < max(b / q["days"] for b, q in zip(by_q, qs)), True)
+    check("TTM store count is the newest quarter's", val["store_count"],
+          next(a[1] for a in qs[-1]["anchors"] if a[0] == "store_count"))
+    check("derived anchors say so and are not 'high'",
+          all(a[4] == "medium" and a[3].startswith("DERIVED") for a in ttm["anchors"] if a[0] != "store_count"), True)
+    try:
+        revenue._trailing_year(qs[:3], "bad"); short = False
+    except ValueError:
+        short = True
+    check("three quarters are refused", short, True)
+
+    # Case T2 — the pass: quarterly anchors are recorded as disclosed but never estimated on their
+    # own, the estimate runs on the trailing year, and the superseded FY estimate is retired.
+    con = fresh()
+    stores(con, "haidilao", 14)
+    con.execute("INSERT INTO revenue_estimates(brand_id,scope,period,mid,method_version) "
+                "VALUES('haidilao','us_total','2025',123735000,?)", (revenue.METHOD_VERSION,))
+    out = revenue.run(con)
+    est = con.execute("SELECT period, mid, store_count_used FROM revenue_estimates "
+                      "WHERE brand_id='haidilao' AND scope='us_total'").fetchall()
+    check("one current Haidilao estimate, on the trailing year", [(r[0], r[2]) for r in est], [("TTM-2026Q3", 14)])
+    check("US total = TTM rate x 365 x 14", round(est[0][1]), round(val["auv"] * 1000 * 365 * 14))
+    check("pass reports it", out["estimates"]["haidilao"]["period"], "TTM-2026Q3")
+    periods = {r[0] for r in con.execute(
+        "SELECT DISTINCT period FROM financial_anchors WHERE brand_id='haidilao' AND metric='auv'")}
+    check("every period's daily rate is on file", periods,
+          {"2025", "2025Q4", "2026Q1", "2026Q2", "2026Q3", "TTM-2026Q3"})
+    check("current period helper", revenue.current_period("haidilao"), "TTM-2026Q3")
+    revenue.run(con)
+    check("pass is idempotent", rows(con, "haidilao"), 15)
+
     print("\n" + ("ALL PASS" if not fails else f"{len(fails)} FAIL: " + ", ".join(fails)))
     return 1 if fails else 0
 

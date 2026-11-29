@@ -340,6 +340,17 @@ then fan out. It is the gold case:
   primary filing is recorded — a figure seen only in a search summary is not (that error is what
   removed the unverified "NA segment revenue" anchor).
 
+**Refresh basis (since 29 Nov 2026): the trailing four quarters.** Super Hi reports North America
+operating data every quarter, and the daily rate moved a long way from the FY2025 anchor (US$22.6k):
+24.1 (Q4 2025), 21.0, 20.2, 19.6 (Q1 to Q3 2026). Hot pot is seasonal, so a single quarter is never
+annualized. Each quarter's disclosed figures are recorded under their own period (`2025Q4` ...
+`2026Q3`, confidence high), and the estimate runs on a derived period `TTM-2026Q3`: the mean of the
+four quarters weighted by days in the quarter, so rate x 365 equals the four quarters summed
+(US$21.23k/day, US$7.75M a restaurant). Derived anchors are marked `DERIVED`, confidence medium, and
+show as modeled in the dossier. When the next release lands: add the quarter to `SUPERHI_QUARTERS`,
+drop the oldest, rename the period, and run `python -m chain_atlas revenue --chain haidilao`; the pass
+retires the superseded estimate. The FY2025 anchors stay on file as history.
+
 Deliverable: `financial_anchors` rows for Super Hi, a `revenue_estimates` row for US-total + each US
 Haidilao outlet, both rendered in the chain page's Pro module with the **Modeled** badge, the method
 line, and the filing citation.

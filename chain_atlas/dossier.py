@@ -96,10 +96,13 @@ def _economics(con, brand: str) -> dict:
     try:
         for r in con.execute(
                 "SELECT period, metric, value, unit, source, source_url, confidence "
-                "FROM financial_anchors WHERE brand_id=? ORDER BY metric", (brand,)):
+                "FROM financial_anchors WHERE brand_id=? ORDER BY metric, period", (brand,)):
             anchors.append({"period": r[0], "metric": r[1], "value": r[2], "unit": r[3],
                             "source": r[4], "source_url": r[5], "confidence": r[6],
-                            "tier": "modeled" if "estimate" in (r[1] or "") else "filed"})
+                            # A trailing-twelve-month figure is our average of filed quarters,
+                            # not a number the company filed.
+                            "tier": "modeled" if "estimate" in (r[1] or "")
+                                    or (r[0] or "").startswith("TTM") else "filed"})
     except Exception:                                            # noqa: BLE001
         pass
     estimate = None

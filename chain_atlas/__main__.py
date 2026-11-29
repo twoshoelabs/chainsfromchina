@@ -162,7 +162,7 @@ def main(argv=None):
     if cmd == "revenue":
         from . import db, revenue
         con = db.connect()
-        print(revenue.run(con))
+        print(revenue.run(con, chain=opt("--chain")))
         return 0
 
     if cmd == "capacity":
@@ -450,7 +450,7 @@ def main(argv=None):
     print("  centers [--min N]                               co-tenancy clusters (>=N China brands)")
     print("  export [--out DIR]                              write map/data/*.json")
     print("  demographics                                    DERIVED/MODELED: tract %Asian, metro, campus aggregates")
-    print("  revenue                                         MODELED: per-outlet + US-total revenue from filing anchors x store count")
+    print("  revenue [--chain X]                             MODELED: per-outlet + US-total revenue from filing anchors x store count")
     print("  capacity [--chain X]                             official occupant-load + TX alcohol receipts; reality-checks the revenue AUV")
     print("  fdd                                              FDD Item 19 (US per-outlet AUV) + Item 20 outlet counts, from MN franchise registry")
     print("  aggregate                                        MODELED grand total: banded US revenue across all chains (anchored + benchmark)")

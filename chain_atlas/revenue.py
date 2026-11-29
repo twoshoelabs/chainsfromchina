@@ -60,7 +60,7 @@ def _utcnow() -> str:
 SUPERHI_FY2025 = {
     "brand_id": "haidilao",
     "period": "2025",
-    "model": "restaurant_auv",   # store revenue == restaurant sales; AUV x count is clean
+    "model": "anchors_only",     # history since 29 Nov 2026: the estimate now runs on SUPERHI_TTM
     "source": "Super Hi International FY2025 results (SEC Form 6-K / press release, 31 Mar 2026)",
     "source_url": "https://www.globenewswire.com/news-release/2026/03/31/3265236/0/en/super-hi-reports-unaudited-financial-results-for-the-fourth-quarter-and-full-year-2025.html",
     # (metric, value, unit, page_ref, confidence)
@@ -72,6 +72,89 @@ SUPERHI_FY2025 = {
         ("store_count",          22.0, "restaurants", "Number of restaurants — North America, 22 as of 31 Dec 2025", "high"),
     ],
 }
+
+# Quarterly results, each VERIFIED against the company's own results release (ir.superhiinternational.com
+# / GlobeNewswire), North America rows of the "Haidilao Restaurant Performance" table. Recorded as
+# disclosed, one period per quarter. The daily rate fell every quarter of 2026 (24.1 -> 21.0 -> 20.2 ->
+# 19.6, against 22.6 for FY2025), so the FY2025 anchor had gone stale; and hot pot is seasonal (Q4 is
+# the strong quarter), so no single quarter may be annualized. The estimate therefore runs on the
+# trailing four quarters: see _trailing_year.
+def _superhi_quarter(period, days, date, url, auv, spend, turns, stores, stores_as_of):
+    q = f"Q{period[-1]} {period[:4]}"
+    return {
+        "brand_id": "haidilao", "period": period, "days": days, "model": "anchors_only",
+        "source": f"Super Hi International {q} results (company results release, {date})",
+        "source_url": url,
+        "anchors": [
+            ("auv", auv, "USD_thousands_per_day",
+             f"Operating data — North America average daily revenue per restaurant, US${auv}k ({q})", "high"),
+            ("spend_per_guest", spend, "USD",
+             f"Operating data — North America average spending per guest, US${spend} ({q})", "high"),
+            ("table_turnover", turns, "turns_per_day",
+             f"Operating data — North America average table turnover, {turns}x/day ({q})", "high"),
+            ("store_count", float(stores), "restaurants",
+             f"Number of restaurants — North America, {stores} as of {stores_as_of}", "high"),
+        ],
+    }
+
+
+_SUPERHI_IR = "https://ir.superhiinternational.com/news-releases/news-release-details/"
+SUPERHI_QUARTERS = [
+    _superhi_quarter("2025Q4", 92, "31 Mar 2026", SUPERHI_FY2025["source_url"],
+                     24.1, 41.4, 4.1, 22, "31 Dec 2025"),
+    _superhi_quarter("2026Q1", 90, "20 May 2026",
+                     _SUPERHI_IR + "super-hi-reports-unaudited-financial-results-first-quarter-2026",
+                     21.0, 41.4, 3.6, 22, "31 Mar 2026"),
+    _superhi_quarter("2026Q2", 91, "26 Aug 2026",
+                     _SUPERHI_IR + "super-hi-reports-unaudited-financial-results-second-quarter-2026",
+                     20.2, 41.0, 3.6, 22, "30 Jun 2026"),
+    _superhi_quarter("2026Q3", 92, "25 Nov 2026",
+                     _SUPERHI_IR + "super-hi-reports-unaudited-financial-results-third-quarter-2026",
+                     19.6, 41.5, 3.4, 23, "30 Sep 2026"),
+]
+
+
+def _trailing_year(quarters: list, period: str) -> dict:
+    """
+    name:      _trailing_year
+    purpose:   Build the estimating parent for a restaurant chain from its last four disclosed quarters.
+    arguments: quarters — four consecutive quarterly parents, oldest first, each with `days`;
+               period — the label the result is stored under (e.g. "TTM-2026Q3").
+    returns:   a PARENTS entry (model restaurant_auv) whose anchors are DERIVED, and say so.
+    effects:   None.
+    other:     Each figure is the mean of the four disclosed quarterly figures weighted by the calendar
+               days in each quarter, so daily rate x 365 equals the sum of the four quarters. The store
+               count is the newest quarter's. Confidence is 'medium': the inputs are disclosed, the
+               average is ours.
+    """
+    if len(quarters) != 4:
+        raise ValueError("a trailing year needs exactly four quarters")
+    days = sum(q["days"] for q in quarters)
+    span = f"{quarters[0]['period']} to {quarters[-1]['period']}"
+
+    def mean(metric):
+        vals = {q["period"]: next(a[1] for a in q["anchors"] if a[0] == metric) for q in quarters}
+        avg = round(sum(vals[q["period"]] * q["days"] for q in quarters) / days, 2)
+        return avg, " / ".join(f"{v:g}" for v in vals.values())
+
+    auv, auv_in = mean("auv"); spend, spend_in = mean("spend_per_guest"); turns, turns_in = mean("table_turnover")
+    last = next(a for a in quarters[-1]["anchors"] if a[0] == "store_count")
+    how = f"DERIVED: day-weighted mean of the four disclosed quarterly figures, {span}"
+    return {
+        "brand_id": quarters[0]["brand_id"], "period": period, "model": "restaurant_auv",
+        "source": f"Derived from Super Hi International quarterly results releases, {span} "
+                  "(day-weighted mean of the disclosed North America figures)",
+        "source_url": quarters[-1]["source_url"],
+        "anchors": [
+            ("auv", auv, "USD_thousands_per_day", f"{how} ({auv_in} US$k/day)", "medium"),
+            ("spend_per_guest", spend, "USD", f"{how} (US${spend_in})", "medium"),
+            ("table_turnover", turns, "turns_per_day", f"{how} ({turns_in} x/day)", "medium"),
+            ("store_count", last[1], last[2], last[3], "high"),
+        ],
+    }
+
+
+SUPERHI_TTM = _trailing_year(SUPERHI_QUARTERS, "TTM-2026Q3")
 
 # Pop Mart (HKEX 9992). RETAIL and multi-channel — and the channel mix is the whole point: dividing
 # ALL Americas revenue by stores implied ~US$14M/store, nonsense, because in the Americas ONLINE is
@@ -150,7 +233,15 @@ CHAGEE_FY2025 = {
 # docs/phase2_revenue_spec.md §5.4; in the aggregate they remain sector-benchmark. The US outlet counts
 # come from our own census, never these filings. Re-encode a chain here only if it later breaks out the US.
 
-PARENTS = [SUPERHI_FY2025, POPMART_FY2025, MINISO_FY2025, CHAGEE_FY2025]
+PARENTS = [SUPERHI_FY2025, *SUPERHI_QUARTERS, SUPERHI_TTM, POPMART_FY2025, MINISO_FY2025, CHAGEE_FY2025]
+
+
+def current_period(brand_id: str, default: str = "2025") -> str:
+    """The period a brand's estimate runs on: its PARENTS entry that names an estimating model."""
+    for p in PARENTS:
+        if p["brand_id"] == brand_id and p["model"] != "anchors_only":
+            return p["period"]
+    return default
 
 
 def collect(con, parent: dict, now: str | None = None) -> int:
@@ -313,7 +404,7 @@ def estimate(con, brand_id: str, period: str = "2025", now: str | None = None) -
                                                      "spend_per_guest", "table_turnover")]
     meta = {"anchors": used, "fx": "disclosed in USD", "operating_days": OPERATING_DAYS,
             "unit_economics": econ, "method": METHOD_VERSION}
-    note = f"Modeled v1: AUV US${per_mid/1e6:.2f}M x {n} US outlets = US${tot_mid/1e6:.1f}M."
+    note = f"Modeled v1 ({period}): AUV US${per_mid/1e6:.2f}M x {n} US outlets = US${tot_mid/1e6:.1f}M."
     note += (f" Reality check: ~{econ['guests_per_day']} guests/day, ~{econ['peak_seated']} seated at peak." if status
              else f" Reality check {econ.get('reason', 'unavailable')}.")
 
@@ -513,21 +604,33 @@ def region_estimate(con, brand_id: str, period: str = "2025", now: str | None = 
             "auv_usd": round(auv_usd), "basis": "na_region_apportioned", "fx_rmb_per_usd": fx}
 
 
-def run(con, now: str | None = None) -> dict:
+def run(con, now: str | None = None, chain: str | None = None) -> dict:
     """
     name:      run
     purpose:   The revenue pass. Collect every parent's anchors, then compute each parent's estimate
                with the engine its model names: restaurant-AUV for Super Hi, channel-isolated retail
                for Pop Mart. A parent whose model has no engine yet is reported as pending.
+    arguments: con; now; chain — restrict the pass to one brand (its anchors and its estimate), so a
+               refresh of one chain's filing does not also re-base every other chain on today's count.
     returns:   a dict summary.
     effects:   INSERTs into financial_anchors + revenue_estimates (both idempotent).
     """
     now = now or _utcnow()
-    wrote = collect_all(con, now)
+    parents = [p for p in PARENTS if chain in (None, p["brand_id"])]
+    wrote = sum(collect(con, p, now) for p in parents)
     estimates, pending = {}, {}
-    for p in PARENTS:
+    for p in parents:
+        if p["model"] == "anchors_only":
+            continue                    # disclosed history or inputs to a derived parent; no estimate
         if p["model"] == "restaurant_auv":
-            estimates[p["brand_id"]] = estimate(con, p["brand_id"], p["period"], now)
+            r = estimates[p["brand_id"]] = estimate(con, p["brand_id"], p["period"], now)
+            # One current estimate per brand: once the new period is written, the older period's rows
+            # go, or the aggregate and the dossier would each pick one of two. A flagged or skipped
+            # result writes nothing, so the older estimate stands until a good one replaces it.
+            if "us_total_usd_mid" in r:
+                con.execute("DELETE FROM revenue_estimates WHERE brand_id=? AND method_version=?"
+                            " AND period!=?", (p["brand_id"], METHOD_VERSION, p["period"]))
+                con.commit()
         elif p["model"] == "retail_channel":
             estimates[p["brand_id"]] = retail_estimate(con, p["brand_id"], p["period"], now)
         elif p["model"] == "retail_region":

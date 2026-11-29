@@ -224,17 +224,21 @@ def collect(con, brand_id: str, now: str | None = None, fetch_fn=None) -> dict:
 ALCOHOL_SHARE_MIN, ALCOHOL_SHARE_MAX = 0.003, 0.40
 
 
-def reconcile(con, brand_id: str, period: str = "2025") -> dict:
+def reconcile(con, brand_id: str, period: str | None = None) -> dict:
     """
     name:      reconcile
     purpose:   Cross-check the modeled AUV against each store's official TX alcohol receipts.
-    arguments: con; brand_id; period — the financial_anchors period holding the AUV.
+    arguments: con; brand_id; period — the financial_anchors period holding the AUV (default: the
+               period the brand's revenue estimate currently runs on).
     returns:   {auv_annual_usd, checks:[{store_id, trailing_12_usd, implied_alcohol_share, ok}], flags}.
     effects:   None (read-only).
     other:     implied_alcohol_share = official trailing-12-mo alcohol receipts / modeled annual AUV.
                A plausible share supports the AUV; an implausible one flags the pair. Read-only: it
                reports, and leaves the decision (and any estimate suppression) to revenue.estimate.
     """
+    if period is None:
+        from . import revenue
+        period = revenue.current_period(brand_id)
     arow = con.execute(
         "SELECT value,unit FROM financial_anchors WHERE brand_id=? AND period=? AND metric='auv'",
         (brand_id, period)).fetchone()
