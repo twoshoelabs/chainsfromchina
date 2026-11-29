@@ -209,7 +209,7 @@
   "mollytea": {
    "model": "us_franchise",
    "confidence": "medium",
-   "basis": "usa.mollytea.com US entity; 'US Franchise' positioning."
+   "basis": "usa.mollytea.com US entity; 'US Franchise' positioning. Its first US market, New York, was instead a partnership with a local operator (MHL NY LLC, four stores from late 2023) that the brand terminated and sued in 2026; the brand is re-entering New York with its own leases. See the mollytea dossier notes."
   },
   "liuyishou": {
    "model": "us_franchise",

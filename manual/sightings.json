@@ -2588,7 +2588,7 @@
    "supplied_on": "2026-10-10",
    "reviewed": "2026-11-13",
    "source": "Operator-observed Google listing (store not currently on usa.mollytea.com's collected locator).",
-   "scope": "Molly Tea (茉莉奶白) outlets the daily collected feed (usa.mollytea.com) misses, hand-verified so they still map: nine — San Gabriel, West Covina and Los Angeles/Koreatown CA, Carrollton TX, Atlanta GA, Tukwila WA, Boston (Allston) MA, Cherry Hill NJ and Rockville MD. Each auto-retires if the locator later lists it. Held out of the count: Ala Moana Center HI (coming soon) and Glendale Galleria CA (unconfirmed).",
+   "scope": "Molly Tea (茉莉奶白) outlets the daily collected feed (usa.mollytea.com) misses, hand-verified so they still map: nine counted — San Gabriel, West Covina, Los Angeles/Koreatown and Glendale Galleria CA, Carrollton TX, Atlanta GA, Tukwila WA, Boston (Allston) MA and Cherry Hill NJ. Rockville MD is kept here as a fallback but has come from the feed since 29 Nov 2026 (adapter row correction), so it retires at export. Each auto-retires if the locator later lists it. Held out of the count: Ala Moana Center HI and Fashion Valley CA (both coming soon). New York is deliberately absent: the former licensee's shops lost the brand in June 2026 and are not Molly Tea outlets (see the Pro dossier).",
    "locations": [
     {
      "name": "San Gabriel",
@@ -2601,6 +2601,7 @@
     {
      "name": "Molly Tea (Glendale Galleria)",
      "address": "1166 Galleria Way, Glendale, CA 91210",
+     "confidence": "confirmed",
      "verified_by": "Operator-observed Google listing — now open and operating (4.8★, 55 reviews, regular hours), Glendale Galleria; promoted from the 18 Oct 2026 'Coming Soon' hold (14 Nov 2026)",
      "lat": 34.1463,
      "lon": -118.2568,
@@ -2608,12 +2609,15 @@
     },
     {
      "name": "Carrollton",
-     "address": "2540 Old Denton Rd #122, Carrollton, TX 75007",
+     "address": "2540 Old Denton Rd #122, Carrollton, TX 75006",
      "confidence": "confirmed",
-     "verified_by": "Google Maps operating listing (operator-observed tight-zoom re-sweep, Oct 2026)",
+     "verified_by": "Google listing 'Molly Tea (Carrollton)' (3.7 / 232 reviews, bubble tea store, located in Carrollton Town Center, phone (214) 731-6980, posted hours, order pickup and delivery buttons, storefront photo with MOLLY TEA sign), hand-observed 29 Nov 2026 (owner screenshot). Earlier basis: Google Maps operating listing (operator-observed tight-zoom re-sweep, Oct 2026)",
      "lat": 32.98,
      "lon": -96.91,
-     "coord_src": "Google Maps place coordinates (!3d/!4d)"
+     "coord_src": "Google Maps place coordinates (!3d/!4d)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/mollytea-carrollton_google_2026-11-29.png",
+     "evidence_sha256": "60fa32f0795116a1011d9ba403e2ba560fe81ec53503df2a8bc66930b383291d"
     },
     {
      "name": "West Covina",
@@ -2646,10 +2650,13 @@
      "name": "Tukwila (Southcenter)",
      "address": "2800 Southcenter Mall Suite 121, Tukwila, WA 98188",
      "confidence": "confirmed",
-     "verified_by": "Google Maps operating listing (operator-observed dense-metro re-sweep, Oct 2026)",
+     "verified_by": "Westfield Southcenter's own tenant page for MOLLY TEA (westfield.com/en/united-states/southcenter/restaurants/molly-tea/85652) lists it as an operating tenant with daily hours, hand-observed 29 Nov 2026 (owner screenshot); owner confirms it is open. Earlier basis: Google Maps operating listing (operator-observed dense-metro re-sweep, Oct 2026)",
      "lat": 47.4576,
      "lon": -122.2594,
-     "coord_src": "Google Maps place coordinates (!3d/!4d)"
+     "coord_src": "Google Maps place coordinates (!3d/!4d)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/mollytea-southcenter_mall-site_2026-11-29.webp",
+     "evidence_sha256": "157ccb285d647c484a1f1c5aed4d9efa9574ad25ca35d5d25645bb8d015f3ff4"
     },
     {
      "name": "Boston (Allston)",
@@ -2686,6 +2693,15 @@
      "confidence": "uncertain",
      "verified_by": "Ala Moana Center directory tags MOLLY TEA 'Coming Soon' (owner-observed 13 Nov 2026) — not yet open, held out of count. Would be first HI Molly Tea.",
      "coord_src": "US Census geocoder (Ala Moana Center building)"
+    },
+    {
+     "name": "Molly Tea (Fashion Valley) — COMING SOON",
+     "address": "7007 Friars Rd, San Diego, CA 92108",
+     "lat": 32.769599,
+     "lon": -117.168698,
+     "confidence": "uncertain",
+     "verified_by": "Owner-checked 29 Nov 2026: still coming soon, not yet open, held out of count. Lead: a Molly Tea store page exists in Simon's Fashion Valley directory (simon.com/mall/fashion-valley/stores/molly-tea, seen in search results 29 Nov 2026). Would be the first San Diego Molly Tea.",
+     "coord_src": "US Census geocoder (Fashion Valley mall address)"
     }
    ]
   },
@@ -5528,6 +5544,27 @@
      "evidence_status": "filed",
      "evidence_ref": "evidence/onboarding-fengxiaozhang-2026-11/fengxiaozhang-lic_google_2026-11-28.png",
      "evidence_sha256": "b32056973d1d79b63ddd7a3d1c4cae7080b039cc90e8bd0a9ff2e0275217661e"
+    }
+   ]
+  },
+  {
+   "chain": "happylamb",
+   "supplied_on": "2026-11-29",
+   "reviewed": "2026-11-29",
+   "source": "Mall tenant directory (owner-observed) — fills a gap the Happy Lamb adapter (happylambhotpot.com/locations) misses",
+   "scope": "Happy Lamb Hot Pot (快乐小羊) outlets open but absent from the brand's own locations page: one — Tacoma Mall WA. Auto-retires if the locator later lists it.",
+   "locations": [
+    {
+     "name": "Tacoma (The Village at Tacoma Mall)",
+     "address": "4502 S Steele St, Tacoma, WA 98409",
+     "confidence": "confirmed",
+     "verified_by": "Tacoma Mall (Simon) dining directory lists Happy Lamb Hot Pot as a table-service restaurant at The Village at Tacoma Mall, with no coming-soon tag, hand-observed 29 Nov 2026 (owner screenshot); owner confirms it is open. Not on the brand's locations page as of the 29 Nov 2026 capture.",
+     "lat": 47.218164,
+     "lon": -122.468123,
+     "coord_src": "US Census geocoder (Tacoma Mall address; the restaurant's own unit is not given)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/happylamb-tacoma-mall_mall-directory_2026-11-29.webp",
+     "evidence_sha256": "4018397bc4be001f155dfc4419086a5ade434a7dcba19157f695fe65b3e39a29"
     }
    ]
   }

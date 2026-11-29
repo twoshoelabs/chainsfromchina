@@ -359,6 +359,30 @@
      "source": "Yahoo Finance (70+ locations / 25+ brands); Crunchbase (David Zhao); chubbyskewers.com; project HiBakeAdapter note; Chubby Tan = Gyutan no Lemon US distributor"
     }
    ]
+  },
+  "mollytea": {
+   "notes": [
+    {
+     "text": "New York licensee split (case study: a China brand losing, then reclaiming, a US market). Molly Tea entered New York through a partnership with a local operator, MHL NY LLC, which opened four stores from late 2023 (Flushing first, then Brooklyn and Manhattan Chinatown; a later shop near Columbia University was, per the brand, never authorized). The relationship broke down over store ownership, leases, operational control and a proposed restructuring. The brand sued in the US District Court for the Southern District of New York for trademark infringement and breach of contract, seeking more than US$5 million; on 8 Jun 2026 the court granted a preliminary injunction barring the shops from using the Molly Tea marks, branding, online accounts and delivery listings. Around 10 Jun 2026 the shops replaced the logo with question marks and kept trading as \"?\" Tea; on 11 Jun the parent announced on Xiaohongshu that it had cut ties. The operators deny wrongdoing and say the parent tried to seize the business by cutting off supplies, systems and delivery listings. The brand also alleges continued use of its recipes and training materials. No final ruling as of the report.",
+     "as_of": "2026-06-23",
+     "confidence": "medium",
+     "source": "Columbia News Service (Columbia Journalism School), 23 Jun 2026, citing court filings and the parent's Xiaohongshu statement",
+     "source_url": "https://columbianewsservice.com/2026/06/23/after-legal-dispute-the-future-is-for-new-york-citys-molly-tea-locations/"
+    },
+    {
+     "text": "Direct re-entry into New York after the split: a 10-year lease at 193 Bedford Ave, Williamsburg, Brooklyn (about 1,350 sq ft over two levels, asking rent US$375 per sq ft, opening expected fall 2026), with a second site in preparation at 862 Broadway near Union Square. The same report names Jersey City and Edison NJ as the brand's operating stores in the metro.",
+     "as_of": "2026-09-30",
+     "confidence": "medium",
+     "source": "Mann Report newswire, 30 Sep 2026 (Lee & Associates NYC lease announcement)",
+     "source_url": "https://www.mannpublications.com/mannreport/2026/09/30/molly-tea-takes-1350-square-foot-williamsburg-lease/"
+    },
+    {
+     "text": "Census treatment: the former licensee's \"?\" Tea shops are not Molly Tea outlets and are not counted; the brand's own locator lists no New York store. New York counts again only when a brand-authorized store (Williamsburg or Union Square) is verified open. Open questions to track: the outcome of the SDNY case (settlement, permanent rebrand or renewed cooperation), whether the \"?\" Tea shops survive, and whether other China brands tighten US partner contracts in response.",
+     "as_of": "2026-11-29",
+     "confidence": "high",
+     "source": "Chains From China census decision (owner, 29 Nov 2026)"
+    }
+   ]
   }
  }
 }
