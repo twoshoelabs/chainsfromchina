@@ -404,7 +404,7 @@ def main(argv=None):
         if len(argv) > 1 and argv[1] == "validate":
             print(f"news.json ok — {len(news.load().get('items', []))} item(s)")
             return 0
-        verbs = {"publish": "published", "hold": "held", "reject": "rejected"}
+        verbs = {"publish": "published", "hold": "held", "reject": "rejected", "reference": "reference"}
         if len(argv) > 1 and argv[1] in verbs:               # the approval gate: news publish <id>
             if len(argv) < 3:
                 print(f"usage: news {argv[1]} <id>")

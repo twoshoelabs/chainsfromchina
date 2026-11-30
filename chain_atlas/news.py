@@ -13,7 +13,8 @@ and differ only in who may see them:
             document says about the chain's US presence, plans and operations. Pro only, always.
   china     A source published INSIDE CHINA that says something about a chain's US expansion plans
             or status: a primary source (company announcement, exchange notice, the brand's official
-            account) or a media article (trade or business press). Each item carries `us`: our
+            account), a media article (trade or business press), or a self-published piece (a
+            creator or commentary account; kept for reference, its figures treated as claims). Each item carries `us`: our
             summary of what it says about the US. Pro only, always. A periodic report stays a
             `filing` whatever its language.
   mention   A news story that quotes or references chainsfromchina.com. Public by default.
@@ -32,8 +33,14 @@ it through `source_id`. A `quote` is optional, short, and attributed by the cita
 THE GATE. Two independent switches decide what reaches the public site:
   tier    'public' or 'pro'. A filing or china item is always 'pro'. A chain item may be marked 'pro'
           when the owner wants it kept as intelligence rather than shown.
-  status  'published', 'held' or 'rejected'. Anything a routine finds, and anything not yet looked at
-          by the owner, is 'held'. Only 'published' items are ever exported.
+  status  'published', 'held', 'reference' or 'rejected'. Anything a routine finds, and anything not
+          yet looked at by the owner, is 'held'. 'reference' is kept for internal reference and
+          awareness and is never shown at any tier. Only 'published' items are ever exported.
+
+WHAT THE SITE POSTS (owner rulings, 30 Nov 2026). Only news about particular chains: a general piece
+about China chains in the US as a group (topic 'landscape') is kept for internal reference and can
+never be public. And only recent news: the public file carries chain items from the last
+PUBLIC_WINDOW_DAYS days, counted in New York time, so an item drops off the site on its own.
 `export()` writes ONLY public + published items, field by field from an allowlist, so a Pro summary
 cannot leak into map/data even if the item shape grows. Pro items ride the tier export instead.
 
@@ -49,7 +56,9 @@ WHERE IT LIVES. Two files, split by tier, because the repository is public on Gi
 import hashlib
 import json
 import re
+from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 _ROOT = Path(__file__).resolve().parents[1]
 NEWS_PATH = _ROOT / "manual" / "news.json"       # public-tier items, committed
@@ -57,13 +66,17 @@ PRO_PATH = _ROOT / "pro" / "news.json"           # Pro-tier items, git-ignored (
 
 STREAMS = ("chain", "filing", "china", "mention")
 TIERS = ("public", "pro")
-STATUSES = ("published", "held", "rejected")
+STATUSES = ("published", "held", "reference", "rejected")
 # What a chain item is about. 'expansion' covers plans and strategy of a chain already in the US,
 # not individual openings. 'entry' is a brand announcing that it is coming to the US.
+# 'landscape' is a general piece about China chains in the US as a group; it is never public.
 TOPICS = ("offering", "collaboration", "theme", "promotion", "brand", "operations", "expansion",
-          "entry", "legal", "other")
-# Where a china item comes from: the company itself, or the press.
-SOURCE_KINDS = ("primary", "media")
+          "entry", "legal", "landscape", "other")
+PUBLIC_WINDOW_DAYS = 31    # the site posts only the most recent month of chain news
+# Where a china item comes from: the company itself, the edited press, or a self-published piece
+# (a creator or commentary account on a publishing platform). Self-published pieces are kept for
+# retrieval and reference; their figures are claims, not checked reporting.
+SOURCE_KINDS = ("primary", "media", "self_published")
 DOC_TYPES = ("quarterly", "interim", "annual", "call", "prospectus", "other")
 MENTION_HOW = ("quoted", "cited", "linked", "data_used")
 LANGS = ("en", "zh")
@@ -222,7 +235,10 @@ def validate(d: dict | None = None, chains: set | None = None) -> list:
                 errs.append(f"{at}: topic must be one of {TOPICS}")
             if not isinstance(it.get("us_relevant"), bool):
                 errs.append(f"{at}: us_relevant must be true or false")
-            elif it.get("tier") == "public" and not it["us_relevant"]:
+            if it.get("topic") == "landscape" and it.get("tier") == "public":
+                errs.append(f"{at}: a general 'landscape' piece is internal reference, never public "
+                            "(set tier to 'pro')")
+            elif isinstance(it.get("us_relevant"), bool) and it.get("tier") == "public" and not it["us_relevant"]:
                 errs.append(f"{at}: a public chain item must be about the chain's US business "
                             "(set tier to 'pro' to keep it as context)")
         elif s == "filing":
@@ -276,7 +292,7 @@ def set_status(iid: str, status: str, path: Path | None = None) -> dict:
     """
     name:      set_status
     purpose:   Move one item through the approval gate.
-    arguments: iid — the item id; status — 'published', 'held' or 'rejected'
+    arguments: iid — the item id; status — 'published', 'held', 'reference' or 'rejected'
     returns:   the updated item
     effects:   Rewrites the ledger. Raises ValueError for an unknown id or status.
     other:     'published' on a public-tier item puts it on the site at the next export.
@@ -352,16 +368,40 @@ def chain_names(ids, out_dir: Path) -> dict:
     return out
 
 
-def export(out_dir: Path, d: dict | None = None) -> dict:
+def ny_today() -> str:
+    """Today's date in New York, YYYY-MM-DD (every date on the site is New York time)."""
+    return datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+
+
+def in_public_window(item: dict, today: str | None = None) -> bool:
+    """
+    name:      in_public_window
+    purpose:   Whether a chain item is recent enough for the site.
+    arguments: item — a ledger item; today — YYYY-MM-DD (defaults to today in New York)
+    returns:   True for a chain item dated within PUBLIC_WINDOW_DAYS of today, and for every item of
+               another stream (a press mention of this site does not age out)
+    other:     A month-only date counts as the last day of that month.
+    """
+    if item.get("stream") != "chain":
+        return True
+    day = datetime.strptime(today or ny_today(), "%Y-%m-%d").date()
+    cutoff = (day - timedelta(days=PUBLIC_WINDOW_DAYS)).isoformat()
+    date = str(item.get("date") or "")
+    return (date if len(date) > 7 else date + "-31") >= cutoff
+
+
+def export(out_dir: Path, d: dict | None = None, today: str | None = None) -> dict:
     """
     name:      export
     purpose:   Write the public news file the site reads.
-    arguments: out_dir — map/data; d — the ledger (defaults to manual/news.json)
+    arguments: out_dir — map/data; d — the ledger (defaults to manual/news.json); today — the
+               New York date the one-month window is counted from (defaults to today)
     returns:   {"items": n, "chain": n, "entry": n, "mention": n} ('entry' is part of 'chain')
-    effects:   Writes out_dir/news.json holding public + published items only, plus `names`: the
+    effects:   Writes out_dir/news.json holding public + published items only, chain items limited
+               to the last PUBLIC_WINDOW_DAYS days, plus `names`: the
                display name of every chain those items mention.
     """
-    items = select(d, tier="public")
+    items = [x for x in select(d, tier="public") if in_public_window(x, today)]
     Path(out_dir).mkdir(parents=True, exist_ok=True)
     names = chain_names([c for x in items for c in x.get("chains") or []], Path(out_dir))
     (Path(out_dir) / "news.json").write_text(

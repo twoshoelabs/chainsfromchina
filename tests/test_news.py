@@ -77,6 +77,8 @@ def main():
                  us="What the article says about the US.", url="https://example.com/c")
     check("a well-formed china item is clean", problems(china), [])
     check("a china item can never be public", has(dict(china, tier="public"), "always tier 'pro'"), True)
+    check("a self-published piece is an accepted kind of china item",
+          problems(dict(china, source_kind="self_published")), [])
     check("a china item says where it comes from", has(dict(china, source_kind="rumor"), "source_kind"), True)
     check("a china item must say what it says about the US", has(dict(china, us=""), "about the US"), True)
     check("a china item may be about an untracked brand", problems(dict(china, chains=[], brands=newcomer)), [])
@@ -106,13 +108,32 @@ def main():
           sorted(x["stream"] for x in news.select(ledger, tier="pro", chain="haidilao")), ["china"])
 
     tmp = Path(tempfile.mkdtemp())
-    out = news.export(tmp, ledger)
+    out = news.export(tmp, ledger, today="2026-11-29")
     written = json.loads((tmp / "news.json").read_text(encoding="utf-8"))
     check("export counts", out, {"items": 3, "chain": 2, "entry": 1, "mention": 1})
     check("the exported file never contains a filing's US read-out",
           "What the report says about the US." in json.dumps(written), False)
     check("the exported file never contains a China-side read-out",
           "What the article says about the US." in json.dumps(written), False)
+
+    # --- what the site posts: particular chains only, and only the last month ---
+    landscape = base(topic="landscape", chains=["miniso", "popmart"], url="https://example.com/l")
+    check("a general landscape piece can never be public", has(landscape, "never public"), True)
+    check("...it is kept as internal reference", problems(dict(landscape, tier="pro", status="reference")), [])
+    ref = base(url="https://example.com/r", status="reference")
+    check("a reference item is invisible at every tier",
+          news.select({"items": [ref]}, tier="pro") + news.select({"items": [ref]}, tier="public"), [])
+    old = base(url="https://example.com/old", date="2026-10-20")
+    edge = base(url="https://example.com/edge", date="2026-10-29")
+    old_mention = dict(mention, url="https://example.com/m-old", date="2026-01-05")
+    old_mention["id"] = news.item_id(old_mention)
+    news.export(tmp, {"items": [base(), old, edge, old_mention]}, today="2026-11-29")
+    kept = sorted(x["url"] for x in json.loads((tmp / "news.json").read_text(encoding="utf-8"))["items"])
+    check("the site carries only the last month of chain news; a press mention does not age out",
+          kept, ["https://example.com/a", "https://example.com/edge", "https://example.com/m-old"])
+    check("a month-only date counts to the end of its month",
+          (news.in_public_window(base(date="2026-10"), "2026-11-29"),
+           news.in_public_window(base(date="2026-09"), "2026-11-29")), (True, False))
 
     # add(): validates, derives the id, replaces on re-add
     path = tmp / "ledger.json"

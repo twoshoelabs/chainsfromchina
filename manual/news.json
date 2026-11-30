@@ -17,6 +17,47 @@
    "stream": "chain",
    "tier": "public",
    "status": "published",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "heytea"
+   ],
+   "date": "2026-11-17",
+   "publisher": "World Coffee Portal",
+   "title": "China’s Heytea unveils Matcha Lab concept in New York",
+   "url": "https://www.worldcoffeeportal.com/news/chinas-heytea-unveils-matcha-lab-concept-in-new-york/",
+   "topic": "theme",
+   "summary": "HEYTEA opened a Matcha Lab in New York, the first store of its kind anywhere in its roughly 3,500-store network. It follows a Gelato Lab the chain opened in the same city in October 2026. The report says HEYTEA has used the US, where it arrived in December 2023, as a test bed for experimental formats, and puts its US network at 45 stores.",
+   "summary_zh": "喜茶在纽约开出抹茶 Lab，这是其全球约3,500家门店中的首家同类门店；此前在2026年10月，喜茶已在纽约开出冰淇淋 Lab。报道称，喜茶自2023年12月进入美国以来，一直把美国当作新店型的试验场，目前在美约有45家门店。",
+   "note": "Backfill 2026-11-30; page read in the browser. The 45-store figure is the publication's, lower than our census.",
+   "id": "news_6f7d9bd7c02f"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "chagee"
+   ],
+   "date": "2026-10-30",
+   "publisher": "What Now",
+   "author": "Maressa Ribeiro",
+   "title": "CHAGEE To Open At San Jose’s Westgate Center As Bay Area Expansion Continues",
+   "url": "https://whatnow.com/?p=451363",
+   "topic": "expansion",
+   "summary": "CHAGEE plans at least six stores in the San Francisco Bay Area during 2027, across San Francisco, the South Bay and the East Bay. Named sites are Westgate Center in San Jose, a unit of about 1,500 sq ft, Westfield Valley Fair in Santa Clara and Stonestown Galleria in San Francisco. Opening dates for the individual stores have not been confirmed. All of CHAGEE's current US stores are in Southern California.",
+   "summary_zh": "霸王茶姬计划2027年在旧金山湾区至少开设六家门店，覆盖旧金山、南湾和东湾。已点名的选址包括圣何塞 Westgate Center（约1,500平方英尺）、圣克拉拉 Westfield Valley Fair 和旧金山 Stonestown Galleria，各店开业日期尚未确认。霸王茶姬目前在美国的门店全部位于南加州。",
+   "note": "Backfill 2026-11-30 from the owner's note of 2026-11-29 (article text supplied by the owner). The site refuses automated access; the URL is the short form shown in search results and was not opened. The last sentence of the summary is our census, not the article.",
+   "id": "news_c92a7eece5c1"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
    "chains": [
     "miniso"
    ],
@@ -33,6 +74,109 @@
    "note": "Approved public by the owner 29 Nov 2026: a format first counts as chain news, not as a plain opening.",
    "added": "2026-11-29",
    "id": "news_1d00bed0dc70"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "bingxue"
+   ],
+   "date": "2026-10-09",
+   "publisher": "BINGXUE (company release via Media OutReach Newswire)",
+   "title": "BINGXUE Opens First U.S. Store in Davis, California: Shandong’s First Mass-Market Tea Beverage Brand Enters North America",
+   "url": "https://vietnamnews.vn/media-outreach/1801572/bingxue-opens-first-u-s-store-in-davis-california-shandong-s-first-mass-market-tea-beverage-brand-enters-north-america.html",
+   "topic": "entry",
+   "summary": "BINGXUE, a mass-market tea and ice cream chain from Shandong, opened its first US and North American store in downtown Davis, California, on 2 Oct 2026. The company says the line ran more than 50 meters and that the mayor of Davis attended the ribbon-cutting. It describes the store as its newest format at unchanged prices and says more US stores are to follow.",
+   "summary_zh": "来自山东的平价茶饮与冰淇淋连锁品牌冰雪时光（BINGXUE）于2026年10月2日在加利福尼亚州戴维斯市中心开出美国及北美首店。公司称开业当天排队超过50米，戴维斯市长出席了剪彩仪式；该店采用最新店型，价格不变，后续还将在美国开设更多门店。",
+   "note": "Backfill 2026-11-30. A company release, read on a syndicated copy (Viet Nam News); the same release ran on many sites. The store is in the census since October.",
+   "id": "news_483a58550ffa"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "insta360"
+   ],
+   "date": "2026-09-19",
+   "publisher": "Insta360 (company release via PR Newswire)",
+   "title": "Insta360 Opens First Flagship Store Outside Asia In New York's Times Square Amid Global Retail Expansion",
+   "url": "https://www.insta360.com/blog/news/new-york-city-times-square-flagship-opening.html",
+   "topic": "entry",
+   "summary": "Insta360, the Shenzhen maker of 360-degree and action cameras, opened its first US store on 19 Sep 2026 at 1515 Broadway in Times Square. The company calls it its first flagship outside Asia, following one in Tokyo in August. Commercial Observer reported in July that the lease, Insta360's first in the US, covers about 1,100 sq ft for two years.",
+   "summary_zh": "深圳全景与运动相机品牌影石 Insta360 于2026年9月19日在纽约时代广场百老汇大道1515号开出美国首店。公司称这是其亚洲以外的首家旗舰店，此前8月已在东京开出旗舰店。《Commercial Observer》7月曾报道，这是 Insta360 在美国签下的第一份租约，面积约1,100平方英尺，租期两年。",
+   "note": "Backfill 2026-11-30 from the sources read when the flagship was added (source library src_5e32e89ec925, src_34b01d23900c). Insta360's own page refuses automated access; a PR Newswire copy was read.",
+   "id": "news_6325037f1725"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "chains": [
+    "miniso"
+   ],
+   "date": "2026-09-04",
+   "lang": "en",
+   "publisher": "MARKETING-INTERACTIVE",
+   "author": "Gabriel Budi Sutrisno",
+   "title": "MINISO turns LISA partnership into global pop-up experience",
+   "url": "https://www.marketing-interactive.com/miniso-turns-lisa-partnership-into-global-pop-up-experience",
+   "topic": "collaboration",
+   "us_relevant": true,
+   "summary": "MINISO turned its collaboration with K-pop star LISA into a touring pop-up, starting in Bangkok on 1 Sep 2026 and moving through Japan, China and Indonesia. The US leg was announced to begin on 6 Nov 2026 at three malls: Fashion Show Las Vegas, Irvine Spectrum Center and The Shops at Santa Anita near Los Angeles, with Mexico to follow.",
+   "summary_zh": "名创优品把与K-pop歌手LISA的联名做成全球巡回快闪，2026年9月1日从曼谷起步，随后进入日本、中国和印度尼西亚。按公布的计划，美国站自2026年11月6日起在三家商场开展：拉斯维加斯 Fashion Show、尔湾 Irvine Spectrum Center 和洛杉矶附近的 The Shops at Santa Anita，之后还将前往墨西哥。",
+   "note": "Lead from the CFC News Sweep run of 2026-11-30 (listed there as unconfirmed because License Global refused access). Confirmed 2026-11-30 against this article and MINISO's own release. The article predates the US leg: it reports the announced plan, not that the US pop-ups opened.",
+   "added": "2026-11-30",
+   "id": "news_0902a773c42d"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "miniso"
+   ],
+   "date": "2026-06-26",
+   "publisher": "Retail TouchPoints",
+   "author": "Kate Robertson",
+   "title": "Inside Miniso's Bet on IP and Brick-and-Mortar in the U.S.",
+   "url": "https://www.retailtouchpoints.com/features/inside-minisos-bet-on-ip-and-brick-and-mortar-in-the-u-s/620200/",
+   "topic": "expansion",
+   "summary": "MINISO's US chief executive, Tom Bartlebaugh, said the chain aims to add about 100 US stores in 2026, taking it from roughly 380 to about 480. He and the chief marketing officer described a US model built on seasonal events and licensed characters, and a move to large experiential stores: a 15,000 sq ft MINISO LAND in Columbus, Ohio, an enlarged store at American Dream in New Jersey, and one planned for Las Vegas.",
+   "summary_zh": "名创优品美国首席执行官 Tom Bartlebaugh 表示，2026年计划在美国新开约100家门店，门店数由约380家增至约480家。他与首席营销官介绍了以节令和授权IP为核心的美国打法，并称将转向大型体验店：俄亥俄州哥伦布的1.5万平方英尺 MINISO LAND、新泽西州 American Dream 扩大后的门店，以及计划中的拉斯维加斯门店。",
+   "note": "Backfill 2026-11-30; page read in the browser. Store counts are the company's own round figures.",
+   "id": "news_934c47e2f4d0"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "lang": "en",
+   "us_relevant": true,
+   "added": "2026-11-30",
+   "chains": [
+    "cotti"
+   ],
+   "date": "2026-06-08",
+   "publisher": "Daily Coffee News",
+   "author": "Nick Brown",
+   "title": "China's Cotti Coffee Has Been Quietly Growing Throughout the U.S.",
+   "url": "https://dailycoffeenews.com/2026/06/08/chinas-cotti-coffee-has-been-quietly-growing-throughout-the-u-s/",
+   "topic": "brand",
+   "summary": "A review of public records finds Cotti Coffee building its US business through a set of Delaware companies: a franchisor, Cotti Partners LLC, and an affiliate, Cotti Tech LLC, that licenses most existing shops. Its 2026 franchise disclosure document listed 25 licensed locations and one company-owned store in Los Angeles. Records point to at least 29 US locations, a count the publication could not confirm, with more planned in California.",
+   "summary_zh": "《Daily Coffee News》查阅公开记录后发现，库迪咖啡通过多家特拉华州公司在美国布局：特许经营方 Cotti Partners LLC，以及向现有多数门店发放授权的关联公司 Cotti Tech LLC。其2026年特许经营披露文件列出25家授权门店和1家位于洛杉矶的直营店。记录显示库迪在美至少有过29家门店（该媒体未能独立核实），并计划在加州继续开店。",
+   "note": "Backfill 2026-11-30; page read in the browser. Older than the other items (June 2026) but the fullest public account of Cotti's US structure.",
+   "id": "news_cc1e510e8af3"
   }
  ]
 }

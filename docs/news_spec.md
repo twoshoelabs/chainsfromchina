@@ -36,8 +36,11 @@ Citation metadata (`date`, `publisher`, `author`, `title`, `url`, `lang`) plus *
 the article text. An optional `quote` is capped at 15 words. Stream-specific fields:
 
 - `chain`: `topic` (offering, collaboration, theme, promotion, brand, operations, expansion, entry,
-  legal, other) and `us_relevant` (true or false).
-- `china`: `source_kind` (primary or media) and `us`.
+  legal, landscape, other) and `us_relevant` (true or false).
+- `china`: `source_kind` (primary, media or self_published) and `us`. A self-published piece is a
+  creator or commentary account on a publishing platform (Sohu, Autohome's Chejiahao, Baijiahao and
+  the like): kept for retrieval and reference, with its figures recorded as claims. Its full text
+  goes in the source library and the item points at it through `source_id`.
 - `filing`: `doc_type` (quarterly, interim, annual, call, prospectus, other), `period`, and `us`.
 - `mention`: `how` (quoted, cited, linked, data_used); `url` is required.
 
@@ -54,8 +57,17 @@ Two switches decide what reaches the site:
 
 - `tier`: `public` or `pro`. A filing or a China-side source is always `pro`. A public chain item must be about the
   chain's US business; news about a tracked chain elsewhere is kept as `pro` context.
-- `status`: `published`, `held` or `rejected`. Anything a routine finds, and anything the owner has
-  not approved, is `held`.
+- `status`: `published`, `held`, `reference` or `rejected`. Anything a routine finds, and anything
+  the owner has not approved, is `held`. `reference` is kept for internal reference and awareness and
+  is never shown at any tier.
+
+Two owner rulings of 30 Nov 2026 decide what the site posts:
+
+- **Particular chains only.** A general piece about China chains in the US as a group takes topic
+  `landscape`. It can never be public: file it as tier `pro`, status `reference`.
+- **The last month only.** The public file carries chain items dated within 31 days of today in New
+  York time, so an item drops off the landing page and the chain pages on its own. A press mention
+  of this site does not age out. Older chain-specific items stay in the ledger as `reference`.
 
 `python -m chain_atlas export` writes `map/data/news.json` with **public + published** items only,
 copied field by field from an allowlist. Pro items ride the tier export (`export-tier pro`), where
@@ -72,6 +84,7 @@ python -m chain_atlas news validate
 python -m chain_atlas news publish <id>    # approve: a public item goes on the site at the next export
 python -m chain_atlas news hold <id>
 python -m chain_atlas news reject <id>     # kept in the ledger so a sweep does not propose it again
+python -m chain_atlas news reference <id>  # keep for internal reference; never shown
 ```
 
 Items are added with `news.add(item)`; the id is derived from the citation, so re-adding the same
