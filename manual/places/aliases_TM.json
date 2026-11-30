@@ -1,0 +1,17 @@
+{
+ "_readme": [
+  "TURKMENISTAN: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "офис",
+  "склад",
+  "завод",
+  "сервисный центр",
+  "ремонт",
+  "представительство",
+  "товарищество"
+ ],
+ "chains": {
+ }
+}

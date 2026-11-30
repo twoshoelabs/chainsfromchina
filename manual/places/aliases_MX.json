@@ -1,0 +1,23 @@
+{
+ "_readme": [
+  "MEXICO: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "oficina",
+  "oficinas",
+  "bodega",
+  "almacen",
+  "fabrica",
+  "corporativo",
+  "sa de cv",
+  "s a de c v",
+  "centro de servicio",
+  "distribuidor",
+  "reparacion"
+ ],
+ "chains": {
+  "anta": {"queries": ["Anta Sports", "安踏"], "match": ["anta sports", "安踏"], "weak": ["anta"], "note": "Anta is a place name and a shop name in Mexico (Abarrotes Anta, Campo Anta)."},
+  "popmart": {"add_reject": ["hr"], "note": "'HR Pop Mart' is a Mexican reseller with many kiosks, not Pop Mart."}
+ }
+}

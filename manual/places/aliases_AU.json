@@ -1,0 +1,13 @@
+{
+ "_readme": [
+  "AUSTRALIA: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "pty ltd",
+  "pty"
+ ],
+ "chains": {
+  "lining": {"queries": ["Li-Ning", "李宁"], "match": ["李宁", "李寧", "li ning badminton", "li ning sports", "li ning store"], "weak": ["li ning"], "note": "In English 'lining' is a trade (interior lining, van lining): the Oceania run counted more than a dozen such firms in Australia. The bare name only goes to review here."}
+ }
+}

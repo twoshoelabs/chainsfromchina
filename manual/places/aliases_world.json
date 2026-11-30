@@ -1,0 +1,48 @@
+{
+ "_readme": [
+  "RULES FOR MARKETS WHERE A BRAND'S LATIN NAME IS ALSO AN ORDINARY WORD OR A SURNAME",
+  "(English, Spanish, French, Arabic and Russian-speaking countries). A country file takes this",
+  "layer by saying \"inherits\": \"world\"; it sits between aliases_common.json and that file.",
+  "",
+  "The pattern is the same throughout: only the Chinese name, or the Latin name with its",
+  "product word (\"Zhang Liang Malatang\"), counts; the bare Latin name sends a listing to review.",
+  "Luckin and CHAGEE have company stores in none of these markets as of Nov 2026, so their",
+  "names never count here."
+ ],
+ "non_outlet_terms": [
+  "inc",
+  "llc",
+  "ltd",
+  "corp",
+  "corporation",
+  "limited",
+  "showroom office",
+  "repair",
+  "service point"
+ ],
+ "chains": {
+  "hla": {"queries": ["HLA 海澜之家", "海澜之家"], "match": ["海澜之家", "海瀾之家", "hla menswear"], "weak": ["hla"], "reject": ["assurance", "insurance", "hong leong", "takaful", "agency"], "note": "HLA is the initials of many firms and labs; the bare letters only go to review."},
+  "moco": {"queries": ["MO&Co."], "match": ["mo&co"], "weak": ["moco"], "reject": ["loco moco", "museum", "landscapes", "the mo co"], "note": "Loco moco is a Hawaiian dish and Moco a museum; only 'MO&Co' counts."},
+  "luckycup": {"queries": ["Lucky Cup coffee 幸运咖", "幸运咖"], "match": ["幸运咖", "幸運咖"], "weak": ["lucky cup", "luckycup"], "note": "'Lucky Cup' is an ordinary cafe name in English."},
+  "zhangliang": {"queries": ["Zhang Liang Malatang", "张亮麻辣烫"], "match": ["张亮", "張亮", "zhang liang malatang", "zhangliang malatang", "zhang liang mala tang", "zhangliang mala tang", "zhang liang spicy hot pot"], "weak": ["zhang liang", "zhangliang"], "reject": ["dr", "md", "dds", "clinic", "dental", "law", "lawyer", "realty", "realtor", "acupuncture", "cpa", "insurance"], "note": "Zhang Liang is a common personal name."},
+  "littlesheep": {"queries": ["Little Sheep hot pot", "小肥羊"], "match": ["小肥羊", "little sheep mongolian", "little sheep hot pot", "little sheep hotpot"], "weak": ["little sheep"], "reject": ["快乐小羊", "happy lamb"], "note": "Nurseries and wool shops are called Little Sheep."},
+  "cotti": {"queries": ["Cotti Coffee", "库迪咖啡"], "match": ["cotti coffee", "库迪", "庫迪"], "weak": ["cotti"], "note": "Cotti is a surname and a restaurant franchisee's name."},
+  "yangguofu": {"queries": ["YGF Malatang", "杨国福麻辣烫"], "match": ["ygf malatang", "ygf mala tang", "yang guo fu", "yangguofu", "杨国福", "楊國福"], "weak": ["ygf"]},
+  "tenseconds": {"queries": ["Ten Seconds Yunnan Rice Noodle", "十秒到"], "match": ["ten seconds yunnan", "ten seconds rice noodle", "shimiaodao", "十秒到"], "weak": ["ten seconds"]},
+  "manner": {"queries": ["Manner Coffee"], "match": ["manner coffee"], "weak": ["manner"]},
+  "xiaomi": {"queries": ["Xiaomi Store", "小米之家"], "match": ["xiaomi store", "xiaomi exclusive", "mi store", "小米之家"], "weak": ["xiaomi", "小米", "mi home"], "note": "Phone shops everywhere carry the Xiaomi name. Only brand-store wording counts; the rest goes to review. 'Mi Home' is also an English and Spanish phrase."},
+  "lining": {"add_reject": ["dr", "md", "dds", "clinic", "dental", "law", "lawyer", "realty", "realtor", "acupuncture", "cpa", "insurance"], "note": "Li Ning is also a personal name."},
+  "popmart": {"add_reject": ["gas", "convenience", "liquor", "food mart", "grocery"], "note": "Pop Mart is also a convenience-store name."},
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "No company stores in these markets as of Nov 2026 (the US ones are outside this layer's regions)."},
+  "chagee": {"queries": ["Chagee", "霸王茶姬"], "match": [], "weak": ["chagee", "霸王茶姬"], "note": "No company stores in these markets as of Nov 2026."},
+  "teapulse": {"queries": ["悸动烧仙草"], "match": ["悸动烧仙草", "悸動燒仙草"], "weak": ["teapulse", "tea pulse"]},
+  "shuyi": {"queries": ["Shuyi Tealicious", "书亦烧仙草"], "match": ["shuyi tealicious", "shuyi grass jelly", "书亦", "書亦"], "weak": ["shuyi"], "reject": ["dr", "md", "dds", "clinic", "dental", "law", "lawyer", "realty", "realtor", "acupuncture", "cpa", "insurance"]},
+  "manling": {"queries": ["Manling Congee", "曼玲粥店"], "match": ["manling congee", "曼玲粥"], "weak": ["manling"], "reject": ["dr", "md", "dds", "clinic", "dental", "law", "lawyer", "realty", "realtor", "acupuncture", "cpa", "insurance"]},
+  "zhengxin": {"queries": ["Zhengxin Chicken Steak", "正新鸡排"], "match": ["zhengxin chicken", "正新鸡排", "正新雞排"], "weak": ["zhengxin"]},
+  "balabala": {"queries": ["Balabala kids 巴拉巴拉"], "match": ["巴拉巴拉", "balabala kids"], "weak": ["balabala", "semir", "森马"]},
+  "taier": {"queries": ["Tai Er 太二酸菜鱼", "太二酸菜鱼"], "match": ["太二", "tai er sauerkraut", "tai er pickled fish", "taier sauerkraut"], "weak": ["tai er", "taier"], "reject": ["al taier", "泰二"], "note": "Gulf run: 'Al Taier' (the bird) names laundries, barbers and supermarkets across the UAE."},
+  "walaida": {"queries": ["蛙来哒", "WALAIDA 蛙来哒"], "match": ["蛙来哒", "蛙來噠"], "weak": ["walaida"], "reject": ["al walaida", "majboos"], "note": "Gulf run: 'Al Walaida' (mother's) is a restaurant name in Qatar."},
+  "anta": {"add_reject": ["skechers", "umbro"], "note": "Multi-brand dealers list ANTA beside other brands in their name."},
+  "chajiu": {"add_reject": ["rebranded"], "note": "A Canadian shop lists itself as 'rebranded from Jo's Cha'."}
+ }
+}

@@ -327,6 +327,22 @@
   "MK": {
    "name": "North Macedonia",
    "region": "Europe"
+  },
+  "KW": {
+   "name": "Kuwait",
+   "region": "Gulf"
+  },
+  "BH": {
+   "name": "Bahrain",
+   "region": "Gulf"
+  },
+  "OM": {
+   "name": "Oman",
+   "region": "Gulf"
+  },
+  "KG": {
+   "name": "Kyrgyzstan",
+   "region": "Central Asia"
   }
  },
  "chains": {
@@ -2886,15 +2902,15 @@
   {
    "chain": "ningji",
    "market": "AU",
-   "status": "announced",
+   "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-10-13",
-   "note": "Among ~18 signed overseas stores reported Jul 2026 (Australia, New Zealand, Malaysia, Singapore); not yet open.",
+   "first_opened": "2025-10",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "A first Sydney store was in trial operation in Oct 2025 (Jimu News, 15 Oct 2025); no address, operator or count was given. Earlier reported among about 18 signed overseas stores.",
    "sources": [
-    "https://www.foodtalks.cn/news/58385"
+    "https://www.ctdsb.net/c1666_202510/2566779.html"
    ]
   },
   {
@@ -3227,13 +3243,13 @@
    "market": "AU",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2023-02",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-09-21",
-   "note": "Australia named among the 13 countries in the overseas estate; no opening date found.",
+   "reviewed": "2026-11-30",
+   "note": "First Australian store opened at World Square, Sydney, about 17 Feb 2023 (Inside Retail). Australia is among the countries in Mixue's overseas estate; no country count is published.",
    "sources": [
-    "https://www.chinadaily.com.cn/a/202604/14/WS69dd9975a310d6866eb433d1.html"
+    "https://insideretail.asia/2023/02/17/chinese-tea-chain-mixue-opens-its-first-australia-location-in-sydney/"
    ]
   },
   {
@@ -3343,26 +3359,32 @@
    "market": "CA",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2023",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-09-21",
+   "reviewed": "2026-11-30",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cotti_Coffee"
-   ]
+    "https://cadillacfairview.com/retail/news/cf-fairview-mall-cotti-coffee/",
+    "https://nomsmagazine.com/?p=67222"
+   ],
+   "note": "The CF Fairview Mall store opened 7 Nov 2023 as the third in Canada, all then in Greater Toronto (Cadillac Fairview); British Columbia followed with Burnaby on 30 Dec 2025. No Canadian store list or count was found."
   },
   {
    "chain": "cotti",
    "market": "AU",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 16,
+   "first_opened": "2024-02",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-09-21",
+   "reviewed": "2026-11-30",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cotti_Coffee"
-   ]
+    "https://www.beanscenemag.com.au/cotti-coffee-to-open-first-adelaide-location/",
+    "https://insideretail.com.au/stores/chinas-cotti-coffee-launches-in-australia-202402"
+   ],
+   "locations_floor": true,
+   "locations_as_of": "2026-02",
+   "note": "At least 16: BeanScene (17 Feb 2026) reported more than 16 Sydney locations, with stores also in Melbourne, Perth and Queensland and a first Adelaide store planned. First store Cabramatta, Sydney, Feb 2024. No company store list could be opened."
   },
   {
    "chain": "cotti",
@@ -3382,10 +3404,10 @@
    "market": "AE",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2024-03",
+   "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-10-02",
+   "reviewed": "2026-11-30",
    "note": "Several Dubai stores — first Middle East store in Deira/Business Village (Mar 2024), then Dubai Internet City / Knowledge Park, and a Dubai Mall flagship; 4+ UAE outlets.",
    "sources": [
     "https://gulfnews.com/business/corporate-news/cotti-coffee-accelerates-global-footprint-with-flagship-store-in-iconic-dubai-mall-1.500373885"
@@ -3437,15 +3459,17 @@
    "chain": "miniso",
    "market": "AU",
    "status": "present",
-   "locations": null,
+   "locations": 61,
    "first_opened": null,
    "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-21",
-   "note": "Melbourne flagship cited in quarterly commentary.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "61 stores on MINISO Australia's own store locator (read 30 Nov 2026): New South Wales 28, Victoria 19, Queensland 7, South Australia 4, Western Australia 2, ACT 1. Its own site says '60+'. Operated by Miniso Winky Australia Pty Ltd. The first Australian MINISO LAND opened at Westfield Chatswood in Nov 2025.",
    "sources": [
-    "https://www.benzinga.com/news/26/09/61862221/miniso-group-holding-reports-q2-2026-results-full-earnings-call-transcript"
-   ]
+    "https://miniso-au.com/find-our-store/",
+    "https://miniso-au.com/our-story/"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "miniso",
@@ -3465,14 +3489,18 @@
    "chain": "miniso",
    "market": "CA",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-21",
+   "locations": 132,
+   "first_opened": "2017-04",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
    "sources": [
-    "https://en.wikipedia.org/wiki/MINISO"
-   ]
+    "https://miniso-ca.com",
+    "https://www.closeby.co/embed/dc22544199a715dc98a71183b8644462",
+    "https://retail-insider.com/retail-insider/2017/05/miniso-2/"
+   ],
+   "locations_as_of": "2026-11",
+   "note": "132 locations on MINISO Canada's own store locator (read 30 Nov 2026): Ontario 52, Quebec 28, British Columbia 25, Alberta 15, and the rest across Manitoba, New Brunswick, Saskatchewan and Nova Scotia. The list does not separate store formats. First store Apr 2017 on West Broadway, Vancouver; a franchise model under Miniso Lifestyle Canada."
   },
   {
    "chain": "miniso",
@@ -3583,30 +3611,32 @@
    "chain": "popmart",
    "market": "CA",
    "status": "present",
-   "locations": null,
-   "locations_as_of": "2026-01",
+   "locations": 7,
+   "locations_as_of": "2026-11",
    "first_opened": "2025-12",
    "precision": "month",
-   "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "First store opened Dec 2025 (CF Richmond Centre, Vancouver); about three stores.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "7 stores on Pop Mart's own Canadian store list (read 30 Nov 2026): Richmond Centre, Metrotown, Toronto Premium Outlets, Scarborough Town Centre, Sherway Gardens, Fairview and Toronto Eaton Centre. Seven Robo Shop kiosks are listed separately and not counted. First store CF Richmond Centre, Dec 2025; ten Canadian leases were reported signed by Jul 2026.",
    "sources": [
-    "https://www.popmart.com/"
+    "https://www.popmart.com/ca/store-list"
    ]
   },
   {
    "chain": "popmart",
    "market": "AU",
    "status": "present",
-   "locations": 6,
-   "locations_as_of": "2026-01",
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Aggregator count; see JP note.",
+   "locations": 16,
+   "locations_as_of": "2026-11",
+   "first_opened": "2022-08",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "16 permanent stores on Pop Mart's own Australian store list (read 30 Nov 2026), the same 16 that appear on its store-pickup list: seven in Sydney, five in Melbourne, three in Brisbane and Pacific Fair on the Gold Coast. Two more rows tagged as stores look like a mis-tagged Roboshop and a relocation duplicate and are left out; 42 Roboshop kiosks are not counted. First store Chadstone, Melbourne, 20 Aug 2022. Company-run. Replaces an aggregator figure of 6.",
    "sources": [
-    "https://smartbuy.alibaba.com/popmart/where's-pop-mart"
+    "https://www.popmart.com/au/store-list",
+    "https://www.popmart.com/au/store-pickup/list",
+    "https://www.aap.com.au/aapreleases/cision20220822ae50698"
    ]
   },
   {
@@ -3673,10 +3703,10 @@
    "market": "CA",
    "status": "present",
    "locations": 6,
-   "first_opened": "2023",
-   "precision": "year",
+   "first_opened": "2023-10",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-11-21",
+   "reviewed": "2026-11-30",
    "note": "6 stores nationwide per HEYTEA's Feb 2026 press release. Entered Canada via Vancouver in 2023; expanded across the Vancouver and Toronto areas; first Canadian HEYTEA Lab opened at CF Toronto Eaton Centre 16 Feb 2026.",
    "sources": [
     "https://www.streetinsider.com/Press+Releases/HEYTEA+Ramps+Up+International+Expansion+With+New+Stores+in+the+UK,+Australia+and+Canada/22317447.html",
@@ -3782,16 +3812,15 @@
    "chain": "haidilao",
    "market": "CA",
    "status": "present",
-   "locations": 6,
-   "locations_as_of": "2026-09-21",
-   "first_opened": null,
-   "precision": null,
+   "locations": 7,
+   "locations_as_of": "2026-11",
+   "first_opened": "2018",
+   "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-09-21",
-   "note": "Count read on 21 Sep 2026 from Super Hi's own /eportal/earth/list endpoint, which backs the 'Global Stores' panel on its corporate site. CAVEAT WORTH KEEPING: the field names are swapped in their CMS — the store count sits in a field called `ownedCountries` and the city count in `ownedCities`. Read literally it is nonsense (Singapore in 17 countries). The reading used here is checked by arithmetic: the second field sums to 114 across 14 countries, against the site's own headline of '110+ global stores' in '14 operating countries'. The Cambodia row is corrupt — the global total was typed into its city field — and is ignored. Two years stale; re-check against Super Hi's latest filing.",
+   "reviewed": "2026-11-30",
+   "note": "7 restaurants on Haidilao's own Canada store page (read 30 Nov 2026): Vancouver West Broadway, Richmond, Burnaby Brentwood, Montreal, Markham, Scarborough and downtown Toronto. First restaurant Richmond, BC, Dec 2018.",
    "sources": [
-    "https://www.superhiinternational.com/eportal/earth/list?country=SuperHi&language=en-SuperHi",
-    "https://thebambooworks.com/super-hi-boils-up-overseas-with-new-york-listing-application/"
+    "https://www.haidilao-inc.com/ca/serve/storeSearch"
    ]
   },
   {
@@ -3830,15 +3859,18 @@
    "chain": "haidilao",
    "market": "AE",
    "status": "present",
-   "locations": null,
+   "locations": 2,
    "first_opened": null,
    "precision": null,
    "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "Dubai — The Dubai Mall (first UAE branch), Dubai Festival City Mall and Downtown Dubai; all-halal.",
+   "reviewed": "2026-11-30",
+   "note": "At least 2: Super Hi's own store finder (read 30 Nov 2026) lists The Dubai Mall and Dubai Festival City Mall; the finder runs behind its filings overall. Super Hi reports the UAE only inside 'Others' (12 restaurants with Australia and the UK at 30 Jun 2026). All-halal; company-run.",
    "sources": [
-    "https://www.visitdubai.com/en/restaurants/haidilao-dubai"
-   ]
+    "https://www.superhiinternational.com/serve/storeSearch",
+    "https://www.thedubaimall.com/en/shop/hai-di-lao"
+   ],
+   "locations_floor": true,
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "yangs",
@@ -3980,17 +4012,16 @@
    "chain": "juewei",
    "market": "CA",
    "status": "present",
-   "locations": null,
+   "locations": 4,
    "first_opened": "2022",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-21",
-   "note": "Confirmed present in Metro Vancouver, BC (not just 'named in a list'): Juewei broke ground in North America with a Delta production plant and ~4 retail outlets from Apr 2022, including a store at 1280 Robson St, Vancouver. No store traceable in Toronto. Trades as Juewei; China-origin duck-neck chain.",
+   "reviewed": "2026-11-30",
+   "note": "Four storefronts in Metro Vancouver (Vancouver, Burnaby, Richmond, Coquitlam) opened in Apr 2022 alongside a production plant in Delta, per Trade and Invest BC (16 Aug 2023). Not re-confirmed since.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Juewei_Duck_Neck",
-    "https://www.juewei.com.sg/",
     "https://www.britishcolumbia.ca/news-stories/juewei-food-co-adding-flavour-to-b-c-s-food-scene/"
-   ]
+   ],
+   "locations_as_of": "2023-08"
   },
   {
    "chain": "nayuki",
@@ -5549,15 +5580,17 @@
    "chain": "mixue",
    "market": "MX",
    "status": "present",
-   "locations": null,
+   "locations": 1,
    "first_opened": "2026-02-13",
    "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "First Mexico store opened 13 Feb 2026 in Mexico City's historic center.",
+   "reviewed": "2026-11-30",
+   "note": "First Mexico store opened in Feb 2026 at Monte de Piedad 15 in Mexico City's historic center (Expansion, 17 Feb 2026); a franchise model. Later openings are reported but not confirmed, so at least 1.",
    "sources": [
-    "https://www.mexcham.org/mixue-debuts-in-mexico-with-first-store-in-historic-center/"
-   ]
+    "https://expansion.mx/empresas/2026/02/17/mixue-llega-mexico-cadena-china-helados-8-pesos"
+   ],
+   "locations_floor": true,
+   "locations_as_of": "2026-02"
   },
   {
    "chain": "mixue",
@@ -5950,15 +5983,17 @@
    "chain": "miniso",
    "market": "MX",
    "status": "present",
-   "locations": null,
+   "locations": 221,
    "first_opened": "2016",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "MINISO's largest Latin America market (~230 stores targeted for 2025).",
+   "reviewed": "2026-11-30",
+   "note": "221 branches on MINISO Mexico's own store locator (read 30 Nov 2026, summed across states): Mexico City 47, State of Mexico 27, Jalisco 17, Quintana Roo 14, Nuevo Leon 13. The company speaks of 'more than 200 stores'. The list includes airport units and one branch that may sit inside a Chedraui Selecto supermarket. MINISO's largest market in Latin America; first stores late 2016.",
    "sources": [
-    "https://www.miniso.com/"
-   ]
+    "https://www.miniso.com.mx/localizador-de-tiendas",
+    "https://www.cronica.com.mx/negocios/2026/10/31/miniso-cumple-10-anos-en-mexico-de-las-compras-por-impulso-a-las-tiendas-inmersivas/"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "miniso",
@@ -7187,16 +7222,16 @@
    "chain": "zhangliang",
    "market": "AU",
    "status": "present",
-   "locations": null,
+   "locations": 19,
    "first_opened": "2020",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "In Australia since 2020 — Queensland stores in Sunnybank (Brisbane, the first) and Southport (Australia Fair Metro, Gold Coast), among others.",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "19 stores per the brand's own global store page (read 30 Nov 2026; the page is undated and its list shows 20 rows, one of them doubtful): Sydney, Canberra, Brisbane, Perth, Melbourne and the Gold Coast. In Australia since 2020, starting at Sunnybank, Brisbane.",
    "sources": [
-    "https://foodgoldcoast.com.au/zhang-liang-malatang/",
-    "https://www.indailyqld.com.au/theweekendedition-goldcoast/directory/zhang-liang-malatang"
-   ]
+    "https://www.zlmlt.com/global_stores.html"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "zhangliang",
@@ -7333,15 +7368,20 @@
    "chain": "anta",
    "market": "AE",
    "status": "present",
-   "locations": null,
+   "locations": 4,
    "first_opened": null,
    "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "Anta brand store at Dubai Hills Mall (also listed for Mall of Arabia Dubai).",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "At least 4 ANTA-named mall stores, confirmed one by one: Dubai Hills Mall and The Dubai Mall (Emaar's directory), The Galleria Al Maryah Island, and Al Ghurair Centre (opened 10 Dec 2025). No brand store list exists. Run by Brandfolio, Dubai. A multi-brand dealer listing ANTA beside other brands is not counted.",
    "sources": [
-    "https://www.dubaihillsmall.ae/shop/anta/295/"
-   ]
+    "https://www.emaarmalls.ae/shop-detail/anta/5848/",
+    "https://www.thegalleria.ae/en/store/anta",
+    "https://sport360.com/article/regional-article/349689/anta-opens-new-store-at-al-ghurair-centre-in-dubai",
+    "https://antasports.me/"
+   ],
+   "locations_floor": true,
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "jnby",
@@ -7362,14 +7402,14 @@
    "market": "AE",
    "status": "present",
    "locations": 3,
-   "first_opened": "2023-04",
+   "first_opened": "2017-08",
    "precision": "month",
-   "confidence": "medium",
-   "reviewed": "2026-11-21",
-   "note": "The Dubai Mall flagship (opened Apr 2023) remains, joined by newer Dubai stores at Ibn Battuta Mall (Oct 2025) and Al Ghurair Centre (Jan 2026); at least three Xiaomi Stores in Dubai.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "3 stores on Xiaomi's own UAE store list (read 30 Nov 2026), each tagged Official Xiaomi Store: Marina Mall Abu Dhabi, Al Ghurair Centre (opened 10 Jan 2026) and Ibn Battuta Mall. The Dubai Mall flagship is not on the list, so whether it still trades is not confirmed. First Mi Store: Burjuman, Dubai, 10 Aug 2017, with distributor TASK.",
    "sources": [
-    "https://www.thenationalnews.com/business/technology/2023/04/27/xiaomi-opens-biggest-middle-east-store-in-dubai-to-boost-regional-footprint/",
-    "https://www.mi.com/ae-en/event/xiaomi-store2-grand-opening"
+    "https://www.mi.com/ae-en/store/xiaomi-store/",
+    "https://www.zawya.com/en/press-release/xiaomi-opens-regions-first-mi-store-in-uae-worlds-top-smartphone-market-coyrlm4z"
    ],
    "locations_as_of": "2026-11"
   },
@@ -7377,15 +7417,17 @@
    "chain": "huawei",
    "market": "AE",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 7,
+   "first_opened": "2017",
+   "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "Multiple Huawei Experience Stores — Dubai Mall, City Centre Deira, Mall of the Emirates, Mirdif City Centre.",
+   "reviewed": "2026-11-30",
+   "note": "7 stores on Huawei's own UAE retail page (read 30 Nov 2026), each named HUAWEI Authorized Experience Store for its mall: Dubai Mall, Mall of the Emirates, City Centre Deira, City Centre Mirdif, Yas Mall, The Galleria Al Maryah Island and City Centre Al Zahia. No dealer name appears; the sign rests on the list's store names. The Dubai Mall store dates from Nov 2017 and reopened upgraded in Oct 2025.",
    "sources": [
-    "https://consumer.huawei.com/ae-en/retail/"
-   ]
+    "https://consumer.huawei.com/ae-en/retail/",
+    "https://www.zawya.com/en/press-release/companies-news/huawei-experience-store-to-reopen-at-the-dubai-mall-with-a-premium-new-look-and-exclusive-offers-dqf6q75k"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "lining",
@@ -7462,28 +7504,32 @@
    "market": "SA",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "First official Mi Store opened in Riyadh (Electron Commercial Center, Jun 2021); official mi.com/sa.",
+   "first_opened": "2021-06",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "First official Mi Store opened in Riyadh (Electron Commercial Center) in early Jun 2021. Xiaomi's own Saudi store list showed no stores on 30 Nov 2026, so current stores are not confirmed and no count is recorded.",
    "sources": [
-    "https://www.gizmochina.com/2021/06/07/xiaomi-opens-first-physical-store-saudi-arabia/"
+    "https://global.chinadaily.com.cn/a/202106/05/WS60bacab8a31024ad0bac3caf.html",
+    "https://www.mi.com/sa-en/store/xiaomi-store/"
    ]
   },
   {
    "chain": "huawei",
    "market": "SA",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 7,
+   "first_opened": "2019-01",
+   "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "Largest overseas flagship at Riyadh Front (~2,000 sqm) plus Experience Stores (The View Mall & Salam Mall Riyadh, Jeddah Park).",
+   "reviewed": "2026-11-30",
+   "note": "7 stores under Huawei's own name on its Saudi retail page (read 30 Nov 2026): the Riyadh Front flagship (opened 2 Feb 2022, described as its largest overseas flagship) and six HUAWEI Experience Stores in Riyadh, Jeddah, Al Khobar and Dhahran. Not counted: four 'Authorized Experience Store' entries at street addresses that carry what look like dealers' names. First store Riyadh Park Mall, Jan 2019.",
    "sources": [
-    "https://www.arabnews.com/node/2018906/corporate-news"
-   ]
+    "https://consumer.huawei.com/sa-en/retail/",
+    "https://arabnews.com/node/1432586",
+    "https://www.arabnews.com/node/2018906/amp"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "huawei",
@@ -7674,11 +7720,13 @@
    "market": "MX",
    "status": "present",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "Huawei authorized experience stores in Mexico (~11 on locator; CDMX, Guadalajara, Monterrey, Cancún).",
+   "reviewed": "2026-11-30",
+   "note": "11 stores on Huawei's own Mexican retail page (read 30 Nov 2026), each labeled Tienda Autorizada de Experiencia HUAWEI: five in Mexico City and one each in Puebla, Cancun, Metepec, Monterrey, Guadalajara and Aguascalientes. Partner-run under the Huawei name; the sign rests on the list's store names.",
    "sources": [
     "https://consumer.huawei.com/mx/retail/"
-   ]
+   ],
+   "locations": 11,
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "lining",
@@ -10029,7 +10077,7 @@
    "first_opened": "2025-04",
    "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-10-05",
+   "reviewed": "2026-11-30",
    "note": "First store in Central Asia — Almaty (Forum Mall), April 2025; ¥430K first-month sales reported. Since expanded across Almaty (~15 outlets on delivery platforms) and into Astana (Mega Silk Way, Damu Mall). No official Kazakhstan total published.",
    "sources": [
     "https://www.foodtalks.cn/en/news/57961",
@@ -10846,13 +10894,14 @@
    "market": "QA",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2024-04",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-11-21",
-   "note": "Qatar (Doha) is repeatedly listed among Cotti's current operating markets (named in the batch's own SA note and in Gulf News coverage of its global footprint), but there is no QA entry in the batch. Brand-operated/franchise presence; no market-specific count found.",
+   "reviewed": "2026-11-30",
+   "note": "First store opened in Doha on 28 Apr 2024 (Qatar Living); Cotti's 10,000th store worldwide was a Doha site (Oct 2024). No current count is published. A partnership model with no named local operator.",
    "sources": [
-    "https://gulfnews.com/business/corporate-news/cotti-coffee-accelerates-global-footprint-with-flagship-store-in-iconic-dubai-mall-1.500373885"
+    "https://www.qatarliving.com/en/article/cotti-coffee-launches-flagship-store-doha",
+    "https://www.worldcoffeeportal.com/news/chinas-cotti-coffee-reaches-10-000-stores-with-doha-outlet/"
    ]
   },
   {
@@ -11058,10 +11107,10 @@
    "status": "present",
    "locations": 3,
    "locations_as_of": "2026-10",
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2026-03",
+   "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-10-07",
+   "reviewed": "2026-11-30",
    "note": "At least 3 operating outlets on Google Maps in Sydney — Chinatown/Haymarket, Eastgardens and Hornsby (a 4th pin is visible on the map).",
    "sources": [
     "Per-market Google Maps listings, operator-observed 7 Oct 2026 — each an operating storefront (reviews, photos, current hours). Count is a floor (there may be more)."
@@ -13064,11 +13113,11 @@
    "market": "AE",
    "status": "present",
    "locations": 2,
-   "locations_as_of": "2026-01",
+   "locations_as_of": "2026-11",
    "first_opened": "2025-04",
    "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-11-14",
+   "reviewed": "2026-11-30",
    "note": "Two standalone flagships: Dubai Hills Mall (first MEA flagship, 24 Apr 2025) + Mall of the Emirates. Dubai Mall 3rd announced, not confirmed.",
    "sources": [
     "https://www.zawya.com/en/press-release/companies-news/dreame-technology-opens-new-flagship-store-at-mall-of-the-emirates-accelerating-growth-in-uae-luxury-smart-home-market-xgrblvjg"
@@ -13984,15 +14033,15 @@
    "chain": "tongrentang",
    "market": "CA",
    "status": "present",
-   "locations": 2,
+   "locations": 8,
    "locations_as_of": "2026-11",
    "first_opened": null,
    "precision": null,
    "confidence": "high",
-   "reviewed": "2026-11-17",
-   "note": "Canada — Ontario: Mississauga (719 Central Pkwy W) + Richmond Hill (1070 Major Mackenzie Dr E), both 中药店 with official websites.",
+   "reviewed": "2026-11-30",
+   "note": "8 outlets on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own North America list (read 30 Nov 2026): four in British Columbia (Richmond, two in Vancouver, and a healthcare center in Burnaby) and four in Ontario (Scarborough, Mississauga, Markham, Richmond Hill). Shops using the name at other addresses are outside that list and not counted.",
    "sources": [
-    "https://cm.tongrentang.com/"
+    "https://cm.tongrentang.com/en/menu_392.html"
    ]
   },
   {
@@ -15573,6 +15622,601 @@
    "note": "OPPEIN's own showroom finder (also labeled a franchisee map; read 30 Nov 2026) lists 17 Indonesia entries across Jakarta, Tangerang, Bekasi, Bali, Yogyakarta, Solo, Surabaya, Balikpapan, Makassar, Manado and Medan. Many addresses are inside Living Plaza or Informa stores, so they look like displays inside another retailer; no count recorded.",
    "sources": [
     "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "KW",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Kuwait has an official country account on MINISO's own Global Market page (read 30 Nov 2026). No store count is published; the first store is said to have opened at The Avenues in Aug 2018, on an uncited source.",
+   "sources": [
+    "https://www.miniso.com/shop/market.html"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "BH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Bahrain has an official country account on MINISO's own Global Market page (read 30 Nov 2026). No store count is published. The first branch, at The Avenues Bahrain, reopened after an expansion in Dec 2025; Nad Holding appears to be the operator.",
+   "sources": [
+    "https://www.miniso.com/shop/market.html",
+    "https://www.newsofbahrain.com/bahrain/122920.html"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "OM",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "MINISO's release of 11 Oct 2021 counted five stores in Oman; nothing later was found and Oman is not on its Global Market page today, so no count is recorded.",
+   "sources": [
+    "https://miniso.com/brand/news_101.html"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "QA",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "An operator's post reports an eighth Qatar store opening on 4 Nov 2025 (Dar Al Salam Mall), run by BTC Fashion; the page could not be opened and Qatar is not on MINISO's Global Market page, so no count is recorded.",
+   "sources": [
+    "https://bfab.com/qa_en/blog/grand-opening-of-8th-miniso-store-at-qatar"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "QA",
+   "status": "present",
+   "locations": 3,
+   "first_opened": "2021-05",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 stores on Huawei's own Qatar store list (read 30 Nov 2026), each named Huawei Experience Store: Doha Festival City (the first, May 2021), Place Vendome and Al Nasr. The sign rests on the list's store names.",
+   "sources": [
+    "https://consumer.huawei.com/qa/storelist/",
+    "https://gulf-times.com/story/690958/Huawei-opens-flagship-experience-store-in-Doha-Fes"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "KW",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2019-02",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on Huawei's own Kuwait retail page (read 30 Nov 2026): The Avenues and Al Kout Mall, listed as HUAWEI Authorized Store with no dealer name. The Avenues store opened Feb 2019 as the first Huawei brand store in Kuwait.",
+   "sources": [
+    "https://consumer.huawei.com/kw-en/retail/",
+    "https://timeskuwait.com/news/huawei-cbg-opens-kuwaits-first-ever-huawei-experience-store"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "OM",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on Huawei's own Oman store list (read 30 Nov 2026), each named Huawei Experience Store: City Centre Muscat and Mall of Oman. Run by ABT Group Oman, Huawei's distributor, under the Huawei name.",
+   "sources": [
+    "https://consumer.huawei.com/om/storelist/",
+    "https://www.zawya.com/en/press-release/huawei-inaugurates-its-largest-experience-store-in-oman-at-city-centre-muscat-e5qstwl7"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "BH",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store on Huawei's own Bahrain store list (read 30 Nov 2026): 'Huawei Experience Store - Al Kifah Al Manama'. Al Kifah may be a dealer's name or a place name; not resolved.",
+   "sources": [
+    "https://consumer.huawei.com/bh/storelist/"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "QA",
+   "status": "present",
+   "locations": 4,
+   "first_opened": "2018-07",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "4 stores on Xiaomi's own Qatar store list (read 30 Nov 2026): Mall of Qatar, Place Vendome, Al Nasr Street and Lagoona Mall. Probably run by distributor Intertec, which opened the first authorized Mi Store in Jul 2018; the wording on the signs was not seen.",
+   "sources": [
+    "https://www.mi.com/qa/store/xiaomi-store/",
+    "https://www.gulf-times.com/story/598891/Xiaomi-opens-authorised-Mi-Store"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "OM",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store on Xiaomi's own Oman store list (read 30 Nov 2026): the Mi Store at Mall of Oman. Operator and opening date not found.",
+   "sources": [
+    "https://www.mi.com/om/store/xiaomi-store/"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "SA",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 showrooms on OPPEIN's own showroom finder (read 30 Nov 2026): Riyadh, Buraydah and Al Mubarraz. Dealer-run under the OPPEIN name; the finder's entry names are the only sign evidence.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "QA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One showroom on OPPEIN's own showroom finder (read 30 Nov 2026): Salwa Road, Doha. Dealer-run under the OPPEIN name.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "KW",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "OPPEIN's own showroom finder (read 30 Nov 2026) has two Kuwait entries, both in Shuwaikh Industrial and possibly one site listed twice, so at least 1.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "OM",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 showrooms on OPPEIN's own showroom finder (read 30 Nov 2026): Muscat, Ibri and Ibra; the Ibra address is at a hypermarket and may be a unit inside it.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "popmart",
+   "market": "QA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2025-10",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2025-10",
+   "note": "One Pop Mart-branded store at Hamad International Airport, opened 29-30 Oct 2025 by Qatar Duty Free in partnership with Pop Mart and billed as the brand's first store in the Middle East. Airside travel retail.",
+   "sources": [
+    "https://thepeninsulaqatar.com/article/29/10/2025/qatar-duty-free-opens-middle-easts-first-pop-mart-store",
+    "https://insideretail.asia/2025/10/31/qatar-duty-free-launches-the-emirates-first-pop-mart-store/"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "KW",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store (Boulevard Mall) on franchisee Apparel Group's own brand page (read 30 Nov 2026). Apparel Group has held the brand for Saudi Arabia, Kuwait, Oman, Bahrain and Qatar since Jul 2017 and had 22 stores across the five around 2022; the current page may be incomplete.",
+   "sources": [
+    "https://apparelgroup.com/en/ximivogue/",
+    "https://www.ximiso.com/newsDetail/XIMIVOGUE%20Cooperative%20Partner%20in%20the%20Middle%20East"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "QA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store (Doha Mall) on franchisee Apparel Group's own brand page (read 30 Nov 2026); the page may be incomplete.",
+   "sources": [
+    "https://apparelgroup.com/en/ximivogue/"
+   ]
+  },
+  {
+   "chain": "yoyoso",
+   "market": "BH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Bahrain is named among YOYOSO's countries on the brand's own home page (read 30 Nov 2026). No count, date or operator.",
+   "sources": [
+    "https://www.yoyoso.com/"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "AE",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2011-10",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 Dubai outlets on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own outlet list (read 30 Nov 2026): Dubai Healthcare City (opened 18 Oct 2011) and Umm Suqeim 2. Clinics with a pharmacy and shop, run as Beijing Tong Ren Tang Gulf.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_390.html",
+    "https://trtgulf.com/contact-us/",
+    "https://www.dhcc.ae/en/media/news/hrh-princess-haya-inaugurates-beijing-tongrentang-at-dubai-healthcare-city"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "AU",
+   "status": "present",
+   "locations": 9,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "9 branches on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own Australia outlet list (read 30 Nov 2026): Haymarket, Cabramatta, Chatswood, Hurstville and Burwood in Sydney; Little Bourke Street, Glen Waverley and Box Hill in Melbourne; Sunnybank in Brisbane. Shops using the Tong Ren Tang name that are not on that list are not counted.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_393.html"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "NZ",
+   "status": "present",
+   "locations": 8,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "8 branches on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own outlet list (read 30 Nov 2026; listed under its Australia heading): seven in Auckland and one in Christchurch. The New Zealand business is reported to have begun with the purchase of a local chain around 2016; that report could not be opened.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_393.html"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "AU",
+   "status": "present",
+   "locations": 12,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "12 stores on DeRUCCI's own global store locator (read 30 Nov 2026): five in Sydney, three in Melbourne, three in Queensland and one in Perth, each named DeRUCCI plus a place with its own unit number, mostly in homemaker centers. No host retailer is named, but no storefront was seen, so a shop-in-shop cannot be ruled out for every entry.",
+   "sources": [
+    "https://global.derucci.com/shop"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "NZ",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on DeRUCCI's own global store locator (read 30 Nov 2026), both in Auckland (Wairau Valley and Parnell).",
+   "sources": [
+    "https://global.derucci.com/shop"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "NZ",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on the brand's own global store page (read 30 Nov 2026; the page is undated), both in Auckland (Albany and Mt Eden).",
+   "sources": [
+    "https://www.zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "popmart",
+   "market": "NZ",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2022",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on Pop Mart's own New Zealand store list (read 30 Nov 2026): Queen Street (2022) and Westfield Newmarket (17 Oct 2023), both in Auckland. Company-run.",
+   "sources": [
+    "https://www.popmart.com/nz/store-list",
+    "https://www.prnewswire.com/apac/news-releases/pop-mart-opens-news-store-in-auckland-to-further-new-zealand-market-growth-301975829.html"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "AU",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 showrooms on OPPEIN's own showroom finder (read 30 Nov 2026): Osborne Park (Perth), Bundall (Gold Coast) and Sydenham (Sydney). Dealer-run under the OPPEIN name.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "NZ",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One showroom on OPPEIN's own showroom finder (read 30 Nov 2026): New Lynn, Auckland.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "bengong",
+   "market": "AU",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2018",
+   "precision": "year",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Trades in Sydney under several names (BenGong's Tea, Bengong Black, Bengong Wonderland, Bengong Tea Lab), per mall and precinct listings; Westfield's brand text dates the first Sydney store to 2018. No first-party store list was found and the Westfield Liverpool shop is marked closed, so no count is recorded.",
+   "sources": [
+    "https://www.westfield.com.au/liverpool/store/1N5uuU6Uvhhos4BSWfst1e/bengong-tea-and-bakery"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "KZ",
+   "status": "present",
+   "locations": 9,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "9 mall stores on the link page of the local Li-Ning account (read 30 Nov 2026): five in Almaty, one in Astana, two in Shymkent and one in Atyrau, each named Li-Ning. The page is the local operator's, not Li-Ning's, is undated and may be out of date. No storefront was seen.",
+   "sources": [
+    "https://taplink.cc/li_ning"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "UZ",
+   "status": "present",
+   "locations": 4,
+   "first_opened": "2015",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2025-03",
+   "note": "4 stores named Li-Ning in Tashkent per a Mar 2025 listing (three in Oct 2023, two in Dec 2015), so the brand has traded there since at least 2015. Press listings only; no brand or operator page could be opened.",
+   "sources": [
+    "https://www.afisha.uz/ru/discount/2025/03/07/li-ning",
+    "https://www.afisha.uz/ru/shops/2023/10/25/li-ning",
+    "https://www.afisha.uz/ru/shops/2015/12/28/skidki-li-ning"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "KZ",
+   "status": "present",
+   "locations": 9,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "9 stores on Xiaomi's own Kazakhstan store list (read 30 Nov 2026), every one named Xiaomi Authorized Store plus its mall and none carrying a dealer's name: five in Almaty and one each in Ust-Kamenogorsk, Shymkent, Karaganda and Aktobe. Partner-run; the sign rests on the list's store names.",
+   "sources": [
+    "https://www.mi.com/kz/store/xiaomi-store/"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "UZ",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store under Xiaomi's name in Tashkent (Shahrisabz Street), per the contact page of mi.uz, which calls itself the official Xiaomi store in Uzbekistan. Two partner shops trading under another name on the same page are not counted. Xiaomi has no store list of its own for Uzbekistan.",
+   "sources": [
+    "https://mi.uz/contact"
+   ]
+  },
+  {
+   "chain": "mixue",
+   "market": "KG",
+   "status": "present",
+   "locations": 3,
+   "first_opened": "2026-04",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-06",
+   "note": "At least 3: three Bishkek stores had opened by late Jun 2026, the first in trial operation in Apr 2026 at Vefa Center. Mixue's interim results (27 Aug 2026) name Kyrgyzstan among the markets entered in the first half of 2026; they give no country counts.",
+   "sources": [
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700177.pdf",
+    "https://www.itiger.com/news/1182155684"
+   ]
+  },
+  {
+   "chain": "mixue",
+   "market": "UZ",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2026-09",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-09",
+   "note": "At least 2: two Tashkent stores opened on 19-20 Sep 2026 (NEXT Mall and 'Seoul Street'); one report speaks of a first batch of three. No local partner is named.",
+   "sources": [
+    "https://www.chinanews.com.cn/cj/2026/09-24/10702768.shtml",
+    "https://finance.eastmoney.com/a/202609233882690635.html"
+   ]
+  },
+  {
+   "chain": "xtep",
+   "market": "KZ",
+   "status": "present",
+   "locations": 5,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2025-04",
+   "note": "5 stores in Almaty named in Xtep's own release of 21 Apr 2025 (MEGA Park, ADK, Grand Park, Moskva and Aport Mall East). Not re-read since; fewer may be open now.",
+   "sources": [
+    "https://kyodonewsprwire.jp/release/202504217717"
+   ]
+  },
+  {
+   "chain": "xtep",
+   "market": "UZ",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Uzbekistan is named among the countries with stores on Xtep's own global site, which says its overseas network mixes single-brand and multi-brand outlets. No address, count or press was found.",
+   "sources": [
+    "https://www.globalxtep.com/"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "KZ",
+   "status": "present",
+   "locations": 5,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "5 shops named Dreame on the Kazakhstan Dreame site's store page (read 30 Nov 2026): three in Almaty, one in Astana and one in Karaganda; an island kiosk at Dostyk Plaza is not counted. Run by a local operator selling only Dreame; Dreame's own endorsement of the site was not found.",
+   "sources": [
+    "https://dreametech.kz/contacts/stores/"
+   ]
+  },
+  {
+   "chain": "mujosh",
+   "market": "CA",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2017",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on MUJOSH Canada's own store page (read 30 Nov 2026): Yorkdale Shopping Centre and CF Markville. Retail Insider counted four in Apr 2022; the other three, one of them a franchisee's at West Edmonton Mall (the first, early 2017), are no longer listed. Canadian distributor: Goldnes Vision.",
+   "sources": [
+    "https://www.mujosh.ca/pages/find-your-local-stores"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "CA",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2016",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Retail Insider (Apr 2018) reported three showrooms: two in Vancouver, opened around 2016, and Markham, opened Dec 2017. DeRUCCI's own global store locator covers Canada, but no current count was read from it.",
+   "sources": [
+    "https://retail-insider.squarespace.com/retail-insider/2018/4/high-end-mattress-company-derucci-expands-in-canada",
+    "https://global.derucci.com/shop"
    ]
   }
  ]

@@ -54,7 +54,7 @@ USAGE
   places_count.py chains  [--csv FILE]                     the chain universe, with Chinese names
   places_count.py aliases --country MY [--chains a,b]      the names each chain is searched and matched by
   places_count.py plan    --country MY --chains a,b|--set test|register|all
-  places_count.py run     --country MY --chains a,b|--set ... [--max-requests N] [--resume RUN]
+  places_count.py run     --country MY --chains a,b|--set ... [--max-requests N] [--resume RUN [--redo a,b]]
   places_count.py report  --country MY [--run RUN] [--csv FILE]
   places_count.py list    --country MY --chain X [--run RUN] [--area klang_valley] [--csv FILE]
   places_count.py reclassify --country MY [--run RUN]      re-apply edited name rules, no network
@@ -287,10 +287,19 @@ def load_aliases(country):
                that country, a place name that collides with the brand, the local words for
                warehouse and head office. A chain entry in the country file replaces the shared
                entry whole, unless it holds only add_queries / add_match / add_weak / add_reject,
-               which extend it. The two term lists are added together.
+               which extend it. The two term lists are added together. A country file can
+               name one more file to sit between the two ("inherits").
     """
     out = {"chains": {}, "generic_terms": [], "non_outlet_terms": []}
-    for name in ("common", country):
+    layers = ["common", country]
+    own = CONF / f"aliases_{country}.json"
+    if country and own.exists():
+        # "inherits": "world" puts aliases_world.json between the shared file and this one. It
+        # holds rules for markets where a brand's Latin name is also an ordinary word or surname.
+        mid = json.loads(own.read_text(encoding="utf-8")).get("inherits")
+        if mid:
+            layers.insert(1, mid)
+    for name in layers:
         p = CONF / f"aliases_{name}.json"
         if not name or not p.exists():
             continue
@@ -637,6 +646,12 @@ class Sweep:
         self.con, self.run_id, self.grid, self.search = con, run_id, grid, search
         self.city_pass = city_pass
         self.targets = targets_of(grid)
+        # Grid options for markets full of namesakes: "split_on": "match" keeps a rectangle of
+        # dealer or namesake listings (verdict 'review') from being quartered, and
+        # "max_calls_per_chain" bounds what one chain can cost.
+        self.split_on = ("match",) if grid.get("split_on") == "match" else ("match", "review")
+        self.chain_cap = grid.get("max_calls_per_chain")
+        self.chain_start = 0
         self.by_country = {}
         self.known = set()
         self.max_requests, self.monthly_cap, self.pause, self.log = max_requests, monthly_cap, pause, log
@@ -688,7 +703,9 @@ class Sweep:
                    new. A search that Google pads out to 60 with other people's shops never
                    starts, and one with a few of the chain's shops among the padding stops once
                    they stop appearing. The assumption is that Google lists name matches ahead
-                   of padding; `run --city-pass` is the audit if that is ever in doubt.
+                   of padding; `run --city-pass` is the audit if that is ever in doubt. That
+                   assumption does not hold for a starting rectangle the size of a region, so
+                   a full one is cut up whenever it holds any new listing of the chain.
                    A probe area may name `parts`: smaller rectangles to fall back to when the
                    area comes back full, in place of quartering it. A region grid uses this to
                    ask once for a whole sea of islands and only then pay for the pieces.
@@ -700,18 +717,26 @@ class Sweep:
         if row is not None:
             total, do_split = row["total"], bool(row["split"])
         else:
-            total, token, fresh_tail = 0, None, False
+            total, token, fresh_tail, fresh_any = 0, None, False, False
             last_page = RESULT_CAP // PAGE_SIZE - 1
             for page in range(RESULT_CAP // PAGE_SIZE):
                 places, token, n = self._call(chain, query, tile, phase, rect, page, token)
                 for p in places or []:
                     pid, verdict = self._record(chain, rules, p, query, tile, phase)
-                    if page == last_page and pid and verdict in ("match", "review") and pid not in self.known:
-                        fresh_tail = True
+                    if pid and verdict in self.split_on and pid not in self.known:
+                        fresh_any = True
+                        if page == last_page:
+                            fresh_tail = True
                 total += n
                 if not token:
                     break
-            do_split = total >= RESULT_CAP and fresh_tail
+            # A starting rectangle is judged more strictly than its pieces: if it is full and
+            # holds even one new listing of the chain on any page, it is cut up. Over a whole
+            # region Google fills the 60 with famous unrelated shops, and the chain's own
+            # listings need not be last: the North America run (30 Nov 2026) got a few Xiaomi
+            # Stores in Mexico among dozens of US phone shops, none of them on the last page,
+            # and stopped there.
+            do_split = total >= RESULT_CAP and (fresh_tail or (depth == 0 and fresh_any))
             self.con.execute("INSERT OR REPLACE INTO tiles VALUES (?,?,?,?,?,?)",
                              (self.run_id, chain, query, tile, total, 1 if do_split else 0))
             self.con.commit()
@@ -719,6 +744,15 @@ class Sweep:
             if depth >= self.grid.get("max_depth", 7):
                 stats["capped_leaves"] += 1
                 self.log(f"    ! {tile} still full at max depth; count for {chain} is short here")
+                return
+            if self.chain_cap and self.sent - self.chain_start >= self.chain_cap:
+                # A name that is also an ordinary word ("Lucky Cup", "Wallace") can fill every
+                # rectangle of a continent. Stop paying for it: the count is marked short, the
+                # rule gets fixed, and the chain is searched again with `run --resume --redo`.
+                stats["capped_leaves"] += 1
+                if not stats.get("cap_logged"):
+                    stats["cap_logged"] = True
+                    self.log(f"    ! {chain}: more than {self.chain_cap} calls; splitting stopped, count is short")
                 return
             for k, sub in (parts or split4(rect)).items():
                 self._tile(chain, rules, query, f"{tile}/{k}", phase, sub, depth + 1, stats)
@@ -778,7 +812,7 @@ class Sweep:
                    resumed search would stop splitting where the first attempt kept going.
         """
         stats = {"capped_leaves": 0}
-        before = self.sent
+        before = self.chain_start = self.sent
         self.by_country = by_country or {}
 
         def sweep(phase, areas):
@@ -1003,6 +1037,18 @@ def cmd_run(args):
         if not row:
             sys.exit(f"No such run: {run_id}")
         ids = json.loads(row["chains"])
+        for cid in [c.strip() for c in (args.redo or "").split(",") if c.strip()]:
+            # Forget what the run found for this chain, but keep its calls in the billing ledger
+            # under another name so the month's total stays true.
+            n = con.execute("SELECT COUNT(DISTINCT chain) FROM requests WHERE run_id=? AND chain LIKE ?",
+                            (run_id, cid + "#%")).fetchone()[0]
+            con.execute("UPDATE requests SET chain=? WHERE run_id=? AND chain=?", (f"{cid}#{n + 1}", run_id, cid))
+            for table in ("tiles", "hits", "counts"):
+                con.execute(f"DELETE FROM {table} WHERE run_id=? AND chain=?", (run_id, cid))
+            if cid not in ids:
+                ids.append(cid)
+                con.execute("UPDATE runs SET chains=? WHERE run_id=?", (json.dumps(ids), run_id))
+        con.commit()
         done = {r["chain"] for r in con.execute("SELECT chain FROM counts WHERE run_id=?", (run_id,))}
         todo = [c for c in ids if c not in done]
         print(f"Resuming {run_id}: {len(done)} of {len(ids)} chains already complete")
@@ -1410,6 +1456,20 @@ def cmd_selftest(args):
             "mixue", R("mixue"), {"MY": R("mixue"), "SG": strict})
         per = {r["country"]: r["counted"] for r in con.execute("SELECT country, counted FROM counts WHERE run_id='T7'")}
         check("region: a listing is judged by its own country's rules", per, {"MY": truth, "SG": 0})
+        # Per-chain cap and --redo's building blocks: a capped chain is marked short, not lost.
+        capped = dict(region, country="RC", max_calls_per_chain=8)
+        con.execute("INSERT INTO runs VALUES ('T8','RC','2026-01-03T00:00:00',NULL,'running','[]','','')")
+        sw8 = Sweep(con, "T8", capped, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet)
+        sw8.chain("mixue", R("mixue"))
+        row8 = con.execute("SELECT SUM(counted) c, MAX(capped_leaves) k FROM counts WHERE run_id='T8'").fetchone()
+        check("chain cap: splitting stops and the count is marked short",
+              (sw8.sent < 40, row8["k"] > 0, row8["c"] < truth + 70), (True, True, True))
+        only_match = dict(region, country="RM", split_on="match")
+        con.execute("INSERT INTO runs VALUES ('T9','RM','2026-01-04T00:00:00',NULL,'running','[]','','')")
+        weak_only = dict(R("mixue"), match=["no such name"], weak=["mixue"])
+        sw9 = Sweep(con, "T9", only_match, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet)
+        sw9.chain("mixue", weak_only)
+        check("split_on match: a rectangle of review-only listings is not quartered", sw9.sent <= 6, True)
         check("monthly cap is enforced before a call", _cap_blocks(con, grid, fake, R("mixue")), True)
         blanked = purge(con, today=dt.date.today() + dt.timedelta(days=DETAIL_DAYS + 1))
         left = con.execute("SELECT COUNT(*) FROM hits WHERE name IS NOT NULL OR lat IS NOT NULL").fetchone()[0]
@@ -1456,6 +1516,7 @@ def main():
     p.add_argument("--monthly-cap", type=int, default=4500,
                    help="hard stop on calls in the calendar month, all runs together (default 4500, under the free 5,000)")
     p.add_argument("--resume", help="run id to continue, or 'last'")
+    p.add_argument("--redo", help="with --resume: chain ids to search again from scratch (after a name-rule fix)")
     p.add_argument("--city-pass", action="store_true",
                    help="also search each city area for chains with 5+ outlets; an audit of the probe, "
                         "roughly doubles the calls (the first run found it added 0.3%%)")

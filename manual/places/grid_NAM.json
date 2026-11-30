@@ -1,0 +1,190 @@
+{
+ "_readme": [
+  "A REGION grid, read by scripts/places_count.py; see grid_SEA.json for how one works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "",
+  "Canada and Mexico, the register's North America. The United States is NOT counted here: the",
+  "site's own census is the source for every US count. Each search name is sent once to a",
+  "rectangle covering all three countries; US listings in the answer are dropped. Only when",
+  "that rectangle comes back full is the name searched again, in parts drawn along both borders",
+  "so that the second pass is on Canadian or Mexican ground only. Border twins that sit inside",
+  "a part anyway: Detroit beside Windsor, El Paso's lower valley beside Juarez, Brownsville's",
+  "edge beside Matamoros.",
+  "Gaps: Niagara Falls and Sarnia (Ontario), Sonoyta. Belize and northern Guatemala fall inside",
+  "mexico_southeast_yucatan and are dropped."
+ ],
+ "country": "NAM",
+ "country_name": "North America (Canada and Mexico)",
+ "countries": [
+  "CA",
+  "MX"
+ ],
+ "region_code": "ca",
+ "max_depth": 10,
+ "split_on": "match",
+ "max_calls_per_chain": 200,
+ "probe": {
+  "north_america": {
+   "rect": [
+    14.5,
+    -141.0,
+    70.0,
+    -52.5
+   ],
+   "parts": {
+    "canada_victoria": [
+     48.3,
+     -124.9,
+     49.0,
+     -123.2
+    ],
+    "canada_west_prairies": [
+     49.0,
+     -141.0,
+     60.0,
+     -95.0
+    ],
+    "canada_north": [
+     60.0,
+     -141.0,
+     70.0,
+     -60.0
+    ],
+    "canada_ontario_northwest": [
+     48.0,
+     -95.0,
+     60.0,
+     -84.9
+    ],
+    "canada_ontario_quebec_north_atlantic": [
+     46.0,
+     -84.6,
+     60.0,
+     -52.5
+    ],
+    "canada_ottawa_montreal": [
+     44.95,
+     -77.0,
+     46.0,
+     -70.9
+    ],
+    "canada_toronto_barrie": [
+     43.3,
+     -81.8,
+     44.95,
+     -78.0
+    ],
+    "canada_hamilton_london": [
+     42.6,
+     -82.3,
+     43.3,
+     -79.1
+    ],
+    "canada_windsor_chatham": [
+     42.0,
+     -83.12,
+     42.6,
+     -82.0
+    ],
+    "canada_kingston": [
+     44.0,
+     -78.0,
+     44.95,
+     -75.5
+    ],
+    "canada_maritimes": [
+     43.3,
+     -67.0,
+     46.0,
+     -59.5
+    ],
+    "mexico_tijuana_ensenada": [
+     28.0,
+     -117.2,
+     32.535,
+     -116.0
+    ],
+    "mexico_mexicali": [
+     31.0,
+     -116.0,
+     32.66,
+     -114.72
+    ],
+    "mexico_baja_sur": [
+     22.8,
+     -115.5,
+     28.0,
+     -109.4
+    ],
+    "mexico_sonora": [
+     26.0,
+     -114.72,
+     31.33,
+     -108.2
+    ],
+    "mexico_chihuahua_juarez": [
+     26.0,
+     -108.2,
+     31.74,
+     -104.0
+    ],
+    "mexico_sinaloa_north": [
+     25.0,
+     -109.5,
+     26.0,
+     -104.0
+    ],
+    "mexico_monterrey_saltillo_torreon": [
+     25.0,
+     -104.0,
+     28.0,
+     -99.8
+    ],
+    "mexico_piedras_negras_acuna": [
+     28.0,
+     -102.5,
+     29.33,
+     -100.5
+    ],
+    "mexico_nuevo_laredo": [
+     27.2,
+     -99.8,
+     27.49,
+     -99.3
+    ],
+    "mexico_reynosa": [
+     25.0,
+     -99.8,
+     26.08,
+     -97.75
+    ],
+    "mexico_matamoros": [
+     25.0,
+     -97.75,
+     25.895,
+     -97.1
+    ],
+    "mexico_central": [
+     15.6,
+     -109.5,
+     25.0,
+     -94.0
+    ],
+    "mexico_southeast_yucatan": [
+     16.0,
+     -94.0,
+     21.7,
+     -86.6
+    ],
+    "mexico_chiapas_coast": [
+     14.5,
+     -93.5,
+     16.0,
+     -92.2
+    ]
+   }
+  }
+ },
+ "cities": {}
+}

@@ -1,0 +1,80 @@
+{
+ "_readme": [
+  "A REGION grid, read by scripts/places_count.py; see grid_SEA.json for how one works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "",
+  "Kazakhstan, Uzbekistan, Kyrgyzstan, Tajikistan, Turkmenistan. The parts stay south of the",
+  "Russian border cities (Orsk, Chelyabinsk, Omsk), west of Xinjiang (Kashgar and Yining are",
+  "cut out) and east of Baku. south_west takes in a strip of northern Iran and Afghanistan.",
+  "Gap: the far east of Tajikistan and Kyrgyzstan below 40.6N (Murghab, Sary-Tash)."
+ ],
+ "country": "CAS",
+ "country_name": "Central Asia",
+ "countries": [
+  "KZ",
+  "UZ",
+  "KG",
+  "TJ",
+  "TM"
+ ],
+ "region_code": "kz",
+ "max_depth": 9,
+ "split_on": "match",
+ "max_calls_per_chain": 150,
+ "probe": {
+  "central_asia": {
+   "rect": [
+    37.0,
+    49.5,
+    55.0,
+    85.6
+   ],
+   "parts": {
+    "kazakhstan_west_caspian": [
+     41.0,
+     49.5,
+     51.6,
+     53.5
+    ],
+    "kazakhstan_aktobe": [
+     41.0,
+     53.5,
+     50.8,
+     60.0
+    ],
+    "kazakhstan_north_central": [
+     46.0,
+     60.0,
+     54.0,
+     77.5
+    ],
+    "kazakhstan_petropavl": [
+     54.0,
+     68.0,
+     55.0,
+     70.5
+    ],
+    "kazakhstan_east": [
+     46.0,
+     77.5,
+     51.5,
+     85.6
+    ],
+    "south_west": [
+     35.1,
+     52.5,
+     46.0,
+     73.6
+    ],
+    "almaty_bishkek": [
+     40.6,
+     73.6,
+     46.0,
+     80.3
+    ]
+   }
+  }
+ },
+ "cities": {}
+}

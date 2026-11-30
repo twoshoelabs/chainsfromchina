@@ -1,0 +1,36 @@
+{
+ "_readme": [
+  "A REGION grid, read by scripts/places_count.py; see grid_SEA.json for how one works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "",
+  "Australia, New Zealand, New Caledonia, Vanuatu, Fiji, the Solomon Islands and Port Moresby in",
+  "one rectangle: there is only sea between them, so nothing has to be kept out and a full",
+  "rectangle is simply quartered. Not covered: Papua New Guinea north of 9S, and Samoa, Tonga",
+  "and French Polynesia across the date line."
+ ],
+ "country": "OCE",
+ "country_name": "Oceania",
+ "countries": [
+  "AU",
+  "NZ",
+  "FJ",
+  "PG",
+  "NC",
+  "VU",
+  "SB"
+ ],
+ "region_code": "au",
+ "max_depth": 10,
+ "split_on": "match",
+ "max_calls_per_chain": 150,
+ "probe": {
+  "oceania": [
+   -47.5,
+   112.5,
+   -9.0,
+   180.0
+  ]
+ },
+ "cities": {}
+}

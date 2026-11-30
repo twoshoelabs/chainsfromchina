@@ -1,0 +1,92 @@
+{
+ "_readme": [
+  "A REGION grid, read by scripts/places_count.py; see grid_SEA.json for how one works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "",
+  "UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman. The parts stop at 26.45N across the Gulf so",
+  "the Iranian coast (Bandar Abbas, Kish, Bushehr) stays out, start at 38.5E in the south-west",
+  "to miss Port Sudan, and stop under Aqaba and Basra. Yemen's far north is inside saudi_west."
+ ],
+ "country": "GULF",
+ "country_name": "Gulf",
+ "countries": [
+  "AE",
+  "SA",
+  "QA",
+  "KW",
+  "BH",
+  "OM"
+ ],
+ "region_code": "ae",
+ "max_depth": 9,
+ "split_on": "match",
+ "max_calls_per_chain": 200,
+ "probe": {
+  "gulf": {
+   "rect": [
+    16.3,
+    35.5,
+    31.6,
+    59.9
+   ],
+   "parts": {
+    "saudi_west": [
+     16.3,
+     38.5,
+     24.0,
+     44.6
+    ],
+    "saudi_northwest": [
+     24.0,
+     35.5,
+     29.3,
+     44.6
+    ],
+    "saudi_north": [
+     29.3,
+     37.0,
+     31.6,
+     44.6
+    ],
+    "riyadh_bahrain_qatar_uae": [
+     22.0,
+     44.6,
+     26.45,
+     56.5
+    ],
+    "saudi_eastern_north": [
+     26.45,
+     44.6,
+     28.6,
+     50.6
+    ],
+    "kuwait": [
+     28.5,
+     46.5,
+     30.15,
+     48.6
+    ],
+    "oman_north": [
+     22.0,
+     56.5,
+     26.45,
+     59.9
+    ],
+    "oman_south": [
+     16.6,
+     51.9,
+     22.0,
+     59.9
+    ],
+    "saudi_empty_quarter": [
+     17.0,
+     44.6,
+     22.0,
+     51.9
+    ]
+   }
+  }
+ },
+ "cities": {}
+}

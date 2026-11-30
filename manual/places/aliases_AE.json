@@ -1,0 +1,22 @@
+{
+ "_readme": [
+  "UNITED ARAB EMIRATES: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "مكتب",
+  "مستودع",
+  "مصنع",
+  "صيانة",
+  "مركز خدمة",
+  "llc",
+  "l l c",
+  "wll",
+  "fze",
+  "fzco",
+  "trading",
+  "est"
+ ],
+ "chains": {
+ }
+}
