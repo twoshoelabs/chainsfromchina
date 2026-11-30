@@ -19,9 +19,15 @@
   "parkir",
   "kost",
   "kos",
-  "kontrakan"
+  "kontrakan",
+  "bengkel",
+  "furindo",
+  "industry"
  ],
  "chains": {
-  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."}
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."},
+  "balabala": {"queries": ["Balabala kids 巴拉巴拉"], "match": ["巴拉巴拉"], "weak": ["balabala"], "note": "Bala-bala is a fried snack in Indonesia; the regional run counted well over a hundred stalls. Only the Chinese name counts here."},
+  "kkv": {"add_reject": ["printing", "dapur"]},
+  "xiabu": {"queries": ["Xiabu Xiabu", "呷哺呷哺"], "match": ["呷哺呷哺"], "weak": ["xiabu xiabu", "xiabuxiabu"], "note": "A local suki shop trades as Xiabu Xiabu."}
  }
 }

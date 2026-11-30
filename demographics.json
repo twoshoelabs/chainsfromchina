@@ -6,7 +6,7 @@
   "median_tract_pct": 16.2,
   "ge_national": 75.6,
   "ge_2x": 57.5,
-  "ge_5x": 31.4,
+  "ge_5x": 31.3,
   "ge_10x": 12.0
  },
  "metro": {
@@ -19,7 +19,7 @@
    },
    {
     "name": "Los Angeles-Long Beach, CA CSA",
-    "n": 190
+    "n": 191
    },
    {
     "name": "San Jose-San Francisco-Oakland, CA CSA",
@@ -34,11 +34,11 @@
     "n": 42
    },
    {
-    "name": "Chicago-Naperville, IL-IN-WI CSA",
-    "n": 39
+    "name": "Dallas-Fort Worth, TX-OK CSA",
+    "n": 38
    },
    {
-    "name": "Dallas-Fort Worth, TX-OK CSA",
+    "name": "Chicago-Naperville, IL-IN-WI CSA",
     "n": 38
    },
    {
@@ -48,12 +48,12 @@
   ]
  },
  "university": {
-  "within_half_mi": 32.1,
-  "within_1mi": 48.4,
-  "within_3mi": 86.5,
+  "within_half_mi": 32.2,
+  "within_1mi": 48.6,
+  "within_3mi": 86.9,
   "median_miles": 1.1
  },
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "source": "stores.geojson (open storefronts the site counts; roboshops, announced-not-yet-open and unconfirmed sightings excluded)",
  "method": "Each located storefront joined to public, key-free sources: tract %Asian from US Census ACS table B03002 (non-Hispanic Asian alone) via CensusReporter, metro/urban from the US Census geographies endpoint, nearest campus from the Urban Institute IPEDS directory. Aggregates only; modeled, not measured."
 }

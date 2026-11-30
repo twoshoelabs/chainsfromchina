@@ -15,9 +15,13 @@
   "doi dien",
   "canh",
   "gan",
-  "bai xe"
+  "bai xe",
+  "nhuong quyen",
+  "mam non"
  ],
  "chains": {
-  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."}
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."},
+  "heytea": {"queries": ["Heytea", "喜茶"], "match": ["喜茶"], "weak": ["heytea", "hey tea"], "note": "'Hey Tea' in Vietnam is a local milk-tea chain around Bac Giang and Bac Ninh, not HEYTEA 喜茶. Only the Chinese name counts here."},
+  "balabala": {"add_reject": ["garden"]}
  }
 }

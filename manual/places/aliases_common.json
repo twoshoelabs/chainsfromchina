@@ -66,7 +66,9 @@
   "总部",
   "總部",
   "办公室",
-  "辦公室"
+  "辦公室",
+  "宿舍",
+  "franchise office"
  ],
  "chains": {
   "mixue": {"queries": ["Mixue", "蜜雪冰城"], "match": ["mixue", "蜜雪冰城"]},
@@ -75,7 +77,7 @@
   "cotti": {"queries": ["Cotti Coffee", "库迪咖啡"], "match": ["cotti coffee", "cotti", "库迪", "庫迪"]},
   "luckycup": {"queries": ["Lucky Cup coffee", "幸运咖"], "match": ["lucky cup", "luckycup", "幸运咖", "幸運咖"], "note": "Mixue's coffee brand. 'Lucky Cup' is an ordinary English phrase, so read the matches on the first run."},
   "heytea": {"queries": ["Heytea", "喜茶"], "match": ["heytea", "hey tea", "喜茶"], "reject": ["royal tea", "皇茶"], "note": "皇茶 / Royal Tea is HEYTEA's abandoned name, now used by unrelated copycats."},
-  "nayuki": {"queries": ["Nayuki", "奈雪的茶"], "match": ["nayuki", "naixue", "naisnow", "奈雪"]},
+  "nayuki": {"queries": ["Nayuki", "奈雪的茶"], "match": ["奈雪", "nayuki tea", "naixue", "naisnow"], "weak": ["nayuki"], "note": "Regional run: 'Nayuki' alone is also dim sum stalls and a flower studio in Indonesia, so the bare Latin name only goes to review."},
   "chabaidao": {"queries": ["ChaPanda", "茶百道"], "match": ["chapanda", "cha panda", "chabaidao", "茶百道"], "reject": ["pandacha", "panda cha"], "note": "PandaCha is an unrelated brand."},
   "aunteajenny": {"queries": ["Auntea Jenny", "沪上阿姨"], "match": ["auntea jenny", "沪上阿姨", "滬上阿姨"], "weak": ["shanghai auntie"]},
   "yihetang": {"queries": ["Yihetang", "益禾堂"], "match": ["yihetang", "yi he tang", "yh tang", "益禾堂"], "reject": ["tcm", "怡和堂", "中医", "中醫", "medical", "clinic"], "note": "Singapore run: Yi He Tang 怡和堂 is a medicine hall, not the tea chain 益禾堂."},
@@ -83,7 +85,7 @@
   "shuyi": {"queries": ["Shuyi Tealicious", "书亦烧仙草"], "match": ["shuyi", "书亦", "書亦"]},
   "bengong": {"queries": ["BenGong's Tea", "本宫的茶"], "match": ["bengong s tea", "bengong tea", "ben gong", "bengong", "本宫的茶", "本宮的茶"]},
   "rbtea": {"queries": ["R&B Tea", "R&B 巡茶"], "match": ["r&b tea", "r&b 巡茶", "巡茶"], "weak": [], "note": "Full run found no outlet; 'R&B' alone only brought back a bar, a supermart and a sandwich shop."},
-  "taning": {"queries": ["Taning lemon tea", "挞柠"], "match": ["taning", "挞柠", "撻檸"]},
+  "taning": {"queries": ["Taning lemon tea", "挞柠"], "match": ["taning", "挞柠", "撻檸"], "reject": ["kedai", "thai tea", "di taning"]},
   "ningji": {"queries": ["Ningji lemon tea", "柠季"], "match": ["ningji", "柠季", "檸季"], "reject": ["柠気", "ningqi"]},
   "ningqi": {"queries": ["NingQi lemon tea", "柠気"], "match": ["ningqi", "柠気"], "reject": ["柠季", "ningji"], "note": "柠気 NingQi (Yunnan) and 柠季 Ningji (Changsha) are different companies."},
   "moreyogurt": {"queries": ["More Yogurt 茉酸奶", "茉酸奶"], "match": ["more yogurt", "moreyogurt", "茉酸奶"]},
@@ -97,7 +99,7 @@
   "toptoy": {"queries": ["Top Toy", "TOPTOY"], "match": ["top toy", "toptoy"]},
   "kkv": {"queries": ["KKV"], "match": ["kkv"]},
   "x11": {"queries": ["X11 toys"], "match": ["x11"]},
-  "colorist": {"queries": ["The Colorist", "调色师"], "match": ["the colorist", "colorist", "调色师", "調色師"], "reject": ["salon", "hair"]},
+  "colorist": {"queries": ["The Colorist", "调色师"], "match": ["the colorist", "colorist", "调色师", "調色師"], "reject": ["salon", "hair", "studio"]},
   "yoyoso": {"queries": ["Yoyoso"], "match": ["yoyoso", "韩尚优品", "韓尚優品"]},
   "ximivogue": {"queries": ["Ximivogue", "Ximiso"], "match": ["ximivogue", "ximi vogue", "ximiso", "ximi v", "熙美诚品", "熙美誠品"]},
   "mglife": {"queries": ["M&G Life", "九木杂物社"], "match": ["m&g life", "九木杂物社", "九木雜物社"], "weak": ["m&g"]},
@@ -138,7 +140,7 @@
   "mengziyuan": {"queries": ["Meet Rice Noodle", "蒙自源"], "match": ["meet rice noodle", "meetrice", "蒙自源"]},
   "tenseconds": {"queries": ["Ten Seconds Yunnan Rice Noodle", "十秒到"], "match": ["ten seconds", "shimiaodao", "十秒到"]},
   "quanjude": {"queries": ["Quanjude", "全聚德"], "match": ["quanjude", "全聚德"], "reject": ["joss", "金纸", "金紙"], "note": "Singapore run: a joss-paper shop trades as 全聚德."},
-  "bingz": {"queries": ["Bingz", "西少爷"], "match": ["bingz", "西少爷", "西少爺"]},
+  "bingz": {"queries": ["Bingz", "西少爷"], "match": ["西少爷", "西少爺", "bingz crispy burger"], "weak": ["bingz"], "note": "Regional run: Bingz is also a barber, a spa and a motor shop in the Philippines."},
   "zhouheiya": {"queries": ["Zhou Hei Ya", "周黑鸭"], "match": ["zhou hei ya", "zhouheiya", "周黑鸭", "周黑鴨"]},
   "juewei": {"queries": ["Juewei", "绝味鸭脖"], "match": ["绝味鸭脖", "絕味鴨脖", "绝味 卤味", "juewei 绝味", "juewei 絕味"], "weak": ["juewei", "绝味"], "note": "Full run: 'Jue Wei' is also a vape chain, a law firm and a trading company, so the Latin name only sends a listing to review. A listing that carries both the Latin and the Chinese name (Singapore: 'JUEWEI 绝味 @ ...') counts."},
   "caoshiyabo": {"queries": ["Caoshiyabo", "曹氏鸭脖"], "match": ["caoshiyabo", "曹氏鸭脖", "曹氏鴨脖"]},
@@ -150,7 +152,7 @@
   "meiyijia": {"queries": ["Meiyijia", "美宜佳"], "match": ["meiyijia", "美宜佳"]},
   "anta": {"queries": ["Anta Sports", "安踏"], "match": ["anta", "安踏"]},
   "xtep": {"queries": ["Xtep", "特步"], "match": ["xtep", "特步"], "reject": ["makeup", "make up", "studio", "salon"], "note": "First run counted 'Xtep Makeup Studio' in Kuching, an unrelated business."},
-  "lining": {"queries": ["Li-Ning", "李宁"], "match": ["li ning", "李宁", "李寧"], "reject": ["hardware", "auto", "decor", "curtain", "eternity", "supply", "brake", "pipe", "silver lining", "silver"], "note": "Many sports shops stock Li-Ning; a multi-brand shop with Li-Ning in its name will count. Read the list."},
+  "lining": {"queries": ["Li-Ning", "李宁"], "match": ["li ning", "李宁", "李寧"], "reject": ["hardware", "auto", "decor", "curtain", "eternity", "supply", "brake", "pipe", "silver lining", "silver", "yonex", "toko", "san sale", "chuyen"], "note": "Many sports shops stock Li-Ning; a multi-brand shop with Li-Ning in its name will count. Read the list. Regional run: badminton dealers in Indonesia and Vietnam list every brand they string for; those are rejected on 'Yonex', 'Toko', 'Săn Sale', 'Chuyên'."},
   "urbanrevivo": {"queries": ["Urban Revivo"], "match": ["urban revivo"]},
   "balabala": {"queries": ["Balabala", "巴拉巴拉"], "match": ["balabala", "巴拉巴拉"], "weak": ["semir", "森马"], "note": "Semir 森马 is the parent's separate adult brand, not a Balabala outlet."},
   "moco": {"queries": ["MO&Co."], "match": ["mo&co", "moco"]},
@@ -191,6 +193,8 @@
   "wl_zhongjie1946": {"queries": ["中街1946"], "match": ["中街1946"]},
   "wl_blueglass": {"queries": ["Blueglass Yogurt"], "match": ["blueglass"]},
   "feidachu": {"queries": ["费大厨辣椒炒肉", "Fei Da Chu"], "match": ["费大厨", "費大廚", "fei da chu"], "note": "Singapore run: 'Chef Fei' is a hotel restaurant's chef, not 费大厨."},
-  "hibake": {"queries": ["HiBAKE 派悦坊", "派悦坊"], "match": ["派悦坊", "派悅坊"], "weak": ["hibake", "hi bake"], "note": "Hi Bake is an ordinary bakery name; only the Chinese name counts."}
+  "hibake": {"queries": ["HiBAKE 派悦坊", "派悦坊"], "match": ["派悦坊", "派悅坊"], "weak": ["hibake", "hi bake"], "note": "Hi Bake is an ordinary bakery name; only the Chinese name counts."},
+  "icicle": {"queries": ["ICICLE 之禾"], "match": ["之禾"], "weak": ["icicle"], "note": "Icicle is an ordinary word (an ice maker, a food company); only the Chinese name counts."},
+  "nanhotpot": {"queries": ["楠火锅", "Nan Hotpot 楠火锅"], "match": ["楠火锅", "楠火鍋"], "weak": ["nan hotpot", "nan hot pot"], "reject": ["jiang nan", "jiangnan", "江南"], "note": "Regional run: 'Jiang Nan Hotpot' is an unrelated Philippine chain."}
  }
 }

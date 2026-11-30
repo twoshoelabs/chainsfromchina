@@ -213,7 +213,10 @@ def report(d: dict, chain: str | None = None, market: str | None = None):
         rows = [(m, cells[(c, m)]) for m in markets if (c, m) in cells]
         if not rows:
             continue
-        print(f"{d['chains'][c]['name']} ({d['chains'][c]['name_zh']}) — {d['chains'][c]['global']}")
+        info = d["chains"][c]
+        zh = f" ({info['name_zh']})" if info.get("name_zh") else ""
+        scale = f" — {info['global']}" if info.get("global") else ""
+        print(f"{info['name']}{zh}{scale}")
         for m, e in rows:
             bits = []
             if e.get("first_opened"):
