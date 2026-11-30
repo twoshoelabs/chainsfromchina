@@ -84,7 +84,7 @@ def _presence(brand: str) -> dict:
 def _scale(brand: str) -> dict:
     """Home-market counts (china_stores) and the abroad register markets."""
     home = _load("manual/china_stores.json").get("brands", {}).get(brand)
-    abroad = [{"market": e.get("market"), "status": e.get("status"), "locations": e.get("locations"),
+    abroad = [{"market": e.get("market"), "status": e.get("status"), "locations": e.get("locations"), "locations_floor": e.get("locations_floor"),
                "note": e.get("note"), "sources": e.get("sources")}
               for e in _load("register.json").get("entries", []) if e.get("chain") == brand]
     return {"home": home, "abroad": abroad}
@@ -213,7 +213,8 @@ def render_markdown(d: dict) -> str:
         L.append("_No home-market store count on file._")
     if s["abroad"]:
         L.append("\n**Abroad (register):** " + ", ".join(
-            f"{e['market']} ({e['status']}{', ' + str(e['locations']) if e.get('locations') else ''})"
+            f"{e['market']} ({e['status']}"
+            f"{', ' + str(e['locations']) + ('+' if e.get('locations_floor') else '') if e.get('locations') else ''})"
             for e in s["abroad"]))
 
     e = d["economics"]

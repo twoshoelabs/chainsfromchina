@@ -843,7 +843,13 @@
    "operating_model": "company_owned",
    "franchise_available_us": 0,
    "fdd_available": 0,
-   "franchise_note": "470+ directly-operated; officially no franchising (warns offers are fraudulent); US only in planning."
+   "franchise_note": "470+ directly-operated; officially no franchising (warns offers are fraudulent); US only in planning.",
+   "aliases": [
+    "LONGJING",
+    "LONGJING 绿茶",
+    "Longjing",
+    "Green Tea Restaurant"
+   ]
   },
   "tanyu": {
    "name": "Tanyu",
@@ -2492,7 +2498,9 @@
     "华莱士",
     "Wallace Burger & Chicken",
     "Hualaishi",
-    "华莱士炸鸡"
+    "华莱士炸鸡",
+    "AllAce",
+    "AllAce Burger & Chicken"
    ],
    "format": "restaurant",
    "global": "A Western-style fast-food chain — fried chicken, burgers and fries — founded in Fuzhou in 2001 by the Hua brothers under Fujian Wallace Food Co. With roughly 20,000 outlets across China, it is widely billed as “China’s KFC”. Its first store outside China opened 17 November 2024 in Walnut, California, with a second in West Covina.",
@@ -4642,13 +4650,19 @@
   {
    "chain": "greentea",
    "market": "MY",
-   "status": "announced",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-29",
-   "note": "Kuala Lumpur listed as opening soon (InvestHK)."
+   "status": "present",
+   "locations": 7,
+   "first_opened": "2025-12-10",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Trades as LONGJING 绿茶. Seven restaurants at 30 Jun 2026 per Green Tea Group's interim results (three at 31 Dec 2025 per its annual results). First outlet: Pavilion Kuala Lumpur, 10 Dec 2025. Replaces the earlier 'announced' row.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082401275.pdf",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032301544.pdf",
+    "https://www.thestar.com.my/starpicks/2025/12/15/longjing-opens-in-kuala-lumpur"
+   ],
+   "locations_as_of": "2026-06"
   },
   {
    "chain": "greentea",
@@ -5452,16 +5466,19 @@
    "chain": "mixue",
    "market": "MY",
    "status": "present",
-   "locations": 330,
+   "locations": 700,
+   "locations_floor": true,
    "first_opened": null,
    "precision": null,
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": ">330 stores per the brand's Malaysia site.",
+   "reviewed": "2026-11-30",
+   "note": "At least 700: the company said its Malaysian outlets 'surpassed 700 in 2025' (announcement carried by Malaysiakini, Dec 2025), and it was still opening outlets in late 2026. This project's own reading of a sample of Google Maps listings on 30 Nov 2026 is consistent with a network well above 700. Replaces the earlier '>330' taken from the brand's undated Malaysia 'about' page. The company gives no 2026 total; its Feb 2026 release counts 'over 300 local store owners' (franchisees, not outlets).",
    "sources": [
+    "https://www.malaysiakini.com/news/763285",
+    "https://en.prnasia.com/releases/apac/mixue-malaysia-deepens-local-roots-and-grows-together-with-malaysian-communities-523278.shtml",
     "http://www.mixuemalaysia.com/about"
    ],
-   "locations_as_of": "2026-06"
+   "locations_as_of": "2025-12"
   },
   {
    "chain": "mixue",
@@ -9024,6 +9041,21 @@
    "reviewed": "2026-11-21",
    "note": "Balabala runs a Japanese-language web store (balabala.com/ja) selling to Japan online, but no physical Japan outlet was found (2026-11).",
    "sources": []
+  },
+  {
+   "chain": "balabala",
+   "market": "PH",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2026-10-03",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-29",
+   "note": "Manila debut on 3 Oct 2026 at The SM Store Makati: a Balabala counter in the Children's Wear Department (Kids Fashion) on the third level, launched with a pop-up in the concourse. The Daily Tribune (18 Oct 2026) says the collection is sold only at SM Store Makati. FORM: a branded counter inside a department store, not a standalone shop; counted as one location under the shop-in-shop rule. Who operates it (the brand, a distributor or SM) is not stated.",
+   "sources": [
+    "https://tribune.net.ph/2026/10/18/balabala-lands-at-sm-makati-the-ultimate-premium-kidswear-playground"
+   ],
+   "locations_as_of": "2026-10"
   },
   {
    "chain": "laopu",
@@ -14423,6 +14455,245 @@
     "https://www.ctee.com.tw/news/20251219700453-430901",
     "https://www.chinatimes.com/cn/newspapers/20251227000345-260209"
    ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "MY",
+   "status": "present",
+   "locations": 70,
+   "locations_floor": true,
+   "first_opened": "2023",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Trades as Bingxue. Entered Malaysia in 2023; a trade report of July 2024 put the network at 'around 70+' stores, an approximate and unattributed figure, and the only Malaysia-specific number published. The company listed Malaysia among its markets in Oct 2025 and reported over 1,500 stores outside China in Oct 2026 without a country split. The chain was still opening Malaysian outlets in 2026, so the count is a dated floor, held at medium confidence, and the true figure is likely well above it. Not Mixue.",
+   "sources": [
+    "https://www.minimeinsights.com/2024/07/13/bingxue-tea-chain-launches-kiwi-series-in-malaysia-looks-set-for-further-expansion/",
+    "https://www.jnbxsg.com/news/511.html",
+    "https://www.malaymail.com/news/money/mediaoutreach/2026/10/09/bingxue-opens-first-us-store-in-davis-california-shandongs-first-mass-market-tea-beverage-brand-enters-north-america/492837"
+   ],
+   "locations_as_of": "2024-07"
+  },
+  {
+   "chain": "xiaomi",
+   "market": "MY",
+   "status": "present",
+   "locations": 100,
+   "first_opened": "2017-04-29",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "100 Xiaomi Stores across 12 states, stated by Xiaomi Malaysia's country manager on the opening of the 100th store (118 Mall, Kuala Lumpur) in Nov 2026 and carried by Bernama. These are authorized Xiaomi Stores, mostly partner-run; ordinary phone dealers are not counted. First physical store: Queensbay Mall, Penang, 29 Apr 2017.",
+   "sources": [
+    "https://bernama.com/en/news.php?id=2630334",
+    "https://www.bernama.com/en/region/news.php?id=2630795",
+    "https://says.com/my/tech/xiaomi-opens-first-physical-store-in-malaysia"
+   ],
+   "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "wallace",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Present, count unpublished. Launched as Wallace at Bandar Sungai Long, Kajang, around the turn of 2023/2024 (sources differ between late 2023 and early 2024) and rebranded its Malaysian operation to AllAce (AllAce Burger & Chicken) around mid-2025; many outlets still appear under the old name. Focus Malaysia reported 65 outlets in mid-2025, a figure that traces to a social-media post rather than a company statement, so it is not entered as a count.",
+   "sources": [
+    "https://www.minimeinsights.com/2025/06/15/allace-launches-new-chapter-in-malaysia-now-it-needs-a-signature-hit/",
+    "https://www.minimeinsights.com/?p=51720",
+    "https://focusmalaysia.my/china-fried-chicken-burger-franchise-allace-going-places-in-malaysia-65-outlets-and-counting/"
+   ]
+  },
+  {
+   "chain": "heytea",
+   "market": "MY",
+   "status": "present",
+   "locations": 15,
+   "first_opened": "2023-12-01",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "15 stores across Kuala Lumpur, Johor, Penang, Pahang and Selangor, per the company's own release of 21 Nov 2025 on its halal certification. Medium confidence only because the figure is a year old and the chain has kept opening; no 2026 Malaysia count is published. First store: The Exchange TRX, Kuala Lumpur, 1 Dec 2023.",
+   "sources": [
+    "https://www.malaymail.com/news/money/mediaoutreach/2025/11/21/heytea-secures-halal-certification-in-malaysia-marks-milestone-with-nationwide-free-drink-event/430208",
+    "https://prnewswire.com/apac/news-releases/chinas-new-style-tea-originator-heytea-enters-malaysia-by-setting-up-the-first-store-in-the-exchange-trx-302001813.html"
+   ],
+   "locations_as_of": "2025-11"
+  },
+  {
+   "chain": "haidilao",
+   "market": "MY",
+   "status": "present",
+   "locations": 19,
+   "first_opened": "2019-03",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "19 outlets per The Edge Malaysia (1-7 Dec 2025 edition), the reporter's own statement rather than a company figure. Super Hi's filings give Southeast Asia only as a region (73 restaurants at 30 Jun 2026) and its own store locator listed 17 on 30 Nov 2026, but that locator runs behind: it omits the Genting Highlands outlet opened 19 Nov 2026. Medium confidence for that reason. First outlet: Sunway Pyramid, soft launch 27 Mar 2019. Malaysia revenue was US$57.7m in H1 2026.",
+   "sources": [
+    "https://theedgemalaysia.com/node/784309",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601123.pdf",
+    "https://insideretail.asia/2019/03/27/malaysias-first-hai-di-lao-outlet-opens/",
+    "https://says.com/my/lifestyle/eats/haidilao-opens-first-ever-outlet-in-genting-highlands-today"
+   ],
+   "locations_as_of": "2025-12"
+  },
+  {
+   "chain": "hla",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2017-07-15",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Present, count unpublished. Malaysia was HLA's first market outside China (MyTown Shopping Centre, Kuala Lumpur, 15 Jul 2017) and is named first among its store markets in the group's Hong Kong listing application of May 2026, which gives 142 directly operated stores outside China at end-2025 with no country split. A figure of 50 Malaysian stores (Jan 2025) circulates in Chinese media but traces to a shop assistant, so it is not entered.",
+   "sources": [
+    "https://www1.hkexnews.hk/app/sehk/2026/108573/a133277/sehk26052601705.pdf",
+    "https://www.thestar.com.my/metro/community/2017/07/28/international-brand-launches-first-flagship-store-in-malaysia",
+    "https://govt.chinadaily.com.cn/s/201707/21/WS5b782216498e855160e8b7df/wuxi-based-garment-giant-forays-into-malaysia.html"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "MY",
+   "status": "present",
+   "locations": 9,
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "At least 9: the brand's Malaysian site listed Li-Ning stores at 9 distinct malls on 30 Nov 2026 (Pavilion KL, Pavilion Bukit Jalil, KL East Mall, Sunway Velocity, The Exchange TRX, IOI City Mall, 1 Utama, Sunway Pyramid, Freeport A'Famosa), with Sunway Pyramid entered twice. The list is undated and no count has been published, hence medium confidence. Brand stores run by sole distributor Sunlight Galaxy Sdn Bhd; multi-brand sports shops that stock Li-Ning are not counted. First opening date not established.",
+   "sources": [
+    "https://www.lining.my/v2/Shop/StoreList/200057?lang=en-US",
+    "https://www.marketing-interactive.com/one-campaign-six-months-of-sales-inside-exabytes-commerce-award-winning-work-with-li-ning-malaysia"
+   ],
+   "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "huawei",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2014",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Present, count unpublished. Huawei Experience Stores, company flagships plus partner-run 'Authorized' stores; ordinary phone dealers are not counted. First Malaysian flagship at Plaza Low Yat, Kuala Lumpur, in early 2014; The Exchange TRX flagship opened Dec 2023 and a Suria KLCC store on 10 Oct 2026. No current network total is published: the last company figure (200 'branded stores', 2017) mixed in dealer shops.",
+   "sources": [
+    "https://consumer.huawei.com/my/retail/",
+    "https://productnation.co/my/32065/huawei-suria-klcc-store-deals-OhZz/",
+    "https://vernonchan.com/huaweis-latest-flagship-store-comes-to-suria-klcc/"
+   ]
+  },
+  {
+   "chain": "fishwithyou",
+   "market": "MY",
+   "status": "present",
+   "locations": 13,
+   "first_opened": "2023-11",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Trades as YONNY 鱼你. 13 stores open (of 80 signed), stated by the founder at an industry roundtable on 6 Nov 2025. Later coverage (Beijing News, Feb 2026) speaks of '20-plus' Malaysian openings within ten months, a cumulative and promotional figure with no as-of date, so the last attributed count is kept and marked medium. First outlet: The Starling Mall, Petaling Jaya, Nov 2023.",
+   "sources": [
+    "https://finance.sina.com.cn/roll/2025-11-06/doc-infwnsqu6836996.shtml",
+    "https://m.bjnews.com.cn/detail/1771070660169029.html",
+    "https://malaysia.news.yahoo.com/suan-cai-yu-fix-fish-035407575.html",
+    "https://www.bjnews.com.cn/detail/1741668270168838.html"
+   ],
+   "locations_as_of": "2025-11"
+  },
+  {
+   "chain": "nonggengji",
+   "market": "MY",
+   "status": "present",
+   "locations": 5,
+   "locations_floor": true,
+   "first_opened": "2024-02",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "At least 5: The Star (8 Jul 2025) called the Sunway Pyramid restaurant the brand's fifth in the Klang Valley alone, and outlets have since been reported at Mid Valley Southkey, Johor Bahru, and Setia City Mall (Jan 2026). No national total is published, hence a floor at medium confidence. First outlet: The Exchange TRX, Kuala Lumpur, Feb 2024. The brand's own site says its Malaysian stores are directly operated.",
+   "sources": [
+    "https://www.thestar.com.my/food/eating-out/2025/07/08/china-based-chain-nong-geng-ji-expands-its-footprint-in-the-klang-valley",
+    "https://www.thestar.com.my/food/eating-out/2024/05/14/trying-out-hunan-specialties",
+    "https://www.canyin88.com/kuaixun/2026/0122/110680.html"
+   ],
+   "locations_as_of": "2025-07"
+  },
+  {
+   "chain": "oppein",
+   "market": "MY",
+   "status": "present",
+   "locations": 7,
+   "first_opened": "2010",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Seven dealer-run showrooms on Oppein's own showroom locator, read 30 Nov 2026: Penang, Petaling Jaya, Puchong, Johor Bahru, Kota Kinabalu, Kuching and Miri. The list is undated, hence medium confidence; the company last stated a number in 2014 (nine). First showroom: Kota Kinabalu, 2010.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom",
+    "https://www.oppein.com.my/contact-us/",
+    "https://www.oppeinhome.com/oppein-showroom-will-launch-in-kota-kinabalu"
+   ],
+   "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "xishu",
+   "market": "MY",
+   "status": "present",
+   "locations": 7,
+   "locations_floor": true,
+   "first_opened": "2023",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "At least 7: the Malaysian operator's own outlets page listed seven on 30 Nov 2026 (Pavilion KL, Pavilion Bukit Jalil, Tropicana Gardens Mall, IOI City Mall, Sunway Pyramid, KLIA2, MyTOWN). The Shanghai parent says the brand landed in Malaysia in 2023. Medium confidence because the link runs one way: the parent names Malaysia, but nothing on the Malaysian side names the parent, the Malaysian logo differs, and the outlets occupy former Beard Papa's sites.",
+   "sources": [
+    "https://chezchoux.com.my/114-outlets",
+    "https://www.vimiu.com/choux.html",
+    "http://web.archive.org/web/20241213002102/https://www.vimiu.com/history.html"
+   ],
+   "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "taier",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2023",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Present, count unpublished. Jiumaojiu's filings name Malaysia as a Tai Er market from its H1 2023 results through H1 2026, in one city, but give restaurants outside China only as a single total (35 at 30 Jun 2026). First outlet: Pavilion Kuala Lumpur, trading by 1 Feb 2023.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802450.pdf",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0822/2023082201328.pdf",
+    "https://theexchange.my/dine/directory/taier"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "MY",
+   "status": "present",
+   "locations": 5,
+   "first_opened": "2024-08",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Five stores on the brand's own Malaysian account on 30 Nov 2026: The Exchange TRX, The Gardens Mall, Pavilion Damansara Heights, Pavilion Kuala Lumpur and Gurney Plaza, Penang, three of them confirmed by mall directories. Medium confidence because the list is a social-media profile, not a store locator or press statement. First store: The Exchange TRX, Aug 2024.",
+   "sources": [
+    "https://www.instagram.com/vivaia.malaysia/",
+    "https://hype.my/2024/423955/accessories-brand-vivaia-opens-first-malaysia-store-at-the-exchange-trx/",
+    "https://pavilion-dh.com/stores/vivaia/",
+    "https://gurneyplaza.com.my/gurneyplaza-stores/vivaia/"
+   ],
+   "locations_as_of": "2026-11"
   }
  ]
 }

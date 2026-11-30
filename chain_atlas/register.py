@@ -127,6 +127,14 @@ def validate(d: dict) -> list[str]:
                 out.append(f"{at}: locations must be a non-negative integer or null")
             if not e.get("locations_as_of"):
                 out.append(f"{at}: a count needs locations_as_of — an undated number is a rumour")
+        # locations_floor marks a count the SOURCE states as a floor ("surpassed 700", ">330"),
+        # shown as 700+. It is a statement about the source's wording, so it is only ever true
+        # or absent, and it cannot stand without the number it qualifies.
+        if "locations_floor" in e:
+            if e["locations_floor"] is not True:
+                out.append(f"{at}: locations_floor must be true or omitted")
+            if e.get("locations") is None:
+                out.append(f"{at}: locations_floor needs a count to qualify")
         if e.get("first_opened") and not e.get("precision"):
             out.append(f"{at}: first_opened needs a precision (day/month/year)")
         if e.get("status") == "present" and not e.get("sources") and not e.get("note"):
@@ -167,7 +175,8 @@ def _cell(e) -> str:
     if e.get("collected"):
         return f"{n}*"                      # measured, not typed
     mark = {"high": "", "medium": "?", "low": "??"}[e["confidence"]]
-    return f"{n}{mark}" if n is not None else f"Y{mark}"
+    plus = "+" if e.get("locations_floor") else ""    # the source gives a floor: "at least n"
+    return f"{n}{plus}{mark}" if n is not None else f"Y{mark}"
 
 
 def report(d: dict, chain: str | None = None, market: str | None = None):
@@ -196,7 +205,7 @@ def report(d: dict, chain: str | None = None, market: str | None = None):
     for c in chains:
         row = "".join(_cell(cells.get((c, m))).rjust(cw) for m in markets)
         print(d["chains"][c]["name"].ljust(width) + row)
-    print(f"\n  number = locations, Y = present but count unpublished, - = no evidence found,"
+    print(f"\n  number = locations (n+ = at least n), Y = present but count unpublished, - = no evidence found,"
           f"\n  x = exited, . = not looked at.  ? = medium confidence, ?? = low,"
           f"\n  * = collected daily by this project rather than typed in by hand.\n")
 
@@ -210,7 +219,8 @@ def report(d: dict, chain: str | None = None, market: str | None = None):
             if e.get("first_opened"):
                 bits.append(f"first {e['first_opened']}")
             if e.get("locations") is not None:
-                bits.append(f"{e['locations']} locations as of {e['locations_as_of']}")
+                bits.append(f"{'at least ' if e.get('locations_floor') else ''}{e['locations']} "
+                            f"locations as of {e['locations_as_of']}")
             bits.append(e["confidence"])
             print(f"    {d['markets'][m]['name']:<16} {e['status']:<12} {', '.join(bits)}")
             if e.get("note"):
@@ -318,6 +328,10 @@ def apply_collected(d: dict) -> int:
         if not c:
             continue
         e["was_typed"] = {"locations": e.get("locations"), "confidence": e["confidence"]}
+        if e.pop("locations_floor", None):
+            # A collected count is measured exactly, so the typed row's "at least" goes with the
+            # typed number into was_typed rather than decorating a number it never described.
+            e["was_typed"]["locations_floor"] = True
         e["collected"] = c
         e["locations"] = c["locations"]
         e["locations_as_of"] = c["as_of"]

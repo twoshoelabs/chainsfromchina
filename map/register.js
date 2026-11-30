@@ -236,7 +236,9 @@ function cellText(e) {
   if (e.collected) return `${e.locations}<span class="conf c-collected">\u2605</span>`;
   const mark = e.confidence === 'high' ? '' :
     `<span class="conf c-${e.confidence}">${e.confidence === 'low' ? '??' : '?'}</span>`;
-  return (e.locations != null ? e.locations : 'Y') + mark;
+  // locations_floor: the source states a floor ("surpassed 700"), shown as 700+. Full-size, not
+  // raised like the confidence mark, because it is part of the number, not a comment on it.
+  return (e.locations != null ? e.locations + (e.locations_floor ? '+' : '') : 'Y') + mark;
 }
 
 function tip(ev, e, key) {
@@ -248,7 +250,9 @@ function tip(ev, e, key) {
   } else {
     const bits = [];
     if (e.first_opened) bits.push(t('reg.tip.firstopened', `first opened ${esc(e.first_opened)} (${esc(e.precision)})`, {date:esc(e.first_opened), precision:esc(e.precision)}));
-    if (e.locations != null) bits.push(t('reg.tip.locations', `${e.locations} locations as of ${esc(e.locations_as_of)}`, {n:e.locations, date:esc(e.locations_as_of)}));
+    if (e.locations != null) bits.push(e.locations_floor && !e.collected
+      ? t('reg.tip.locations_floor', `at least ${e.locations} locations as of ${esc(e.locations_as_of)}`, {n:e.locations, date:esc(e.locations_as_of)})
+      : t('reg.tip.locations', `${e.locations} locations as of ${esc(e.locations_as_of)}`, {n:e.locations, date:esc(e.locations_as_of)}));
     bits.push(e.collected ? t('reg.tip.collected','collected daily, not typed') : t('reg.tip.conf', `${esc(e.confidence)} confidence`, {conf: t('reg.conf.'+e.confidence, esc(e.confidence))}));
     tipEl.innerHTML = `<b>${chainLabel(D.chains[c], { short: true })} · ${esc(D.markets[m].name)}</b>` +
       `${esc(e.status.replace('_', ' '))}: ${bits.join('; ')}` +

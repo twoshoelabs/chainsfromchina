@@ -44,6 +44,16 @@ def main():
     p = broken(lambda d: d["entries"][0].pop("locations_as_of"))
     check("undated count is rejected", any("locations_as_of" in x for x in p))
 
+    # A floor ("surpassed 700", shown 700+) is true or absent, and needs the number it qualifies.
+    check("a floor on a dated count validates",
+          broken(lambda d: d["entries"][0].update(locations_floor=True)), [])
+    p = broken(lambda d: d["entries"][0].update(locations_floor="yes"))
+    check("a non-boolean floor is rejected", any("locations_floor" in x for x in p))
+    p = broken(lambda d: d["entries"][0].update(locations_floor=True, locations=None))
+    check("a floor with no count is rejected", any("needs a count" in x for x in p))
+    floor = copy.deepcopy(GOOD["entries"][0]); floor.update(locations=700, locations_floor=True, confidence="medium")
+    check("CLI cell shows a floor as n+ before the confidence mark", register._cell(floor), "700+?")
+
     p = broken(lambda d: (d["entries"][0].pop("sources"), d["entries"][0].pop("note", None)))
     check("presence with no source and no note is rejected", any("source" in x for x in p))
 
