@@ -1,0 +1,134 @@
+{
+ "_readme": [
+  "SEARCH AREAS FOR EAST ASIA, read by scripts/places_count.py; see grid_SEA.json for how a region grid works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "",
+  "Hong Kong, Macau, Taiwan, Japan, South Korea and Mongolia. China is the origin, not a market,",
+  "and is kept out: three starting rectangles are used instead of one, so that none of them",
+  "spans the Chinese coast between Shanghai and Beijing, and the parts stop short of Shenzhen",
+  "(22.52N) and Zhuhai (Macau's piece ends at 22.215N). The south rectangle still takes in the",
+  "Guangdong and Fujian coast; those listings are dropped.",
+  "North Korea and Russia's Pacific coast fall inside the Japan and Korea rectangle and are dropped.",
+  "Mongolia is searched around Ulaanbaatar, Darkhan and Erdenet only.",
+  "",
+  "Google's own coverage of South Korea is thinner than elsewhere (Naver and Kakao are the local",
+  "maps), so a Korean count from this script is a weaker cross-check than the others."
+ ],
+ "country": "EAS",
+ "country_name": "East Asia",
+ "countries": [
+  "HK",
+  "MO",
+  "TW",
+  "JP",
+  "KR",
+  "MN"
+ ],
+ "region_code": "hk",
+ "max_depth": 10,
+ "split_on": "match",
+ "max_calls_per_chain": 200,
+ "probe": {
+  "hongkong_macau_taiwan": {
+   "rect": [
+    21.8,
+    113.5,
+    25.4,
+    122.1
+   ],
+   "parts": {
+    "hong_kong": [
+     22.15,
+     113.82,
+     22.52,
+     114.45
+    ],
+    "macau": [
+     22.1,
+     113.52,
+     22.215,
+     113.6
+    ],
+    "taiwan": [
+     21.8,
+     119.9,
+     25.4,
+     122.1
+    ]
+   }
+  },
+  "japan_korea": {
+   "rect": [
+    24.0,
+    122.9,
+    45.6,
+    146.0
+   ],
+   "parts": {
+    "south_korea": [
+     33.0,
+     124.5,
+     38.65,
+     129.5
+    ],
+    "japan_okinawa_south_kyushu": [
+     24.0,
+     122.9,
+     33.0,
+     132.5
+    ],
+    "japan_fukuoka_to_osaka": [
+     33.0,
+     129.5,
+     36.0,
+     136.0
+    ],
+    "japan_nagoya_tokyo_sendai": [
+     33.5,
+     136.0,
+     38.5,
+     142.2
+    ],
+    "japan_north": [
+     38.5,
+     138.5,
+     45.6,
+     146.0
+    ]
+   }
+  },
+  "mongolia": [
+   46.5,
+   103.5,
+   50.0,
+   108.0
+  ]
+ },
+ "cities": {
+  "hong_kong": [
+   22.15,
+   113.82,
+   22.52,
+   114.45
+  ],
+  "tokyo": [
+   35.5,
+   139.4,
+   35.9,
+   139.95
+  ],
+  "seoul": [
+   37.4,
+   126.75,
+   37.72,
+   127.2
+  ],
+  "taipei": [
+   24.95,
+   121.4,
+   25.15,
+   121.65
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_readme": [
+  "MONGOLIA: what is local, on top of aliases_common.json.",
+  "Chinese names here are written in traditional characters where the market uses them; a name rule needs",
+  "the traditional form listed beside the simplified one to match a shop signed only in traditional."
+ ],
+ "non_outlet_terms": [
+  "оффис",
+  "агуулах",
+  "үйлдвэр",
+  "ХХК",
+  "засвар"
+ ],
+ "chains": {
+ }
+}

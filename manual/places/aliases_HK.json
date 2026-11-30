@@ -1,0 +1,25 @@
+{
+ "_readme": [
+  "HONG KONG: what is local, on top of aliases_common.json.",
+  "Chinese names here are written in traditional characters where the market uses them; a name rule needs",
+  "the traditional form listed beside the simplified one to match a shop signed only in traditional."
+ ],
+ "non_outlet_terms": [
+  "有限公司",
+  "寫字樓",
+  "写字楼",
+  "辦事處",
+  "办事处",
+  "貨倉",
+  "工廠",
+  "工厂",
+  "維修",
+  "维修",
+  "limited",
+  "ltd",
+  "office",
+  "godown"
+ ],
+ "chains": {
+ }
+}

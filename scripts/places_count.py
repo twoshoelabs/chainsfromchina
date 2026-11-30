@@ -59,6 +59,7 @@ USAGE
   places_count.py list    --country MY --chain X [--run RUN] [--area klang_valley] [--csv FILE]
   places_count.py reclassify --country MY [--run RUN]      re-apply edited name rules, no network
   places_count.py diff    --country MY [--from RUN] [--to RUN]
+  places_count.py hant                                     rebuild the simplified -> traditional term table (macOS)
   places_count.py purge
   places_count.py selftest                                 offline checks against a fake API
 
@@ -347,6 +348,66 @@ def rules_set(chain, grid):
     return search, by_country
 
 
+_HANT = None
+
+
+def hant_twins(terms):
+    """
+    name:      hant_twins
+    purpose:   Add the traditional-character form of each Chinese term beside the simplified one.
+    arguments: terms: match, weak or reject terms
+    returns:   the same list with any missing traditional forms appended
+    other:     Hong Kong, Macau and Taiwan sign in traditional characters (名創優品, 楊國福), and
+               a rule written in simplified would miss a shop signed only that way. The table
+               is manual/places/hant_map.json, built once by `places_count.py hant` from every
+               Chinese term in the chain lists and rule files; with no table this does nothing.
+    """
+    global _HANT
+    if _HANT is None:
+        p = CONF / "hant_map.json"
+        _HANT = json.loads(p.read_text(encoding="utf-8"))["map"] if p.exists() else {}
+    return uniq(list(terms) + [v for t in terms for v in _HANT.get(t, [])])
+
+
+def cmd_hant(args):
+    """
+    name:      cmd_hant
+    purpose:   Rebuild manual/places/hant_map.json: simplified term -> traditional forms.
+    effects:   runs macOS's own text transform (osascript, no network); writes the table.
+    other:     macOS only. The system transform maps 面 to itself, but noodle shops write 麵, so
+               a second form with 麵 is added for any term containing 面.
+    """
+    import subprocess
+    terms = set()
+    for c in load_chains().values():
+        terms.update(t for t in c["terms"] + c["weak"] + [c["name_zh"]] if t and has_han(t))
+    for f in CONF.glob("aliases_*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for e in d.get("chains", {}).values():
+            for k, v in e.items():
+                if isinstance(v, list):
+                    terms.update(t for t in v if isinstance(t, str) and has_han(t))
+        terms.update(t for t in d.get("non_outlet_terms", []) + d.get("generic_terms", []) if has_han(t))
+    terms = sorted(terms)
+    script = ('ObjC.import("Foundation"); var s=$.NSString.alloc.initWithUTF8String(' + json.dumps("\n".join(terms)) +
+              '); s.stringByApplyingTransformReverse("Hans-Hant", false).js')
+    out = subprocess.run(["osascript", "-l", "JavaScript", "-e", script], capture_output=True, text=True, check=True).stdout
+    trad = out.rstrip("\n").split("\n")
+    if len(trad) != len(terms):
+        sys.exit(f"transform returned {len(trad)} lines for {len(terms)} terms")
+    table = {}
+    for a, b in zip(terms, trad):
+        forms = [f for f in uniq([b, b.replace("面", "麵"), a.replace("面", "麵")]) if f != a]
+        if forms:
+            table[a] = forms
+    (CONF / "hant_map.json").write_text(json.dumps({
+        "_readme": ["Simplified Chinese term -> traditional forms, built by `places_count.py hant` with macOS's",
+                    "own text transform. Used so a name rule written in simplified also matches a shop signed in",
+                    "traditional characters. Regenerate after adding Chinese terms to the rule files."],
+        "map": table}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(table)} of {len(terms)} Chinese terms have a traditional form that differs; written to hant_map.json")
+
+
 def rules_for(chain, aliases):
     """
     name:      rules_for
@@ -368,9 +429,9 @@ def rules_for(chain, aliases):
     add = over.get("add", {})
     return {
         "queries": uniq(over.get("queries", queries) + add.get("queries", [])),
-        "match": uniq(over.get("match", match) + add.get("match", [])),
-        "weak": uniq(over.get("weak", [w for w in weak if w not in match]) + add.get("weak", [])),
-        "reject": uniq(over.get("reject", []) + add.get("reject", [])),
+        "match": hant_twins(uniq(over.get("match", match) + add.get("match", []))),
+        "weak": hant_twins(uniq(over.get("weak", [w for w in weak if w not in match]) + add.get("weak", []))),
+        "reject": hant_twins(uniq(over.get("reject", []) + add.get("reject", []))),
         "non_outlet": aliases.get("non_outlet_terms", []),
         "source": "alias" if over else "register",
         "note": over.get("note", ""),
@@ -1535,6 +1596,7 @@ def main():
     p = sub.add_parser("diff"); common(p, False); p.add_argument("--from", dest="frm"); p.add_argument("--to")
     p.add_argument("--all", action="store_true"); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_diff)
     p = sub.add_parser("purge"); p.set_defaults(fn=cmd_purge)
+    p = sub.add_parser("hant"); p.set_defaults(fn=cmd_hant)
     p = sub.add_parser("selftest"); p.set_defaults(fn=cmd_selftest)
     args = ap.parse_args()
     args.fn(args)
