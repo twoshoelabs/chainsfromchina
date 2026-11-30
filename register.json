@@ -2841,10 +2841,11 @@
     "Arashi Vision"
    ],
    "format": "electronics",
-   "global": "Shenzhen maker of 360-degree and action cameras (影石创新科技, founded 2015 by JK Liu; listed on Shanghai's STAR Market in June 2025). Sells mostly through dealers, but also has single-brand Insta360 stores in malls, most of them partner-run under the Insta360 name: its own store locator shows them across Southeast Asia, with flagships in Tokyo and New York (2026). The company speaks of 'dozens of authorized stores across Asia'; a press figure of 300+ brand stores worldwide is unattributed.",
+   "global": "Shenzhen maker of 360-degree and action cameras (影石创新科技, founded 2015 by JK Liu; listed on Shanghai's STAR Market in June 2025). Sells mostly through dealers, but also has single-brand Insta360 stores in malls, most of them partner-run under the Insta360 name: its own store locator shows them across Southeast Asia. Flagships opened in Tokyo (Aug 2026) and in New York's Times Square (1515 Broadway, 19 Sep 2026), the latter its first US store and its first flagship outside Asia. The company speaks of 'dozens of authorized stores across Asia'; a press figure of 300+ brand stores worldwide is unattributed. A 'Brand Flagship': listed on the strength of the Times Square store and held out of the US outlet count.",
    "franchise_available_us": 0,
    "fdd_available": 0,
-   "franchise_note": "Brand stores are partner-run under the Insta360 name; no franchise offer."
+   "franchise_note": "Brand stores abroad are partner-run under the Insta360 name; the US flagship is its own. No franchise offer.",
+   "lane": "brand_flagship"
   },
   "sanfu": {
    "name": "SANFU",

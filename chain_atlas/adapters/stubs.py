@@ -2268,3 +2268,23 @@ class FengXiaoZhangAdapter(Adapter):
                       " Brand locator lags (two open stores still tagged coming soon), tracked via"
                       " sightings (28 Nov 2026). In scope")
     RECHECK = ["https://www.fenghotpotus.com/locations", "https://www.fenghotpot.com/location-1"]
+
+
+class Insta360Adapter(Adapter):
+    """
+    Insta360 (影石) — added 2026-11-30. China-origin maker of 360-degree and action cameras (影石创新
+    科技, Shenzhen 2015; Shanghai STAR Market 688775 since June 2025). A "Brand Flagship": its first US
+    store, and its first flagship outside Asia, opened at 1515 Broadway in Times Square on 19 Sep 2026
+    (its own lease, 1,100 sq ft). Listed in the Brand Flagships lens and held out of the US outlet
+    count (owner 2026-11-30). Other US sales run through its website and dealers (not counted).
+    Tracked via sightings.
+    """
+    chain_id, name, name_zh = "insta360", "Insta360", "影石"
+    name_us = "Insta360"
+    aliases = ("Insta360", "影石", "影石创新", "Arashi Vision")
+    parent, format = "Arashi Vision (影石创新科技, Shenzhen, 2015)", "electronics"
+    ENABLED = False
+    BLOCKED_REASON = ("China-origin 360-degree and action camera maker (Insta360 / 影石, Shenzhen 2015)."
+                      " Brand Flagship: first US store, a Times Square flagship at 1515 Broadway (19 Sep"
+                      " 2026). Dealers not counted. Tracked via sightings (30 Nov 2026)")
+    RECHECK = ["https://www.insta360.com/support/buy-map"]

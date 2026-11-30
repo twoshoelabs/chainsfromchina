@@ -5639,6 +5639,26 @@
      "evidence_sha256": "4018397bc4be001f155dfc4419086a5ade434a7dcba19157f695fe65b3e39a29"
     }
    ]
+  },
+  {
+   "chain": "insta360",
+   "supplied_on": "2026-11-30",
+   "reviewed": "2026-11-30",
+   "source": "Insta360 release via PR Newswire (19 Sep 2026) + Commercial Observer lease report (8 Jul 2026) + Retail Insight Network (21 Sep 2026); read 30 Nov 2026.",
+   "scope": "Insta360 (影石) US outlet: its Times Square flagship, the brand's first US store and first flagship outside Asia. China-origin Shenzhen camera maker; Brand Flagship (listed, not in the US outlet count).",
+   "complete_as_of": "2026-11-30",
+   "complete_scope": "us",
+   "locations": [
+    {
+     "name": "Times Square (New York) — flagship",
+     "address": "1515 Broadway, New York, NY 10036",
+     "confidence": "confirmed",
+     "verified_by": "Insta360's own release (PR Newswire, 19 Sep 2026) says the flagship opened on Saturday 19 Sep 2026 at 1515 Broadway in Times Square; Commercial Observer (8 Jul 2026) reported the lease, Insta360's first in the US (1,100 sq ft, two years); Retail Insight Network (21 Sep 2026) reported it open. Press and company sources only; no storefront or listing seen by hand. Read 30 Nov 2026.",
+     "lat": 40.7579,
+     "lon": -73.9861,
+     "opened": "2026-09-19"
+    }
+   ]
   }
  ]
 }

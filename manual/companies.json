@@ -3212,6 +3212,18 @@
    "photo_credit": null,
    "us_since": "2024",
    "first_outlet": "Sunnyvale, CA — 1669 Hollenbeck Ave"
+  },
+  "insta360": {
+   "name": "Insta360",
+   "name_zh": "影石",
+   "category": "360 & action cameras",
+   "category_zh": "全景与运动相机",
+   "blurb": "Insta360 (影石) is a China-origin maker of 360-degree and action cameras, founded in Shenzhen in 2015 and listed on Shanghai's STAR Market since June 2025. It has sold in the US since 2016 through its website and dealers. Its first US store, which is also its first flagship outside Asia, opened at 1515 Broadway in New York's Times Square on September 19, 2026, with hands-on product trials, classes and technical support. Tracked here as a “Brand Flagship.”",
+   "blurb_zh": "影石（Insta360）是源自中国的全景相机与运动相机品牌，2015 年创立于深圳，2025 年 6 月在上海科创板上市。品牌自 2016 年起通过官网和经销商在美国销售。2026 年 9 月 19 日，其美国首店、也是亚洲以外的首家旗舰店在纽约 Times Square 的 1515 Broadway 开业，提供产品体验、课程和技术支持。本站将其归入“品牌旗舰”（Brand Flagship）类别。",
+   "site_us": "https://www.insta360.com/",
+   "us_since": "2026",
+   "lane": "brand_flagship",
+   "flagship_type": "flagship"
   }
  }
 }

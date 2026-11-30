@@ -51,7 +51,7 @@ from .stubs import (HeyteaAdapter, CottiAdapter, YangsAdapter,
                     FiobocAdapter, OppeinAdapter, DjiAdapter, BalabalaAdapter,
                     TongRenTangAdapter, VivaiaAdapter, SmfkAdapter, ChanBaiMeiAdapter,
                     SingChoiKeeAdapter, OlightAdapter, TaningAdapter,
-                    FengXiaoZhangAdapter)
+                    FengXiaoZhangAdapter, Insta360Adapter)
 
 REGISTRY: list[Adapter] = [
     MixueAdapter(),     # validated live 21 Sep 2026; 27 stores (10 open, 17 coming soon), 1 request
@@ -149,6 +149,7 @@ REGISTRY: list[Adapter] = [
     OlightAdapter(), # China-origin flashlight/EDC maker Olight 傲雷 (Shenzhen 2007); Brand Flagship — Las Vegas 'flashlight experience store' flagship (Sep 2024), tracked via sightings — see stubs.py
     TaningAdapter(), # China-origin Guangzhou lemon-tea chain 挞柠/TANING (2017, 手打柠檬茶; brand claims 1,000+ stores); US=3 (Flushing + Brooklyn NY, Sunnyvale CA), tracked via sightings — see stubs.py
     FengXiaoZhangAdapter(), # China-origin Sichuan hotpot 冯校长老火锅 / Feng Hotpot (Chengdu Taikoo Li, Mar 2023; press says 400+ stores); US=5 (Sunnyvale + Rowland Heights CA, Philadelphia PA, Rockville MD, Long Island City NY); Singapore + Taipei abroad, tracked via sightings — see stubs.py
+    Insta360Adapter(), # China-origin camera maker Insta360 影石 (Shenzhen 2015); Brand Flagship — Times Square flagship (1515 Broadway, 19 Sep 2026); listed, not in the outlet count; tracked via sightings — see stubs.py
     XiaolongkanAdapter(), # collected daily from shooloongkan.us/locations — see xiaolongkan.py
     LiuyishouAdapter(), # collected daily from liuyishouna.com per-city pages — see liuyishou.py
     HappyLambAdapter(), # collected daily from happylambhotpot.com/locations US list — see happylamb.py

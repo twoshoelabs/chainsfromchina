@@ -15,9 +15,9 @@
   "",
   "confidence = high (explicit first-party/FDD/press evidence), medium (strong inference), low.",
   "`operators` = US ventures that run one or more China brands; importer_group ones are the headline.",
-  "Only chains with US outlets are classified. as_of 2026-11-29."
+  "Only chains with US outlets are classified. as_of 2026-11-30."
  ],
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "operators": {
   "chubby_group": {
    "name": "Chubby Group",
@@ -564,6 +564,11 @@
    "model": "unknown",
    "confidence": "low",
    "basis": "A franchise brand at home and in other markets (franchise recruiting seen in New Zealand). Three US stores (Flushing, Brooklyn, Sunnyvale); an Instagram account named for the US East suggests a regional operator, but no operator or US franchise program is confirmed."
+  },
+  "insta360": {
+   "model": "direct_subsidiary",
+   "confidence": "medium",
+   "basis": "Insta360 took the Times Square lease itself (Commercial Observer, 8 Jul 2026: its first US lease, 1,100 sq ft, two years) and its own release (19 Sep 2026) calls the store an owned flagship. The US legal entity is not named. Other US sales run through its website and dealers, not counted. Brand Flagship."
   }
  }
 }
