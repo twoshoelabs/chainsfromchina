@@ -5,6 +5,7 @@
  "non_outlet_terms": [],
  "chains": {
   "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."},
-  "juewei": {"queries": ["绝味鸭脖", "Juewei"], "match": [], "weak": ["绝味", "絕味", "juewei"], "note": "Regional run: 绝味鸭脖 here is mostly other shops using the phrase after their own name (久久绝味鸭脖, 开心鸭绝味鸭脖). Nothing counts automatically."}
+  "juewei": {"queries": ["绝味鸭脖", "Juewei"], "match": [], "weak": ["绝味", "絕味", "juewei"], "note": "Regional run: 绝味鸭脖 here is mostly other shops using the phrase after their own name (久久绝味鸭脖, 开心鸭绝味鸭脖). Nothing counts automatically."},
+  "haidilao": {"queries": ["Haidilao", "海底捞"], "match": [], "weak": ["haidilao", "hai di lao", "海底捞", "海底撈"], "note": "Laos is not among the 14 countries Super Hi lists, so shops using the name here are not counted automatically."}
  }
 }

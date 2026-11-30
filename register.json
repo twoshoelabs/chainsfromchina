@@ -4454,16 +4454,21 @@
   {
    "chain": "kkv",
    "market": "ID",
-   "status": "exited",
-   "locations": null,
+   "status": "present",
+   "locations": 6,
    "first_opened": "2020",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Entered 2020 (~60 stores), KK sold its stake ~2023 and stores rebranded OH!SOME; a KKV relaunch is announced for 2026.",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Relaunched by KK Group on 30 Apr 2026 with six stores at once (Jakarta, Surabaya, Bali, Garut, Bekasi) and a plan for ten in 2026; MR.D.I.Y. Indonesia is a non-controlling investor. At least 6; more have opened since, with no published count. History: entered 2020 under a local operator (PT Blue Origin Ecommerce), whose stores, about 35 by then, were renamed OH!SOME from Aug 2024. The earlier 'about 60 stores' and 'stake sold around 2023' were not matched by any source.",
    "sources": [
+    "https://wartaekonomi.co.id/read610884/kkv-resmi-masuk-indonesia-bidik-konsumen-muda-dengan-konsep-lifestyle-interaktif",
+    "https://www.fimela.com/lifestyle/read/6322935/kkv-resmi-masuk-indonesia-hadirkan-pengalaman-ritel-gaya-hidup-yang-lebih-interaktif",
+    "https://finance.detik.com/berita-ekonomi-bisnis/d-7469001/buka-sejak-2023-kkv-di-mal-ini-ganti-nama-jadi-oh-some",
     "https://insideretail.asia/2025/12/09/kk-group-plans-indonesian-comeback-with-multi-brand-strategy"
-   ]
+   ],
+   "locations_floor": true,
+   "locations_as_of": "2026-05"
   },
   {
    "chain": "x11",
@@ -4490,13 +4495,17 @@
   {
    "chain": "x11",
    "market": "ID",
-   "status": "announced",
+   "status": "present",
    "locations": null,
    "first_opened": "2025-12",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Lead brand of KK Group's Dec 2025 Indonesia comeback; stores from Dec 2025."
+   "reviewed": "2026-11-30",
+   "note": "Opened Dec 2025 as the lead brand of KK Group's Indonesia comeback (Kontan, 1 May 2026); the first store is reported at Paris Van Java, Bandung, 11 Dec 2025. No count from the company or reputable press. MR.D.I.Y. Indonesia took a non-controlling stake in KK Group's Indonesian entities in Apr 2026.",
+   "sources": [
+    "https://industri.kontan.co.id/news/daya-intiguna-mdiy-gandeng-ritel-china-kk-group-bidik-segmen-lifestyle-anak-muda",
+    "https://market.bisnis.com/read/20260501/192/1970707/mr-diy-mdiy-masuk-jadi-investor-non-pengendali-di-kkv"
+   ]
   },
   {
    "chain": "colorist",
@@ -5447,14 +5456,15 @@
    "market": "VN",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2018-09",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-10-02",
-   "note": "One of Mixue's two largest overseas markets (~1,300 stores reported early 2025). Mixue closed 89 overseas stores in H1 2026, concentrated in Vietnam and Indonesia, alongside a 15% YoY net-profit drop (reported Sept 2026) — the chain remains present but is contracting, not expanding, here.",
+   "reviewed": "2026-11-30",
+   "note": "One of Mixue's two largest overseas markets (~1,300 stores reported early 2025). Mixue closed 89 overseas stores in H1 2026, concentrated in Vietnam and Indonesia, alongside a 15% YoY net-profit drop (reported Sept 2026) — the chain remains present but is contracting, not expanding, here. Company information given to Vietnam's trade ministry in Sep 2026 put the network at nearly 1,000 stores, against a peak near 1,300 (1,304 at 30 Sep 2024 in the prospectus). First store Hanoi, Sep 2018.",
    "sources": [
     "https://e.vnexpress.net/news/business/companies/world-s-largest-beverage-chain-mixue-shuts-428-stores-many-in-vietnam-indonesia-5065261.html",
-    "https://retailnews.asia/mixue-closes-89-overseas-stores-as-first-half-profit-drops-15"
+    "https://retailnews.asia/mixue-closes-89-overseas-stores-as-first-half-profit-drops-15",
+    "https://www.vietnamplus.vn/thu-truong-bo-cong-thuong-phan-thi-thang-tiep-dai-dien-mixue-thuc-day-hop-tac-tai-viet-nam-post1135160.vnp"
    ]
   },
   {
@@ -5462,14 +5472,15 @@
    "market": "ID",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2020",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-10-02",
-   "note": "Mixue's largest overseas market (~2,600 stores reported early 2025). Mixue closed 89 overseas stores in H1 2026, concentrated in Vietnam and Indonesia, alongside a 15% YoY net-profit drop (reported Sept 2026) — the chain remains present but is contracting, not expanding, here.",
+   "reviewed": "2026-11-30",
+   "note": "Mixue's largest overseas market (~2,600 stores reported early 2025). Mixue closed 89 overseas stores in H1 2026, concentrated in Vietnam and Indonesia, alongside a 15% YoY net-profit drop (reported Sept 2026) — the chain remains present but is contracting, not expanding, here. Mixue Indonesia's deputy general manager spoke of about 2,000 stores in Sep 2026 (Kontan); another report the next month said more than 2,400. The last filed figure was 2,667 at 30 Sep 2024. No count is recorded because the sources disagree. First store 2020.",
    "sources": [
     "https://e.vnexpress.net/news/business/companies/world-s-largest-beverage-chain-mixue-shuts-428-stores-many-in-vietnam-indonesia-5065261.html",
-    "https://retailnews.asia/mixue-closes-89-overseas-stores-as-first-half-profit-drops-15"
+    "https://retailnews.asia/mixue-closes-89-overseas-stores-as-first-half-profit-drops-15",
+    "https://industri.kontan.co.id/news/mixue-fokus-tingkatkan-kualitas-2000-gerai-di-indonesia"
    ]
   },
   {
@@ -5495,28 +5506,30 @@
    "market": "TH",
    "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "first_opened": "2022-09",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Core Southeast Asian market with a localized menu.",
+   "reviewed": "2026-11-30",
+   "note": "Core Southeast Asian market with a localized menu. MIXUE Group's releases of Jul and Nov 2026 speak of nearly 700 stores in Thailand, a round company figure that is not recorded as a count. First store Bangkok, Sep 2022.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea"
+    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea",
+    "https://www.webull.com/news/15937939765904384"
    ]
   },
   {
    "chain": "mixue",
    "market": "PH",
    "status": "present",
-   "locations": null,
+   "locations": 120,
    "first_opened": null,
    "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-29",
-   "note": "Core Southeast Asian market.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "About 120 stores, stated by MIXUE Group in a release of 30 Nov 2026 ('currently operates approximately 120 stores in the Philippines').",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea"
-   ]
+    "https://www.manilatimes.net/2026/11/30/tmt-newswire/plentisoft/mixue-breaks-two-philippine-records-strengthens-commitment-to-long-term-growth-and-nationwide-expansion/2479755"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "mixue",
@@ -5615,17 +5628,17 @@
    "chain": "chagee",
    "market": "TH",
    "status": "present",
-   "locations": 27,
+   "locations": 44,
    "first_opened": null,
    "precision": null,
    "confidence": "medium",
-   "reviewed": "2026-10-18",
-   "note": "27 open Thailand outlets per CHAGEE's own store locator (global.chagee.com/th, Oct 2026) — overwhelmingly Bangkok + Nonthaburi (Icon Siam, One Bangkok, Central World, Central Rama 3/Westgate/Westville/Ramindra, King Power Mahanakhon, Don Mueang Airport, etc.). Two 'Central Ramindra' listings (109/9 + 109/10) merged as likely one mall. (First-party store locator — useful but not definitive; cross-check against operator-observed.)",
+   "reviewed": "2026-11-30",
+   "note": "44 stores in four provinces, including Chiang Mai and Chonburi, per CHAGEE Thailand's release of 9 Nov 2026. CHAGEE's own store locator showed only 27 distinct stores, all in Bangkok and Nonthaburi, on 30 Nov 2026, so the locator is behind.",
    "sources": [
-    "https://www.nasdaq.com/press-release/chagee-releases-2025-year-end-tea-friends-review-global-stores-span-8-countries",
+    "https://www.thaipr.net/?p=3776373",
     "https://global.chagee.com/th/en/stores"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "chagee",
@@ -5647,17 +5660,17 @@
    "chain": "chagee",
    "market": "ID",
    "status": "present",
-   "locations": 47,
+   "locations": 51,
    "first_opened": "2025-04-11",
    "precision": "day",
-   "confidence": "medium",
-   "reviewed": "2026-10-18",
-   "note": "47 open Indonesia outlets per CHAGEE's own store locator (global.chagee.com/id, Oct 2026) — CHAGEE's LARGEST overseas market. Concentrated in Greater Jakarta (Jakarta, Tangerang/BSD, Bekasi, Bogor, Depok: Plaza Indonesia, Kota Kasablanka, PIK Avenue, Gandaria City, Pondok Indah, the AEON/Summarecon/Lippo/Ciputra malls) plus Bali (4: Bali Collection, Discovery Mall, Level 21, Trans Studio) and Surabaya (3: Ciputra World, Pakuwon City, Tunjungan Plaza 6). (First-party locator — useful but not definitive; cross-check against operator-observed.)",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "51 stores on CHAGEE's own store locator (global.chagee.com/id, read 30 Nov 2026): Greater Jakarta, Bandung, Surabaya and Bali. The locator may lag: a 17 Nov 2026 release says CHAGEE has reached Semarang, which is not listed. CHAGEE's largest overseas market after Malaysia. First store Apr 2025 at PIK Avenue; run by PT Chagee Era Indonesia, a joint venture with Erajaya.",
    "sources": [
-    "https://www.equalocean.com/news/2025060321555",
-    "https://global.chagee.com/id/ind/stores"
+    "https://global.chagee.com/id/en/stores",
+    "https://www.erajaya.com/news/perjalanan-baru-dimulai-chagee-resmikan-gerai-perdana-di-bali"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "chagee",
@@ -5994,16 +6007,17 @@
    "chain": "miniso",
    "market": "ID",
    "status": "present",
-   "locations": 300,
+   "locations": 357,
    "first_opened": "2017",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "One of MINISO's largest overseas markets (~300 stores); the world's-largest MINISO opened in Jakarta (Aug 2024).",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "357 stores, attributed to the company by Branding in Asia (2 Nov 2026); MINISO's own release of 4 Nov 2026 says only 'over 300'. One of MINISO's largest overseas markets; the world's largest MINISO opened in Jakarta in Aug 2024. Entered Dec 2016.",
    "sources": [
-    "https://www.miniso.com/"
+    "https://www.brandinginasia.com/miniso-opens-super-miniso-store-at-jakartas-pondok-indah-mall-5/",
+    "https://kyodonewsprwire.jp/release/202611049408"
    ],
-   "locations_as_of": "2026-06"
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "miniso",
@@ -6295,15 +6309,17 @@
    "chain": "anta",
    "market": "PH",
    "status": "present",
-   "locations": null,
+   "locations": 60,
    "first_opened": null,
    "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-30",
-   "note": "~40 Anta-brand stores.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "About 60 stores: ANTA Philippines' own store locator had 63 entries on 30 Nov 2026, three of them apparent duplicates; all are named ANTA, including 7 ANTA Kids and 8 ANTA Basketball stores. Inside Retail gave about 55 in Dec 2024.",
    "sources": [
-    "https://www.thestar.com.my/business/business-news/2025/09/18/anta-winning-big-in-southeast-asia"
-   ]
+    "https://anta.ph/pages/store-locator",
+    "https://insideretail.asia/2024/12/04/anta-opens-its-first-superstore-in-the-philippines/"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "urbanrevivo",
@@ -13077,15 +13093,16 @@
    "chain": "dreame",
    "market": "PH",
    "status": "present",
-   "locations": 1,
-   "locations_as_of": "2026-04",
+   "locations": 7,
+   "locations_as_of": "2026-11",
    "first_opened": "2026-03",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-11-14",
-   "note": "First offline flagship opened 20 Mar 2026 (after a smaller SM Fairview store).",
+   "reviewed": "2026-11-30",
+   "note": "7 stores on Dreame Philippines' own store locator (read 30 Nov 2026); the page calls them physical Dreame stores but also 'authorized retail partners', and the Mitsukoshi BGC entry may be a department-store counter. Distributor: Anymall.ph. First flagship opened 20 Mar 2026 at SM Southmall, after a smaller SM Fairview store.",
    "sources": [
-    "https://mb.com.ph/2026/04/04/dreame-opens-ph-flagship-store-showcases-ai-powered-smart-home-tech"
+    "https://ph.dreametech.com/pages/store-locator",
+    "https://walastech.com/news/dreame-expands-in-ph-with-first-offline-flagship-store/"
    ]
   },
   {
@@ -13261,16 +13278,19 @@
    "chain": "mollytea",
    "market": "ID",
    "status": "present",
-   "locations": 2,
-   "locations_as_of": "2025-11",
+   "locations": 9,
+   "locations_as_of": "2026-04",
    "first_opened": "2025-11",
    "precision": "month",
-   "confidence": "high",
-   "reviewed": "2026-11-14",
-   "note": "Two Jakarta stores opened 21 Nov 2025 (Gandaria City + Mall Kelapa Gading) via local partner Jasmine Journey Indonesia.",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "At least 9: a Mar-Apr 2026 report on the Yogyakarta opening names nine outlets (Jakarta area, Medan, Yogyakarta); more are reported on social media only. Entered 21 Nov 2025 with two Jakarta stores through local partner Jasmine Journey Indonesia.",
    "sources": [
-    "https://www.rli.uk.com/?p=216061"
-   ]
+    "https://mediaini.com/info-terkini/2026/03/18/99869/molly-tea-buka-gerai-pertama-di-yogyakarta-hadirkan-pengalaman-eastern-floral-tea-di-pakuwon-mall-jogja/",
+    "https://www.industry.co.id/read/148182/ekspansi-perdana-di-luar-pulau-jawa-molly-tea-buka-gerai-pertama-di-medan",
+    "https://www.rli.uk.com/molly-tea-enters-indonesia"
+   ],
+   "locations_floor": true
   },
   {
    "chain": "mollytea",
@@ -13291,16 +13311,17 @@
    "chain": "mollytea",
    "market": "TH",
    "status": "present",
-   "locations": 1,
-   "locations_as_of": "2024-09",
-   "first_opened": "2024-09",
-   "precision": "month",
+   "locations": 6,
+   "locations_as_of": "2026-11",
+   "first_opened": "2024",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-14",
-   "note": "Bangkok store opened September 2024; Thailand cited as an operating market. No specific mall/count given.",
+   "reviewed": "2026-11-30",
+   "note": "At least 6: the brand's own Thai site lists six Bangkok-area branches (read 30 Nov 2026), but the page looks unmaintained and an eighth branch was reported in Jan 2026. First store at Centerpoint Siam Square, autumn 2024. Run by Molly Tea (Thailand) Co., Ltd.",
    "sources": [
-    "https://www.rli.uk.com/molly-tea-enters-indonesia"
-   ]
+    "https://mollytea.co.th/en/branch_address/"
+   ],
+   "locations_floor": true
   },
   {
    "chain": "oppein",
@@ -13336,14 +13357,16 @@
    "chain": "oppein",
    "market": "PH",
    "status": "present",
-   "locations": 1,
+   "locations": 7,
    "locations_as_of": "2026-11",
    "first_opened": "2023-12",
    "precision": "month",
-   "confidence": "high",
-   "reviewed": "2026-11-14",
-   "note": "OPPEIN Philippines showroom at W City Center, BGC, opened 5 Dec 2023. Own-brand showroom.",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "7 open showrooms on OPPEIN Philippines' own site (read 30 Nov 2026): Ortigas, BGC, Makati, SM Mall of Asia, Santa Rosa, Davao and Binondo, with Cebu marked opening soon. OPPEIN's global showroom finder lists only three (Cebu, BGC, Ortigas), so the two first-party lists disagree. First showroom at W City Center, BGC, 5 Dec 2023. Dealer-run under the OPPEIN name.",
    "sources": [
+    "https://www.oppein.ph/showrooms_1",
+    "https://www.oppeinhome.com/find-our-showroom",
     "https://propertyreport.ph/?p=33048"
    ]
   },
@@ -13930,15 +13953,16 @@
    "chain": "zhengxin",
    "market": "LA",
    "status": "present",
-   "locations": 8,
-   "locations_as_of": "2023",
+   "locations": 12,
+   "locations_as_of": "2024-09",
    "first_opened": null,
    "precision": null,
    "confidence": "low",
-   "reviewed": "2026-11-14",
-   "note": "2023 reporting: largest overseas franchisee operated ~8 stores in Laos. Current status unverified (chain contracted ~60% domestically since 2021).",
+   "reviewed": "2026-11-30",
+   "note": "12 open of 21 signed by a Laos franchisee, per Jiemian (4 Sep 2024, unattributed); 36Kr had 8 in Mar 2024. Nothing later was found, and the chain has been contracting at home. Entered 2023.",
    "sources": [
-    "https://www.36kr.com/p/3844094594812162"
+    "https://finance.sina.com.cn/jjxw/2024-09-04/doc-incmykki9379809.shtml",
+    "https://news.qq.com/rain/a/20240313A06SWM00"
    ]
   },
   {
@@ -14930,6 +14954,625 @@
     "https://www.52toys.com/news/411",
     "https://www.52toys.com/news/438",
     "https://www.capitaland.com/sg/en/shop/malls/stores/52toys.html"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "ID",
+   "status": "present",
+   "locations": 478,
+   "first_opened": "2023-02",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-10",
+   "note": "478 open stores on Bingxue Indonesia's own store locator (page updated 29 Oct 2026; 479 entries across 36 provinces, one marked coming soon). The same site's homepage says 450+ and its About page 550+, so the locator list is used. Entered Feb 2023 through a national agent; no operating company is named.",
+   "sources": [
+    "https://bingxueindonesia.co.id/lokasi-store/",
+    "https://bingxueindonesia.co.id/",
+    "https://www.jpnn.com/news/hadir-di-flei-bingxue-targetkan-1000-gerai-di-indonesia"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Named among Bingxue's overseas countries on the brand's own About page (read 30 Nov 2026) and in its official news post of 20 Mar 2025. No country count is published: the company gives only 1,500+ outlets outside China.",
+   "sources": [
+    "https://www.bingxueglobal.com/about/",
+    "https://www.bingxueglobal.com/about/news/brand/20250320143.html"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "KH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Named among Bingxue's overseas countries on the brand's own About page (read 30 Nov 2026) and in its official news post of 20 Mar 2025. No country count is published: the company gives only 1,500+ outlets outside China.",
+   "sources": [
+    "https://www.bingxueglobal.com/about/",
+    "https://www.bingxueglobal.com/about/news/brand/20250320143.html"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "LA",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Named among Bingxue's overseas countries on the brand's own About page (read 30 Nov 2026) and in its official news post of 20 Mar 2025. No country count is published: the company gives only 1,500+ outlets outside China.",
+   "sources": [
+    "https://www.bingxueglobal.com/about/",
+    "https://www.bingxueglobal.com/about/news/brand/20250320143.html"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "PH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Named among Bingxue's overseas countries on the brand's own About page (read 30 Nov 2026) and in its official news post of 20 Mar 2025. No country count is published: the company gives only 1,500+ outlets outside China.",
+   "sources": [
+    "https://www.bingxueglobal.com/about/",
+    "https://www.bingxueglobal.com/about/news/brand/20250320143.html"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "BN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Named among Bingxue's overseas countries on the brand's own About page (read 30 Nov 2026); not in its Mar 2025 list, so entered after that. No country count is published: the company gives only 1,500+ outlets outside China.",
+   "sources": [
+    "https://www.bingxueglobal.com/about/"
+   ]
+  },
+  {
+   "chain": "mixue",
+   "market": "LA",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Laos is in the list of 11 overseas countries in Mixue's listing prospectus (Sep 2024), as relayed by EqualOcean. No country count: Mixue's filings give only the total outside China (4,378 at 30 Jun 2026). First opening not confirmed.",
+   "sources": [
+    "https://equalocean.com/news/2025030321370",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700177.pdf"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "LA",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2016-09",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "First store opened in Vientiane in Sep 2016 (Inside Retail Asia). No current count and no first-party page for Laos was found; group filings give no country figures.",
+   "sources": [
+    "https://insideretail.asia/?p=20887"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "BN",
+   "status": "present",
+   "locations": 4,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 4: the Miniso Brunei Instagram account lists Aman Hills, Onecity, KB Sentral and The Mall, Gadong (read 30 Nov 2026; the account presents as official). A franchise, first reported at Aman Hills in 2018; that report could not be opened.",
+   "sources": [
+    "https://www.instagram.com/miniso.bruneiofficial/"
+   ]
+  },
+  {
+   "chain": "luckycup",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2025-09",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Mixue's coffee brand. Mixue's 2025 annual report says Lucky Cup opened its first stores in Malaysia and Thailand that year; the first Thai store opened Sep 2025 at Rajamangala University of Technology Krungthep, Bangkok, under Lucky Cup Coffee (Thailand) Co., Ltd. No company count: a trade site said 8 in Jan 2026 and a newspaper columnist 'over 20' in Oct 2026.",
+   "sources": [
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301901.pdf",
+    "https://today.line.me/th/v3/article/rmLjQN8",
+    "https://www.bangkokbiznews.com/lifestyle/food/1258515"
+   ]
+  },
+  {
+   "chain": "haidilao",
+   "market": "VN",
+   "status": "present",
+   "locations": 19,
+   "first_opened": "2019",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-09",
+   "note": "19 hotpot restaurants plus one grill restaurant under another name, per CafeF (2 Sep 2026, unattributed); VnExpress gave 17 in Apr 2026 (Hanoi 6, Ho Chi Minh City 10, Nha Trang 1). Super Hi reports restaurants by region only (Southeast Asia 75 at 30 Sep 2026), never by country. Vietnam revenue was US$57.0m in H1 2026. First restaurant 2019, Bitexco tower, Ho Chi Minh City.",
+   "sources": [
+    "https://cafef.vn/ban-lau-trung-quoc-thu-duoc-hon-8-ty-dong-ngay-o-viet-nam-18826090221020871.chn",
+    "https://index.vn/en/news/haidilao-hotpot-chain-earns-over-24-trillion-dong-in-vietnam",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601123.pdf"
+   ]
+  },
+  {
+   "chain": "haidilao",
+   "market": "ID",
+   "status": "present",
+   "locations": 12,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "12 restaurants per Jatengnews (16 Nov 2026, unattributed), counting the Semarang restaurant opened that day; cities named are Jakarta, Bali, Surabaya, Tangerang, Medan and Batam. Super Hi reports restaurants by region only (Southeast Asia 75 at 30 Sep 2026), never by country. Operated by PT Haidilao Indonesia Restaurants. Super Hi's other brands in Indonesia (Sizzling Hotspot, Sparkora BBQ) are not counted.",
+   "sources": [
+    "https://www.jatengnews.id/2026/11/16/pertama-di-jateng-haidilao-buka-gerai-di-dp-mall-semarang-ini-menu-dan-harganya/",
+    "https://stocktitan.net/sec-filings/HDL/20-f-super-hi-international-holding-ltd-files-annual-report-foreign-i-cbede34dfeac.html",
+    "https://www.stocktitan.net/news/HDL/super-hi-reports-unaudited-financial-results-for-the-third-quarter-zb8w24g9wn7h.html"
+   ]
+  },
+  {
+   "chain": "haidilao",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Thailand is one of the 14 countries Super Hi lists in its 2025 annual report. Super Hi reports restaurants by region only (Southeast Asia 75 at 30 Sep 2026), never by country. No usable Thai count was found.",
+   "sources": [
+    "https://stocktitan.net/sec-filings/HDL/20-f-super-hi-international-holding-ltd-files-annual-report-foreign-i-cbede34dfeac.html",
+    "https://www.stocktitan.net/news/HDL/super-hi-reports-unaudited-financial-results-for-the-third-quarter-zb8w24g9wn7h.html"
+   ]
+  },
+  {
+   "chain": "haidilao",
+   "market": "PH",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2024-01",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2025-01",
+   "note": "At least 2: the second restaurant opened 31 Jan 2025 at Robinsons Galleria Ortigas (Manila Times); no third was found. First opened Jan 2024. Operated by Haidilao Philippines Restaurant Corporation. Super Hi reports restaurants by region only (Southeast Asia 75 at 30 Sep 2026), never by country. ",
+   "sources": [
+    "https://www.manilatimes.net/2025/01/27/tmt-newswire/2nd-ph-haidilao-hotpot-branch-to-open-jan-31/2044708",
+    "https://stocktitan.net/sec-filings/HDL/20-f-super-hi-international-holding-ltd-files-annual-report-foreign-i-cbede34dfeac.html"
+   ]
+  },
+  {
+   "chain": "haidilao",
+   "market": "KH",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2024-10",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2024-10",
+   "note": "First restaurant at U Mall, Phnom Penh, soft opening 1 Oct 2024 (company-sponsored release); no second was found. Cambodia is one of the 14 countries in Super Hi's 2025 annual report. Delivery and 'camping' listings under the name in Cambodia are other businesses.",
+   "sources": [
+    "https://b2b-asianews.com/news/haidilao-launches-its-first-outlet-in-phnom-penh-cambodia",
+    "https://stocktitan.net/sec-filings/HDL/20-f-super-hi-international-holding-ltd-files-annual-report-foreign-i-cbede34dfeac.html"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "TH",
+   "status": "present",
+   "locations": 29,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-09",
+   "note": "At least 29: the brand's own site (article dated 10 Sep 2026) states 29 stores in Bangkok alone, of 92 across Asia outside China. The same site's Thailand store pages listed 22 on 26 Dec 2025. First opening not confirmed (2024 per an unopened page).",
+   "sources": [
+    "https://www.zlmlt.com/Brand_News/987.html",
+    "https://www.zlmlt.com/tg.html"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "ID",
+   "status": "present",
+   "locations": 338,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "338 stores on Xiaomi Indonesia's own store list (read 30 Nov 2026), every one named 'Xiaomi Authorized Store' plus a mall or street and none carrying a dealer's name; they are partner-run. The sign was seen on one storefront photo only (Grand Indonesia, a Xiaomi-logo single-brand shop), so the count rests on the list's store names. The first two company-run stores opened 28 Sep 2024 (Kota Kasablanka, Mall Ciputra) and do not appear in the list.",
+   "sources": [
+    "https://www.mi.co.id/id/store/xiaomi-store/",
+    "https://www.idntimes.com/tech/gadget/xiaomi-store-oleh-xiaomi-indonesia-resmi-dibuka-00-rrklb-qlnsy9/amp",
+    "https://selular.id/2025/12/xiaomi-buka-50-store-serentak-perkuat-pengalaman-retail-di-indonesia/"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "TH",
+   "status": "present",
+   "locations": 101,
+   "first_opened": "2017-10",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "101 stores on Xiaomi's own Thai store list (read 30 Nov 2026): 5 labeled Xiaomi Store (Siam Paragon, Dusit Central Park, Central Pinklao, The Mall Ngamwongwan, Central Krabi) and 96 Xiaomi Authorized Store, none carrying a dealer's name. For the 96 the sign rests on the list's store names only. An authorized Mi Store opened at Imperial World Samrong on 8 Oct 2017 with partner Fanslink.",
+   "sources": [
+    "https://www.mi.com/th/store/xiaomi-store/",
+    "https://insideretail.asia/2017/09/29/xiaomi-to-open-bangkok-mi-store/"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "VN",
+   "status": "present",
+   "locations": 6,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "6 stores on Xiaomi's own Vietnam store list (read 30 Nov 2026), all labeled Xiaomi Store: Crescent Mall in Ho Chi Minh City and five Aeon Malls. The current format began with Crescent Mall on 20 Sep 2025. Partner-run 'Mi Stores' date from 2018 or earlier and are not on the list.",
+   "sources": [
+    "https://www.mi.com/vn/store/xiaomi-store/",
+    "https://www.sggp.org.vn/xiaomi-khai-truong-cua-hang-xiaomi-store-tai-viet-nam-post813923.html",
+    "https://baodautu.vn/xiaomi-co-cua-hang-mi-store-lon-nhat-khu-vuc-tai-tphcm-d79720.html"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "PH",
+   "status": "present",
+   "locations": 94,
+   "first_opened": "2018-02",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "94 permanent stores on Xiaomi's own Philippine store list (read 30 Nov 2026; 96 entries less two pop-ups): 62 named Xiaomi Authorized Store and 32 Xiaomi Experience Store, none carrying a dealer's name. The sign rests on the list's store names; no storefront photo was seen and the list does not say which are company-run. First licensed Mi Store: Quezon City, Feb 2018 (Caixin).",
+   "sources": [
+    "https://www.mi.com/ph/store/xiaomi-store/",
+    "https://www.caixinglobal.com/2018-02-22/xiaomi-opens-first-offline-philippines-store-101212731.html"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "PH",
+   "status": "present",
+   "locations": 121,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "121 stores on Huawei's own Philippine store list (read 30 Nov 2026), 115 named HUAWEI Experience Store plus a mall and 6 named HUAWEI plus a mall; none carries a dealer's name. Huawei calls them Authorized Experience Stores, so they are partner-run, and the sign rests on the list's store names. A '150th store' claimed in 2019 was on an unclear basis.",
+   "sources": [
+    "https://consumer.huawei.com/ph/retail/all-stores/",
+    "https://newsbytes.ph/2019/06/25/undaunted-by-us-sanctions-huawei-opens-150th-store-in-ph/"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "ID",
+   "status": "present",
+   "locations": 49,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 49: Huawei's own Indonesian store list (read 30 Nov 2026) has 49 HUAWEI Experience Stores, each named for its mall. The list runs behind the company's statements to the press: 86 operating (25 Jun 2026) and a 100th store at Summarecon Mall Serpong (19 Sep 2026). Single-brand stores run by partners (Erajaya, Blibli, Mega Digital, Maju Hardware) to Huawei's standards.",
+   "sources": [
+    "https://consumer.huawei.com/id/retail/all-stores/",
+    "https://wartaekonomi.co.id/read618961/huawei-tancap-gas-targetkan-90-gerai-premium-di-indonesia-tahun-ini",
+    "https://selular.id/2026/09/huawei-capai-100-huawei-experience-store-di-indonesia/"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "TH",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 2 stores under Huawei's own sign: the HUAWEI Store at Seacon Square Srinakarin (on Huawei's Thai retail page, with a photo of the shop) and the flagship at Siam Paragon, opened 25 Mar 2026. Not counted: about 50 dealer shops that an older Huawei Thailand page lists as 'HUAWEI Experience Shop BY' Jaymart, Com7, TG Fone and others, which carry the dealer's name.",
+   "sources": [
+    "https://consumer.huawei.com/th/retail/",
+    "https://www.siamparagon.co.th/editors-pick/the-first-huawei-flagship-store-in-thailand-129",
+    "https://www.nationthailand.com/pr-news/40065846",
+    "https://consumer.huawei.com/th/offer/event/"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2024-03",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "An official Dreame store opened at Crescent Mall, Ho Chi Minh City, in Mar 2024 (SGGP). No count: a site listing five 'authorized Dreame showrooms' could not be confirmed as Dreame's own, and they look dealer-run.",
+   "sources": [
+    "https://www.sggp.org.vn/dreame-technology-khai-truong-cua-hang-ban-le-chinh-hang-tai-viet-nam-post731564.html"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "TH",
+   "status": "present",
+   "locations": 8,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "8 branches on Dreame Thailand's own store page (read 30 Nov 2026), all in malls around Bangkok; the Central Eastville entry reads as a department-store appliance floor and may be a counter. No storefront was seen. Appears to be run by a distributor.",
+   "sources": [
+    "https://th.dreametech.com/pages/store-location"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2024-11-22",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "First flagship and first offline store opened 22 Nov 2024 at Puri Indah Mall 2, Jakarta, by Dreame Technology Indonesia; later stores at TSM Cibubur (Dec 2025, pop-up) and Aeon Deltamas (Feb 2026). No count in any source that could be opened.",
+   "sources": [
+    "https://m.jpnn.com/news/dreame-indonesia-hadirkan-inovasi-lewat-flagship-store-pertama",
+    "https://inet.detik.com/consumer/d-8365023/"
+   ]
+  },
+  {
+   "chain": "dji",
+   "market": "ID",
+   "status": "present",
+   "locations": 19,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "19 stores on DJI's own store finder for Indonesia (read 30 Nov 2026): 14 named DJI Authorised Store and 5 DJI Authorised Experience Store, each for its mall, none carrying a dealer's name; dealers are listed separately and not counted. All run by Erajaya Active Lifestyle, DJI's distributor. No storefront photo was seen.",
+   "sources": [
+    "https://www.dji.com/where-to-buy/retail-stores",
+    "https://www.erajaya.com/news/erajaya-active-lifestyle-resmikan-tiga-gerai-dji-experience-store-sekaligus"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "VN",
+   "status": "present",
+   "locations": 42,
+   "first_opened": "2011",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "42 self-operated stores on ANTA Vietnam's own store page (read 30 Nov 2026), all named ANTA plus a mall; the figure includes one ANTA KIDS, three outlets and one department-store counter. Not counted: 56 dealers on the same page, listed by locality with no sign evidence. 'Nearly 100 stores' in a Nov 2026 sponsor page adds the two together. In Vietnam since 2011; ANTA Sports Vietnam was registered in Jun 2024.",
+   "sources": [
+    "https://anta.com.vn/pages/he-thong-cua-hang",
+    "https://hanoi-marathon.com/en/anta-a-top-3-global-sportswear-brand-bringing-international-quality-products-closer-to-vietnamese-consumers/"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "TH",
+   "status": "present",
+   "locations": 14,
+   "first_opened": "2023-11",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "14 stores on ANTA Thailand's own store page (read 30 Nov 2026), all named ANTA plus a mall, two of them at outlet centers. First store at CentralWorld, Bangkok, reported 2 Nov 2023.",
+   "sources": [
+    "https://th.anta.com/pages/store-locations",
+    "https://insideretail.asia/2023/11/02/sportswear-label-anta-opens-first-store-in-thailand/"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "ID",
+   "status": "present",
+   "locations": 16,
+   "first_opened": "2025",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "16 stores on ANTA Indonesia's own store locator (read 30 Nov 2026), listed by mall. Run by Erajaya Active Lifestyle, which opened the Puri Indah superstore on 11 Oct 2025 and two Bandung stores in Jan 2026. First store mid-2025 (Living World Kota Wisata; the month rests on a page that could not be opened).",
+   "sources": [
+    "https://id.anta.com/pages/store-locator",
+    "https://erajaya.com/news/erajaya-active-lifestyle-dan-anta-resmikan-superstore-pertama-dan-terbesar-di-indonesia-di-puri-indah-mall",
+    "https://erajaya.com/news/erajaya-active-lifestyle-dan-anta-perluas-jaringan-ritel-di-bandung"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "VN",
+   "status": "present",
+   "locations": 67,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "67 stores on the Vietnamese distributor's own store page (read 30 Nov 2026), every one named Li-Ning plus its location, about half in malls. Run by Hai Long International, 'Li-Ning Distributor in Vietnam' since 2013; the page does not separate its own stores from sub-dealers, and the sign rests on the store names. Multi-brand badminton dealers are not on the page and are not counted.",
+   "sources": [
+    "https://lining.com.vn/pages/he-thong-cua-hang-2"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "PH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2012-05",
+   "precision": "month",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "First store opened at Alabang Town Center in May 2012 (Philippine Star). Current stores could not be confirmed from a page that could be read; the brand's Philippine Instagram is reported to name four. No count.",
+   "sources": [
+    "https://www.philstar.com/sports/2012/05/26/810632/li-ning-store-opens"
+   ]
+  },
+  {
+   "chain": "xtep",
+   "market": "VN",
+   "status": "present",
+   "locations": 44,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "44 stores on Xtep Vietnam's own store page (read 30 Nov 2026), almost all named XTEP plus a mall. The page is headed as a distribution list and does not separate dealers, so the sign rests on the store names. Xtep's own news site said 39 stores nationwide on 3 Jun 2025. Run by Viet Bo Investment Co.",
+   "sources": [
+    "https://xtep.vn/pages/he-thong-cua-hang",
+    "https://globalxtep.com/news/xtep-sponsors-vietnamese-top-runner-ph-m-th-h-ng-l-to-win-vnexpre/"
+   ]
+  },
+  {
+   "chain": "xtep",
+   "market": "ID",
+   "status": "present",
+   "locations": 3,
+   "first_opened": "2026-01",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 stores on Xtep Indonesia's own store locator (read 30 Nov 2026), each named XTEP Store: Central Park Mall, Jakarta (the first, Jan 2026), and Tunjungan Plaza 5 and Pakuwon Mall in Surabaya (Mar 2026).",
+   "sources": [
+    "https://xtep.id/store-locator/",
+    "https://xtep.id/xtep-resmi-buka-store-pertama-di-indonesia-dimulai-dari-jakarta/",
+    "https://xtep.id/xtep-buka-store-di-tunjungan-plaza-dan-pakuwon-mall-surabaya/"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "ID",
+   "status": "present",
+   "locations": 8,
+   "first_opened": "2024",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2025-12",
+   "note": "At least 8: VIVAIA Indonesia's own year-end post gave 8 store locations for 2025. A Nov 2026 article names 13 mall stores plus four SOGO and SEIBU counters without saying where the list comes from; the counters would not count. Largest flagship opened at Pondok Indah Mall 2 on 25 Apr 2026. First store at Plaza Senayan, late 2024.",
+   "sources": [
+    "https://www.lemon8-app.com/@vivaiaindonesia/7585104990021140999?region=id",
+    "https://www.herworld.co.id/article/2026/6/36791-VIVAIA-Resmi-Membuka-Flagship-Store-Terbesarnya-di-Indonesia",
+    "https://www.suara.com/lifestyle/2026/11/30/112901/harga-flat-shoes-vivaia-berapa-ini-kisaran-dan-pilihan-modelnya"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "PH",
+   "status": "present",
+   "locations": 6,
+   "first_opened": "2025-05",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-06",
+   "note": "At least 6: TriNoma was reported as the sixth and largest store on 20 Jun 2026. First permanent store at SM Megamall, 8 May 2025, after a pop-up in Jan 2025.",
+   "sources": [
+    "https://8list.ph/?p=198196",
+    "https://ph.theasianparent.com/vivaia-sm-mall-of-asia-opening/amp"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "OPPEIN's own showroom finder (also labeled a franchisee map; read 30 Nov 2026) lists three Vietnam entries: two in Ho Chi Minh City, one of them for building projects only, and one at Vincom Royal City, Hanoi. Dealer-run showrooms under the OPPEIN name; no count recorded.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "OPPEIN's own showroom finder (also labeled a franchisee map; read 30 Nov 2026) lists five Thailand entries: a Bangkok head office, a flagship inside Boonthavorn Bang Na, Chiang Mai, Koh Samui and Phuket. Dealer-run; no count recorded.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "OPPEIN's own showroom finder (also labeled a franchisee map; read 30 Nov 2026) lists 17 Indonesia entries across Jakarta, Tangerang, Bekasi, Bali, Yogyakarta, Solo, Surabaya, Balikpapan, Makassar, Manado and Medan. Many addresses are inside Living Plaza or Informa stores, so they look like displays inside another retailer; no count recorded.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
    ]
   }
  ]
