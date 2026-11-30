@@ -935,15 +935,25 @@
   {
    "chain": "baospastry",
    "supplied_on": "2026-09-28",
-   "reviewed": "2026-09-28",
+   "reviewed": "2026-11-30",
    "source": "Operator-supplied Yelp listing; origin confirmed via press.",
-   "scope": "Known US Bao's Pastry (鲍师傅糕点) outlets for a Beijing bakery chain with no first-party US site. First US store opened Flushing late 2025. Not a complete roster.",
+   "scope": "Known US Bao's Pastry (鲍师傅糕点) outlets for a Beijing bakery chain with no first-party US site. First US store opened Flushing late 2025; a Manhattan store followed in 2026. Not a complete roster.",
    "locations": [
     {
      "name": "Flushing",
      "address": "135-25 Roosevelt Ave, Flushing, NY 11354",
      "confidence": "confirmed",
      "verified_by": "Yelp (159 reviews), operator-supplied (28 Sep 2026)"
+    },
+    {
+     "name": "Manhattan (Broadway at 32nd St)",
+     "address": "1271 Broadway, New York, NY 10001",
+     "confidence": "confirmed",
+     "verified_by": "Owner's screenshot of the Google Maps listing \"Bao's Pastry (Manhattan)\", 30 Nov 2026: 4.8 from 49 reviews, hours posted, Bao's Pastry sign and chef mascot on the storefront photo. Global Times (19 Nov 2026) also reported a Baoshifu bakery near Times Square.",
+     "evidence_ref": "evidence/open-store-checks-2026-11/baospastry-manhattan_google_2026-11-30.webp",
+     "evidence_sha256": "214e487889f9e3d08c61364a2d383f1a9a6ba3d960a3d799fa0a9586a03d0e84",
+     "lat": 40.7481,
+     "lon": -73.988
     }
    ]
   },
