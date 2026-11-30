@@ -16606,6 +16606,410 @@
     "https://en.hd123.com/resource-center/news-information/heading-news/data_677.html",
     "https://www.gandariacity.co.id/shop/detail/brand/462/sanfu"
    ]
+  },
+  {
+   "chain": "dji",
+   "market": "TH",
+   "status": "present",
+   "locations": 16,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "16 stores on DJI's own store finder (read 30 Nov 2026), every one carrying DJI's name and none a dealer's; dealers are listed on a separate tab and not counted. The finder names no operator and no storefront was seen. Ten are named DJI Authorised Store plus a mall, four DJI Authorised Experience Store, plus a DJI | Hasselblad store at Siam Paragon and one at Phuket Floresta.",
+   "sources": [
+    "https://www.dji.com/where-to-buy/retail-stores"
+   ]
+  },
+  {
+   "chain": "dji",
+   "market": "PH",
+   "status": "present",
+   "locations": 16,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "16 permanent stores on DJI's own store finder (read 30 Nov 2026), every one carrying DJI's name and none a dealer's; dealers are listed on a separate tab and not counted. The finder names no operator and no storefront was seen. Ten are named DJI Authorised Store plus a mall and six DJI Authorised Experience Store; a pop-up at SM Pampanga is not counted.",
+   "sources": [
+    "https://www.dji.com/where-to-buy/retail-stores"
+   ]
+  },
+  {
+   "chain": "dji",
+   "market": "MY",
+   "status": "present",
+   "locations": 12,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "12 stores on DJI's own store finder (read 30 Nov 2026), every one carrying DJI's name and none a dealer's; dealers are listed on a separate tab and not counted. The finder names no operator and no storefront was seen. Nine are named DJI Authorised Store plus a mall, two DJI Authorised Experience Store, plus a DJI | Hasselblad store at KLCC.",
+   "sources": [
+    "https://www.dji.com/where-to-buy/retail-stores"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "ID",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2026-07-21",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on DeRUCCI's own global store locator (read 30 Nov 2026): Gading Serpong and the IDD design district at PIK 2. Both opened on 21 Jul 2026, the brand's entry to Indonesia, with local partner PT Duta Abadi Primantara.",
+   "sources": [
+    "https://global.derucci.com/shop",
+    "https://news.marketersmedia.com/derucci-makes-indonesia-debut-with-dual-store-openings-charting-a-new-southeast-asia-blueprint/89200047"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "MY",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 branches on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own outlet list (read 30 Nov 2026): Georgetown (Penang), Bukit Bintang (Kuala Lumpur, in Menara Hai-O) and Petaling Jaya. A joint venture with Hai-O dating from 2002. A separate '龙腾百草堂' shop using the Beijing Tong Ren Tang name is not on that list and is not counted.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_390.html"
+   ]
+  },
+  {
+   "chain": "urbanrevivo",
+   "market": "ID",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2026-08-21",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-08",
+   "note": "First Indonesian flagship opened 21 Aug 2026 at Senayan City, Jakarta (about 3,000 sqm). A Surabaya store could not be confirmed, so at least 1. No local partner is named.",
+   "sources": [
+    "https://whatsnewindonesia.com/jakarta/feature/urban-revivo-opens-first-flagship-store-indonesia-senayan-city-jakarta"
+   ]
+  },
+  {
+   "chain": "hla",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2018",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "In Vietnam since 2018, trading in malls in Hanoi, Hai Phong and Ho Chi Minh City (Vincom, AEON Mall, Saigon Centre), per The Leader (2 Jun 2024). No Vietnam count is published: HLA reported 147 stores abroad at end-2025 without a country split.",
+   "sources": [
+    "https://theleader.vn/hla-khai-truong-cua-hang-tai-vincom-dong-khoi-d4384.html"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2024-09",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Entered Vietnam in mid-Sep 2024, per Inside Retail; the brand works with a different partner in each market. The stores, operator and a count could not be confirmed from a page that could be read.",
+   "sources": [
+    "https://insideretail.com.au/sectors/asia-pacific-in-focus-vivaias-next-big-move-202409"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "The brand's own news page reports a store opening in Chiang Mai (undated). No store list, operator or count is published.",
+   "sources": [
+    "https://www.ximiso.com/newsDetail/New%20Store%20in%20Thailand"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "BN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2019-09",
+   "precision": "month",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Four stores by Nov 2019 (the first at Rimba Point, Sep 2019), run by a local franchisee, per The Scoop. Nothing later was found and those four sites do not match the shops listed today, so no count is recorded.",
+   "sources": [
+    "https://thescoop.co/2019/11/29/ximivogue-opens-fourth-brunei-store/"
+   ]
+  },
+  {
+   "chain": "yoyoso",
+   "market": "BN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Brunei is named among the countries with stores on YOYOSO's own site (read 30 Nov 2026). No store, date or operator is given.",
+   "sources": [
+    "https://www.yoyoso.com/"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "MY",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 stores on the brand's own global store page (read 30 Nov 2026; the page is undated): Sutera Mall (Johor), Pinnacle Sri Petaling (Kuala Lumpur) and All Seasons Place (Penang).",
+   "sources": [
+    "https://www.zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "KH",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores on the brand's own global store page (read 30 Nov 2026; the page is undated), both in Phnom Penh: Hun Sen Boulevard and Russian Boulevard near the airport.",
+   "sources": [
+    "https://www.zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "taier",
+   "market": "TH",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-05",
+   "note": "At least 3: Thairath (13 May 2026) lists CentralWorld, Central Rama 9 and Future Park Rangsit; it listed two in Dec 2025. The first opened at CentralWorld in mid-December (year not confirmed from a page that could be read).",
+   "sources": [
+    "https://en.thairath.co.th/lifestyle/food/2932526",
+    "https://en.thairath.co.th/lifestyle/food/2902433"
+   ]
+  },
+  {
+   "chain": "shudaxia",
+   "market": "TH",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2023-05-18",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 restaurants in Bangkok per a guide updated 14 Nov 2026: Crystal Design Center (the first, opened 18 May 2023) and MBK Center (Jul 2024). The company's own Jan 2024 release announced the second. Not a brand-stated count.",
+   "sources": [
+    "https://www.bkmagazine.com/food/chengdus-mala-hot-pot-spot-shu-daxia-opens-tomorrow-crystal-design-center/",
+    "https://www.phuket101.net/bangkok/shu-daxia-hot-pot/"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2023",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "ICONSIAM announced the first Thai branch in Oct 2023 and Siam Discovery a second in May 2024 (mall releases). Whether both still trade is not confirmed, so no count is recorded. The brand's own overseas store list could not be read.",
+   "sources": [
+    "https://www.thaipr.net/?p=3398989",
+    "https://www.thansettakij.com/pr-news/lifestyle/travel-shopping/596244"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Mid Valley Megamall's own directory lists 'Xiao Long Kan Chinese Fondue'. A second outlet could not be confirmed and no count is published; the brand's own overseas store list could not be read.",
+   "sources": [
+    "https://www.midvalley.com.my/tenant/XiaoLongKanChineseFondue/ce800d37-c33b-4666-aac4-e65df7635091/SHOP"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "KH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "A Sihanoukville branch was reported as newly opened in Nov 2022 (Jiemian). Nothing later could be read, so current trading and a count are not confirmed.",
+   "sources": [
+    "https://www.jiemian.com/article/8355177.html"
+   ]
+  },
+  {
+   "chain": "liuyishou",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Trading in Jakarta since at least Jan 2018 (Pantai Mutiara), with outlets later reported at Neo Soho and Puri Indah Mall; described locally as part of the Chongqing chain. No brand store list could be opened and no count is recorded.",
+   "sources": [
+    "https://anakjajan.com/2018/01/31/chong-qing-liu-yi-shou-hotpot-pantai-mutiara-jakarta/",
+    "https://thesmartlocal.id/jakarta-chinese-hotpot-restaurants"
+   ]
+  },
+  {
+   "chain": "chabaidao",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2026",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Named as a market newly entered in the first half of 2026 in reporting on ChaPanda's interim results (72 stores abroad in 13 countries and regions at 30 Jun 2026); the Vietnam plan was announced in Nov 2025. No Vietnam count is published.",
+   "sources": [
+    "https://stock.10jqka.com.cn/20260828/c679406725.shtml",
+    "https://eu.36kr.com/en/p/3541270369431687",
+    "https://vietnamnews.vn/economy/1785891/foreign-bubble-tea-chains-intensify-competition-in-vietnamese-market.html"
+   ]
+  },
+  {
+   "chain": "chabaidao",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Thailand is listed among the countries ChaPanda covers (Jiemian, 4 Feb 2026). No count, opening date or operator was found.",
+   "sources": [
+    "https://www.jiemian.com/article/13976651.html"
+   ]
+  },
+  {
+   "chain": "rbtea",
+   "market": "PH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2021",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Run by Shakey's Pizza Asia Ventures under a master franchise from Koufu Group's Singapore R&B business; the first store, a drive-thru in Quezon City, opened in 2021. No count is published. Local sources call it a Singapore brand; the link runs through Koufu's license.",
+   "sources": [
+    "https://www.lemongreenteaph.com/2021/11/r-tea-is-now-ready-to-share-cup-of.html?m=1"
+   ]
+  },
+  {
+   "chain": "rbtea",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Trading in Ho Chi Minh City by Feb 2018 under local owners (Znews), with six addresses on an undated customer page. No brand store list was found and current trading is not confirmed.",
+   "sources": [
+    "https://znews.vn/tra-sua-r-b-tea-tung-bung-khai-truong-chi-nhanh-moi-tai-quan-5-post821895.html"
+   ]
+  },
+  {
+   "chain": "chajiu",
+   "market": "MY",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 2: Paradigm Mall Johor Bahru and Queensbay Mall, Penang each list Jo's Cha 茶救星球 in the mall's own directory (read 30 Nov 2026). No brand page mentions Malaysia, so the operator and its tie to the Guangzhou company are not confirmed.",
+   "sources": [
+    "https://www.paradigmmall.com.my/jb/store_details.aspx?sid=19990&cat=5&name=food",
+    "https://www.queensbaymallmalaysia.com/getDirectoryDetailPage?tenantId=443"
+   ]
+  },
+  {
+   "chain": "nowwa",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2026",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Opened in Malaysia in the first half of 2026, with a store at KL Eco City, after a partnership announced on 11 Feb 2026 between NOWWA Global and Reveillon Champ (a VCI Global portfolio company) targeting 200 stores in three years. No count is published.",
+   "sources": [
+    "https://www.bernama.com/en/news.php?id=2522785",
+    "https://www.worldcoffeeportal.com/news/chinas-nowwa-coffee-has-big-plans-for-malaysia-its-not-alone/"
+   ]
+  },
+  {
+   "chain": "zhengxin",
+   "market": "TH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2024",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Named among the markets Zhengxin entered through franchise signings in 2023 (36Kr); Thai press (Marketeer, Apr 2025) calls it a brand from China whose first Thai branch was at One Connex, Victory Monument, Bangkok, with more in Bangkok and upcountry since. No count and no operator is named, and no brand store list exists to check individual shops against.",
+   "sources": [
+    "https://m.winshang.com/news722178.html",
+    "https://marketeeronline.co/archives/410316",
+    "https://www.nationthailand.com/business/corporate/40045511"
+   ]
+  },
+  {
+   "chain": "wallace",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Indonesia is named among the nine countries and regions where Wallace has stores (Huxiu, 27 Apr 2026), and it is reported to trade there as AllAce, as in Malaysia. Shops in Bandung signed 'Wallace Burger and Chicken' could not be tied to the company. No count, opening date or operator was found.",
+   "sources": [
+    "https://www.huxiu.com/article/4854194.html",
+    "https://www.minimeinsights.com/?p=63287"
+   ]
   }
  ]
 }
