@@ -2957,15 +2957,15 @@
   {
    "chain": "ningji",
    "market": "KH",
-   "status": "announced",
+   "status": "present",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-10-13",
-   "note": "Named among Ningji's three open overseas markets (US, Malaysia, Cambodia) in a Jul 2026 Huxiu interview via FoodTalks, but no specific Cambodian location has been pinned down — held as announced until one is verified.",
+   "first_opened": "2025-03",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "First Cambodia store opened in Mar 2025, after Malaysia in Jan 2025 (Jiemian, 29 May 2025, which also reported 15 stores signed across Malaysia, Singapore, Cambodia, Australia and other markets). No Cambodia count, city or operator is stated.",
    "sources": [
-    "https://www.foodtalks.cn/news/58385"
+    "https://www.jiemian.com/article/12840461.html"
    ]
   },
   {
@@ -17009,6 +17009,346 @@
    "sources": [
     "https://www.huxiu.com/article/4854194.html",
     "https://www.minimeinsights.com/?p=63287"
+   ]
+  },
+  {
+   "chain": "linlee",
+   "market": "AU",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: Macquarie Centre, Sydney lists LINLEE in its own store directory (read 30 Nov 2026), billed as China's leading hand-smashed lemon tea. Opening date and operator were not found.",
+   "sources": [
+    "https://www.macquariecentre.com.au/stores/linlee"
+   ]
+  },
+  {
+   "chain": "mujosh",
+   "market": "AU",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2015",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: QV Melbourne lists MUJOSH in its own shop directory (read 30 Nov 2026). The first Australian store is reported at Melbourne Central in Dec 2015; that report was not read in full. Operator not found.",
+   "sources": [
+    "https://www.qv.com.au/shop/shop-directory/mujosh"
+   ]
+  },
+  {
+   "chain": "nonggengji",
+   "market": "AU",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Time Out Melbourne (7 Oct 2026) reports the chain making its Australian debut at the Sky Sqr precinct in Box Hill, Melbourne, but does not list it among tenants already trading. A shop under the name is listed there; treat as announced until an opening is confirmed.",
+   "sources": [
+    "https://www.timeout.com/melbourne/news/melbournes-eastern-suburbs-have-just-scored-a-huge-new-360-million-foodie-precinct-100726"
+   ]
+  },
+  {
+   "chain": "dalongyi",
+   "market": "NZ",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2017",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Auckland was Da Long Yi's first store abroad, opened in 2017 under a franchise (Winshang, Aug 2019); local press placed the branch in Grafton in 2019. Both sources are from 2019, so current trading rests on the shop still being listed; no count.",
+   "sources": [
+    "https://m.winshang.com/news662733.html",
+    "https://concreteplayground.com/auckland/food-drink/food-2/seven-spicy-foods-every-hardcore-heat-lover-in-auckland-should-try/amp"
+   ]
+  },
+  {
+   "chain": "chabaidao",
+   "market": "CA",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2026-02",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Trades in Canada as TeaByDo. The first Canadian shop opened in mid-Feb 2026 at 5203 Yonge Street, North York (NOW Toronto); the company's interim results name Canada as a market entered in the first half of 2026. More Toronto shops and a first in Metro Vancouver are reported; no count is published.",
+   "sources": [
+    "https://nowtoronto.com/lifestyle/six-new-toronto-cafes-for-your-february-caffeine-crawl/",
+    "https://stock.10jqka.com.cn/20260828/c679406725.shtml"
+   ]
+  },
+  {
+   "chain": "nonggengji",
+   "market": "CA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2025-01-01",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2025-01",
+   "note": "First Canadian flagship soft-opened on 1 Jan 2025 at 4200 No. 3 Road, Richmond, BC (Noms Magazine). No later count was found, so at least 1.",
+   "sources": [
+    "https://nomsmagazine.com/?p=56539"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "BN",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One branch on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own outlet list (read 30 Nov 2026): Regent Square, Kiulap, Bandar Seri Begawan.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_390.html"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "KH",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One branch on the Hong Kong-listed Beijing Tong Ren Tang Chinese Medicine's own outlet list (read 30 Nov 2026): Regency Complex, Street 217, Phnom Penh.",
+   "sources": [
+    "https://cm.tongrentang.com/en/menu_390.html"
+   ]
+  },
+  {
+   "chain": "nonggengji",
+   "market": "ID",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: Mall Kelapa Gading, Jakarta lists Nong Geng Ji on its own directory (read 30 Nov 2026). The directory does not name the operator, and no press or company announcement of an Indonesian opening was found.",
+   "sources": [
+    "https://www.malkelapagading.com/directory?order=N"
+   ]
+  },
+  {
+   "chain": "hla",
+   "market": "KH",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Cambodia is among the countries where HLA had stores at end-2025, per reporting of its annual results (147 stores abroad in total). No Cambodia count, opening date or operator was found.",
+   "sources": [
+    "https://caifuhao.eastmoney.com/news/20260327194021119928540"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "VN",
+   "status": "present",
+   "locations": 3,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "3 stores on DeRUCCI's own global store locator (read 30 Nov 2026): Vincom Plaza Long Bien in Hanoi, and Nguyen Van Troi and Thiso Mall Sala in Ho Chi Minh City.",
+   "sources": [
+    "https://global.derucci.com/shop"
+   ]
+  },
+  {
+   "chain": "shuyi",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "SC VivoCity in Ho Chi Minh City lists 'Shuyi Vietnam' on its own tenant page, linking the brand's Vietnamese site; trade press dates the entry to 2023. No count or operator was found, and the Vietnamese site could not be opened.",
+   "sources": [
+    "https://scvivocity.com.vn/?p=602",
+    "https://www.baijing.cn/article/49212"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "VN",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "A law firm reported on 6 Aug 2026 that it had completed Xiao Long Kan's registration as a foreign franchisor in Vietnam, clearing it to franchise there. No store, city or franchisee is named; a shop under the name is listed in Bac Ninh, unconfirmed.",
+   "sources": [
+    "https://www.zhonglun.com/news/trade/56563.html"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "VN",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One store in Vietnam on the brand's own global store page (read 30 Nov 2026; the page is undated).",
+   "sources": [
+    "https://www.zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "judydoll",
+   "market": "MY",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: 1 Utama lists Judydoll on its own shop directory (read 30 Nov 2026), described as the makeup brand established in Shanghai in 2017. Opening date, and whether it is brand-run or a distributor's, were not found.",
+   "sources": [
+    "https://www.1utama.com.my/mall-shop/judydoll-f141/"
+   ]
+  },
+  {
+   "chain": "mengziyuan",
+   "market": "MY",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: Queensbay Mall, Penang lists 蒙自源 Meng Zi Yuan on its own directory (read 30 Nov 2026). Opening date and operator are not stated.",
+   "sources": [
+    "https://www.queensbaymallmalaysia.com/getDirectoryDetailPage?tenantId=519"
+   ]
+  },
+  {
+   "chain": "rolife",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: Orchard Gateway lists Rolife at #02-07/08 on its own directory (read 30 Nov 2026). The parent company's local press said its first brand stores opened in 2024 in the US, Thailand, Singapore and elsewhere.",
+   "sources": [
+    "https://orchardgateway.sg/directory",
+    "https://www.sipac.gov.cn/szgyyqtzyq/kjdt/202502/cd21c929edcd43a2838617c9a03e201f.shtml"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "QA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: City Center Doha lists Anta on its own shop directory (third floor; read 30 Nov 2026). The operator is not named.",
+   "sources": [
+    "https://citycenterdoha.com/anta/"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "QA",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2023",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: City Center Doha lists Li-Ning on its own shop directory (third floor; read 30 Nov 2026); the mall named it among new brands by Aug 2023. The operator is not named.",
+   "sources": [
+    "https://citycenterdoha.com/li-ning/",
+    "https://marhaba.qa/city-center-doha-expands-portfolio-with-opening-of-26-shops-in-first-half-of-2023/"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "OM",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 1: City Centre Muscat lists Anta among its sport stores on its own directory (ground floor; read 30 Nov 2026). The operator is not named.",
+   "sources": [
+    "https://www.citycentremalls.com/en-om/city-centre-muscat/stores?category=sport-and-leisure"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "KZ",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One showroom on OPPEIN's own showroom finder (read 30 Nov 2026): Ermek Serkebaev Avenue 91, Almaty.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "dji",
+   "market": "MX",
+   "status": "present",
+   "locations": 8,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "8 stores on DJI's own store finder for Mexico (read 30 Nov 2026): five in Mexico City and the State of Mexico, two in Guadalajara and one in Monterrey. DJI's authorized dealer Heliboss runs more shops under the 'DJI Store' name, including one in Los Cabos, which are not on DJI's own list and are not counted.",
+   "sources": [
+    "https://www.dji.com/where-to-buy/retail-stores",
+    "https://www.djistoremexico.com/dji-store-los-cabos/"
    ]
   }
  ]
