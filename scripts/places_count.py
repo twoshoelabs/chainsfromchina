@@ -61,6 +61,14 @@ USAGE
   places_count.py diff    --country MY [--from RUN] [--to RUN]
   places_count.py purge
   places_count.py selftest                                 offline checks against a fake API
+
+--country takes a country with its own grid (MY, SG) or a region grid (SEA: nine more Southeast
+Asian countries in one run). A region run sends each search name to a few very large rectangles
+first and pays for the pieces only where one comes back full; each listing is filed under the
+country in its own address and judged by that country's name rules (aliases_common.json plus
+aliases_<CC>.json). After a region run, report, list, reclassify and diff take either the region
+or one of its countries. Tested 30 Nov 2026: five chains searched over the large rectangles
+returned every Malaysian listing the Malaysia-only baseline had found for them.
 """
 import argparse
 import csv
@@ -269,10 +277,63 @@ def term_in(term, name_norm):
 
 
 def load_aliases(country):
-    p = CONF / f"aliases_{country}.json"
-    if not p.exists():
-        return {"chains": {}, "generic_terms": []}
-    return json.loads(p.read_text(encoding="utf-8"))
+    """
+    name:      load_aliases
+    purpose:   The name rules for one country: the shared file with the country's file on top.
+    arguments: country: 'MY', 'SG', ...; None or a region id gives the shared rules alone
+    returns:   {chains, generic_terms, non_outlet_terms}
+    other:     aliases_common.json holds what identifies a brand anywhere (its names, its
+               namesakes). aliases_<CC>.json holds only what is local: a trading name used in
+               that country, a place name that collides with the brand, the local words for
+               warehouse and head office. A chain entry in the country file replaces the shared
+               entry whole, unless it holds only add_queries / add_match / add_weak / add_reject,
+               which extend it. The two term lists are added together.
+    """
+    out = {"chains": {}, "generic_terms": [], "non_outlet_terms": []}
+    for name in ("common", country):
+        p = CONF / f"aliases_{name}.json"
+        if not name or not p.exists():
+            continue
+        d = json.loads(p.read_text(encoding="utf-8"))
+        for cid, e in d.get("chains", {}).items():
+            adds = {k: v for k, v in e.items() if k.startswith("add_")}
+            if adds and not ({"queries", "match", "weak", "reject"} & set(e)):
+                # add_* extends the shared entry (or the register's defaults when there is none)
+                merged = dict(out["chains"].get(cid, {}))
+                merged["add"] = {k[4:]: uniq(merged.get("add", {}).get(k[4:], []) + v) for k, v in adds.items()}
+                if e.get("note"):
+                    merged["note"] = e["note"]
+                out["chains"][cid] = merged
+            else:
+                out["chains"][cid] = e
+        for k in ("generic_terms", "non_outlet_terms"):
+            out[k] = uniq(out[k] + d.get(k, []))
+    return out
+
+
+def targets_of(grid):
+    """The countries a grid counts: one for a country grid, several for a region grid."""
+    return grid.get("countries") or [grid["country"]]
+
+
+def rules_set(chain, grid):
+    """
+    name:      rules_set
+    purpose:   The rules a run needs for one chain: what to search, and how to judge a listing
+               in each country the grid counts.
+    returns:   (search, by_country). `search` is the shared rule set with every country's own
+               search names added; `by_country` maps a country code to its rule set.
+    other:     A region run sends each search name once for the whole region, so a name used in
+               one country only (AllAce in Malaysia) is still searched everywhere; it is judged
+               by the rules of the country the listing is in.
+    """
+    targets = targets_of(grid)
+    by_country = {cc: rules_for(chain, load_aliases(cc)) for cc in targets}
+    if len(targets) == 1:
+        return by_country[targets[0]], by_country
+    search = dict(rules_for(chain, load_aliases(None)))
+    search["queries"] = uniq(search["queries"] + [q for cc in targets for q in by_country[cc]["queries"]])
+    return search, by_country
 
 
 def rules_for(chain, aliases):
@@ -293,11 +354,12 @@ def rules_for(chain, aliases):
     match = [t for t in chain["terms"] if norm(t) not in generic]
     weak = [t for t in chain["weak"] if norm(t) not in generic and len(norm(t)) >= 2]
     queries = [q for q in uniq([chain["name"], chain["name_zh"]]) if norm(q) not in generic]
+    add = over.get("add", {})
     return {
-        "queries": over.get("queries", queries),
-        "match": over.get("match", match),
-        "weak": over.get("weak", [w for w in weak if w not in match]),
-        "reject": over.get("reject", []),
+        "queries": uniq(over.get("queries", queries) + add.get("queries", [])),
+        "match": uniq(over.get("match", match) + add.get("match", [])),
+        "weak": uniq(over.get("weak", [w for w in weak if w not in match]) + add.get("weak", [])),
+        "reject": uniq(over.get("reject", []) + add.get("reject", [])),
         "non_outlet": aliases.get("non_outlet_terms", []),
         "source": "alias" if over else "register",
         "note": over.get("note", ""),
@@ -390,8 +452,8 @@ CREATE TABLE IF NOT EXISTS counts (
   counted INTEGER NOT NULL, not_operational INTEGER NOT NULL, review INTEGER NOT NULL,
   rejected INTEGER NOT NULL, nomatch INTEGER NOT NULL, probe_counted INTEGER NOT NULL,
   city_added INTEGER NOT NULL, city_pass INTEGER NOT NULL, capped_leaves INTEGER NOT NULL,
-  requests INTEGER NOT NULL, rules_source TEXT,
-  PRIMARY KEY (run_id, chain)
+  requests INTEGER NOT NULL, rules_source TEXT, near_pairs INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (run_id, country, chain)
 );
 -- One row per rectangle searched to the end, with the decision taken about it. A rectangle with
 -- a row here is finished and is never searched again in the same run; `split` says whether its
@@ -417,6 +479,18 @@ def db():
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
+    # A region run keeps one count per chain PER COUNTRY, so `counts` is keyed by country too.
+    # A database made before region runs has the old two-column key: rebuild the table once.
+    info = {r["name"]: r for r in con.execute("PRAGMA table_info(counts)")}
+    if not info["country"]["pk"]:
+        cols = [c for c in info]
+        if "near_pairs" not in cols:
+            con.execute("ALTER TABLE counts ADD COLUMN near_pairs INTEGER NOT NULL DEFAULT 0")
+            cols.append("near_pairs")
+        con.execute("ALTER TABLE counts RENAME TO counts_old")
+        con.executescript(SCHEMA)
+        con.execute(f"INSERT INTO counts({', '.join(cols)}) SELECT {', '.join(cols)} FROM counts_old")
+        con.execute("DROP TABLE counts_old")
     for table, col, decl in MIGRATIONS:
         if col not in {r["name"] for r in con.execute(f"PRAGMA table_info({table})")}:
             con.execute(f"ALTER TABLE {table} ADD COLUMN {col} {decl}")
@@ -424,7 +498,7 @@ def db():
     return con
 
 
-def near_pairs(con, run_id, chain):
+def near_pairs(con, run_id, chain, country=None):
     """
     name:      near_pairs
     purpose:   Count pairs of counted listings that sit almost on top of each other.
@@ -439,7 +513,8 @@ def near_pairs(con, run_id, chain):
         "SELECT COUNT(*) FROM hits a JOIN hits b ON a.run_id=b.run_id AND a.chain=b.chain "
         "AND a.place_id < b.place_id AND a.bucket='counted' AND b.bucket='counted' "
         "AND abs(a.lat-b.lat) < 0.0003 AND abs(a.lon-b.lon) < 0.0003 "
-        "WHERE a.run_id=? AND a.chain=?", (run_id, chain)).fetchone()[0]
+        "WHERE a.run_id=? AND a.chain=? AND (? IS NULL OR (a.country=? AND b.country=?))",
+        (run_id, chain, country, country, country)).fetchone()[0]
 
 
 def purge(con, today=None):
@@ -561,6 +636,8 @@ class Sweep:
                  city_pass=False):
         self.con, self.run_id, self.grid, self.search = con, run_id, grid, search
         self.city_pass = city_pass
+        self.targets = targets_of(grid)
+        self.by_country = {}
         self.known = set()
         self.max_requests, self.monthly_cap, self.pause, self.log = max_requests, monthly_cap, pause, log
         self.sent = 0
@@ -597,7 +674,7 @@ class Sweep:
         time.sleep(self.pause)
         return places, nxt, len(places)
 
-    def _tile(self, chain, rules, query, tile, phase, rect, depth, stats):
+    def _tile(self, chain, rules, query, tile, phase, rect, depth, stats, parts=None):
         """
         name:      Sweep._tile
         purpose:   Search one rectangle to the end, decide whether to cut it in four, and recurse.
@@ -612,6 +689,9 @@ class Sweep:
                    starts, and one with a few of the chain's shops among the padding stops once
                    they stop appearing. The assumption is that Google lists name matches ahead
                    of padding; `run --city-pass` is the audit if that is ever in doubt.
+                   A probe area may name `parts`: smaller rectangles to fall back to when the
+                   area comes back full, in place of quartering it. A region grid uses this to
+                   ask once for a whole sea of islands and only then pay for the pieces.
                    A page token cannot be kept and reused, so a rectangle interrupted between
                    pages has no row in `tiles` and is searched again from page 0 on resume.
         """
@@ -640,7 +720,7 @@ class Sweep:
                 stats["capped_leaves"] += 1
                 self.log(f"    ! {tile} still full at max depth; count for {chain} is short here")
                 return
-            for k, sub in split4(rect).items():
+            for k, sub in (parts or split4(rect)).items():
                 self._tile(chain, rules, query, f"{tile}/{k}", phase, sub, depth + 1, stats)
 
     def _record(self, chain, rules, p, query, tile, phase):
@@ -652,9 +732,13 @@ class Sweep:
         for comp in p.get("addressComponents", []):
             if "country" in comp.get("types", []):
                 cc = comp.get("shortText", "")
-        in_country = 1 if cc.upper() == self.grid["country"] else 0
+        cc = cc.upper()
+        in_country = 1 if cc in self.targets else 0
+        # A listing is filed under its own country when the grid counts that country, and under
+        # the grid's id otherwise (bucket 'outside'). It is judged by its own country's rules.
+        row_country = cc if in_country else self.grid["country"]
         status = p.get("businessStatus") or ""
-        verdict, reason = classify(name, rules)
+        verdict, reason = classify(name, self.by_country.get(cc, rules))
         prev = self.con.execute("SELECT verdict, phase, found_by FROM hits WHERE run_id=? AND chain=? AND place_id=?",
                                 (self.run_id, chain, pid)).fetchone()
         rank = {"match": 3, "reject": 4, "review": 2, "nomatch": 1}
@@ -671,19 +755,21 @@ class Sweep:
             "found_by) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             # phase stays the phase that FIRST returned the place: city_added must mean "the
             # country-wide probe never saw it", not "the city pass saw it under a better name".
-            (self.run_id, self.grid["country"], chain, pid, self.today, verdict, reason,
+            (self.run_id, row_country, chain, pid, self.today, verdict, reason,
              bucket_of(verdict, status, in_country), prev["phase"] if prev else phase, tile, query, name,
              p.get("formattedAddress", ""), loc.get("latitude"), loc.get("longitude"), status, in_country,
              ",".join(p.get("types", [])), p.get("googleMapsUri", ""),
              prev["found_by"] if prev else query))
         return pid, verdict
 
-    def chain(self, chain, rules):
+    def chain(self, chain, rules, by_country=None):
         """
         name:      Sweep.chain
-        purpose:   Everything for one chain: each search name across the whole country, the city
-                   pass if it was asked for, then the chain's count.
-        returns:   dict of bucket -> number
+        purpose:   Everything for one chain: each search name across the whole grid, the city
+                   pass if it was asked for, then the chain's count in each country.
+        arguments: rules: what to search; by_country: {country: rules} to judge listings by
+                   (from rules_set()); omitted, every country is judged by `rules`.
+        returns:   dict of bucket -> number, all countries together
         effects:   billable requests; rows in requests, hits, tiles, counts
         other:     Before each search name, self.known is set to the chain's listings found by
                    the names before it. `found_by` rather than "everything so far" is what makes
@@ -693,42 +779,54 @@ class Sweep:
         """
         stats = {"capped_leaves": 0}
         before = self.sent
+        self.by_country = by_country or {}
 
         def sweep(phase, areas):
             for q in rules["queries"]:
                 self.known = {r["place_id"] for r in self.con.execute(
                     "SELECT place_id FROM hits WHERE run_id=? AND chain=? AND verdict IN ('match','review') "
                     "AND found_by IS NOT NULL AND found_by<>?", (self.run_id, chain, q))}
-                for tname, rect in areas.items():
-                    self._tile(chain, rules, q, f"{phase}:{tname}", phase, rect, 0, stats)
+                for tname, area in areas.items():
+                    rect, parts = (area["rect"], area.get("parts")) if isinstance(area, dict) else (area, None)
+                    self._tile(chain, rules, q, f"{phase}:{tname}", phase, rect, 0, stats, parts)
 
         sweep("probe", self.grid["probe"])
-        probe_counted = self._n(chain, "counted", "probe")
         city_pass = 0
-        if self.city_pass and probe_counted >= self.grid.get("city_pass_min", 5):
+        if self.city_pass and self._n(chain, "counted", "probe") >= self.grid.get("city_pass_min", 5):
             city_pass = 1
-            sweep("city", self.grid["cities"])
-        n = {b: self._n(chain, b) for b in ("counted", "not_operational", "review", "rejected", "nomatch")}
-        city_added = self._n(chain, "counted", "city")
+            sweep("city", self.grid.get("cities", {}))
         reqs = self.con.execute("SELECT COUNT(*) FROM requests WHERE run_id=? AND chain=?",
                                 (self.run_id, chain)).fetchone()[0]
-        pairs = near_pairs(self.con, self.run_id, chain)
-        self.con.execute(
-            "INSERT OR REPLACE INTO counts(run_id, country, chain, seen_date, counted, not_operational, review, "
-            "rejected, nomatch, probe_counted, city_added, city_pass, capped_leaves, requests, rules_source, "
-            "near_pairs) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            (self.run_id, self.grid["country"], chain, self.today, n["counted"], n["not_operational"],
-             n["review"], n["rejected"], n["nomatch"], probe_counted, city_added, city_pass,
-             stats["capped_leaves"], reqs, rules["source"], pairs))
+        buckets = ("counted", "not_operational", "review", "rejected", "nomatch")
+        total, where = dict.fromkeys(buckets, 0), []
+        # One row per country the grid counts, zero included, so that "searched and found nothing"
+        # is on record. `requests` is the chain's calls for the whole grid, repeated on each row.
+        for cc in self.targets:
+            n = {b: self._n(chain, b, country=cc) for b in buckets}
+            pairs = near_pairs(self.con, self.run_id, chain, cc)
+            self.con.execute(
+                "INSERT OR REPLACE INTO counts(run_id, country, chain, seen_date, counted, not_operational, review, "
+                "rejected, nomatch, probe_counted, city_added, city_pass, capped_leaves, requests, rules_source, "
+                "near_pairs) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (self.run_id, cc, chain, self.today, n["counted"], n["not_operational"],
+                 n["review"], n["rejected"], n["nomatch"], self._n(chain, "counted", "probe", cc),
+                 self._n(chain, "counted", "city", cc), city_pass, stats["capped_leaves"], reqs,
+                 (self.by_country.get(cc) or rules)["source"], pairs))
+            for b in buckets:
+                total[b] += n[b]
+            if n["counted"] or n["review"]:
+                where.append(f"{cc} {n['counted']}" + (f"+{n['review']}?" if n["review"] else ""))
         self.con.commit()
-        self.log(f"  {chain:<18} counted {n['counted']:>4}  not-op {n['not_operational']:>3}  review {n['review']:>3}"
-                 f"  near-pairs {pairs:<3} calls {self.sent - before}")
-        return n
+        self.log(f"  {chain:<18} counted {total['counted']:>4}  not-op {total['not_operational']:>3}  "
+                 f"review {total['review']:>3}  calls {self.sent - before:<4}"
+                 + ("  " + "  ".join(where) if len(self.targets) > 1 else ""))
+        return total
 
-    def _n(self, chain, bucket, phase=None):
+    def _n(self, chain, bucket, phase=None, country=None):
         return self.con.execute(
-            "SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND bucket=? AND (? IS NULL OR phase=?)",
-            (self.run_id, chain, bucket, phase, phase)).fetchone()[0]
+            "SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND bucket=? AND (? IS NULL OR phase=?) "
+            "AND (? IS NULL OR country=?)",
+            (self.run_id, chain, bucket, phase, phase, country, country)).fetchone()[0]
 
 
 # ---------------------------------------------------------------------------------------------
@@ -740,6 +838,16 @@ def load_grid(country):
     if not p.exists():
         sys.exit(f"No search grid for {country}: expected {p}")
     return json.loads(p.read_text(encoding="utf-8"))
+
+
+def countries_of(code):
+    """`code` as the list of countries it stands for: a region grid's countries, or itself."""
+    p = CONF / f"grid_{code}.json"
+    return targets_of(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else [code]
+
+
+def grid_of_run(con, run_id):
+    return load_grid(con.execute("SELECT country FROM runs WHERE run_id=?", (run_id,)).fetchone()["country"])
 
 
 def pick_chains(args, universe):
@@ -767,7 +875,10 @@ def register_rows(country):
 
 
 def latest_run(con, country, which=-1):
-    rows = con.execute("SELECT run_id FROM runs WHERE country=? ORDER BY started_at", (country,)).fetchall()
+    # A country's runs are its own and any region run that counted it.
+    rows = con.execute(
+        "SELECT run_id FROM runs r WHERE country=? OR EXISTS (SELECT 1 FROM counts c WHERE c.run_id=r.run_id "
+        "AND c.country=?) ORDER BY started_at", (country, country)).fetchall()
     if not rows:
         sys.exit(f"No runs recorded for {country} yet.")
     try:
@@ -795,11 +906,13 @@ def cmd_chains(args):
 
 
 def cmd_aliases(args):
-    u, al = load_chains(), load_aliases(args.country)
+    u = load_chains()
+    grid = json.loads((CONF / f"grid_{args.country}.json").read_text(encoding="utf-8")) \
+        if (CONF / f"grid_{args.country}.json").exists() else {"country": args.country}
     ids = pick_chains(args, u) if (args.chains or args.set) else list(u)
     out = []
     for cid in ids:
-        r = rules_for(u[cid], al)
+        r = rules_set(u[cid], grid)[0]
         out.append([cid, u[cid]["name"], u[cid]["name_zh"], r["source"], " | ".join(r["queries"]),
                     " | ".join(r["match"]), " | ".join(r["weak"]), " | ".join(r["reject"]), r["note"]])
     head = ["chain_id", "name", "name_zh", "rules_from", "queries", "match", "weak", "reject", "note"]
@@ -829,7 +942,7 @@ def estimate(ids, universe, aliases, grid, reg, seen=None):
     """
     low = high = 0
     for cid in ids:
-        r = rules_for(universe[cid], aliases)
+        r = rules_set(universe[cid], grid)[0]
         q = len(r["queries"])
         base = q * len(grid["probe"])
         low += base
@@ -849,20 +962,29 @@ def estimate(ids, universe, aliases, grid, reg, seen=None):
 
 
 def cmd_plan(args):
-    u, al, grid, reg = load_chains(), load_aliases(args.country), load_grid(args.country), register_rows(args.country)
+    u, al, grid = load_chains(), load_aliases(args.country), load_grid(args.country)
     ids = pick_chains(args, u)
     con = db()
-    seen = {r["chain"]: r["counted"] for r in con.execute(
-        "SELECT chain, MAX(counted) counted FROM counts WHERE country=? GROUP BY chain", (args.country,))}
+    # For a region the register's rows and the last counts are added up across its countries.
+    reg, seen = {}, {}
+    for cc in targets_of(grid):
+        for cid, e in register_rows(cc).items():
+            if e.get("status") == "present":
+                reg[cid] = {"status": "present", "locations": (reg.get(cid, {}).get("locations") or 0) + (e.get("locations") or 0)}
+            else:
+                reg.setdefault(cid, e)
+        for r in con.execute("SELECT chain, MAX(counted) counted FROM counts WHERE country=? GROUP BY chain", (cc,)):
+            seen[r["chain"]] = seen.get(r["chain"], 0) + r["counted"]
     low, high = estimate(ids, u, al, grid, reg, seen)
     used = month_requests(con)
-    print(f"{len(ids)} chains, {len(grid['probe'])} probe areas, {len(grid['cities'])} city areas ({args.country})")
+    print(f"{len(ids)} chains, {len(grid['probe'])} probe areas, {len(grid.get('cities', {}))} city areas "
+          f"({', '.join(targets_of(grid))})")
     print(f"Estimated calls: {low} to {high}  (already used this month: {used}; free allowance {FREE_PER_MONTH})")
     over = max(0, used + high - FREE_PER_MONTH)
     print(f"Estimated cost at the high end: ${over * PRICE_PER_1000 / 1000:.2f}")
     if args.verbose:
         for cid in ids:
-            r = rules_for(u[cid], al)
+            r = rules_set(u[cid], grid)[0]
             e = reg.get(cid)
             print(f"  {cid:<18} [{r['source']:<8}] {' | '.join(r['queries']):<50} register: "
                   f"{(e['status'] + ' ' + str(e.get('locations') or '')) if e else 'no row'}")
@@ -900,7 +1022,7 @@ def cmd_run(args):
     status = "complete"
     try:
         for cid in todo:
-            sweep.chain(cid, rules_for(u[cid], al))
+            sweep.chain(cid, *rules_set(u[cid], grid))
     except Budget as b:
         status = "stopped"
         print(f"\nSTOPPED: {b}. Nothing is lost; continue with:  run --country {args.country} --resume {run_id}")
@@ -951,10 +1073,22 @@ def flag(count_row, reg_row):
 
 
 def cmd_report(args):
+    ccs = countries_of(args.country)
+    if len(ccs) > 1:                      # a region: one table per country
+        base = args.csv
+        for cc in ccs:
+            args.country = cc
+            args.csv = base.replace(".csv", f"_{cc}.csv") if base else None
+            cmd_report(args)
+            print()
+        return
     con = db()
     run_id = args.run or latest_run(con, args.country)
     u, reg = load_chains(), register_rows(args.country)
-    rows = con.execute("SELECT * FROM counts WHERE run_id=? ORDER BY counted DESC, chain", (run_id,)).fetchall()
+    rows = con.execute("SELECT * FROM counts WHERE run_id=? AND country=? ORDER BY counted DESC, chain",
+                       (run_id, args.country)).fetchall()
+    if args.found:
+        rows = [r for r in rows if r["counted"] or r["review"] or r["not_operational"] or reg.get(r["chain"])]
     head = ["chain_id", "name", "name_zh", "category", "date", "counted", "not_operational", "review",
             "register_status", "register_count", "register_as_of", "near_pairs", "city_added", "calls", "flags"]
     out = []
@@ -972,7 +1106,7 @@ def cmd_report(args):
             w.writerows(out)
         print(f"{len(out)} chains written to {args.csv}")
     info = con.execute("SELECT * FROM runs WHERE run_id=?", (run_id,)).fetchone()
-    print(f"run {run_id} ({info['status']}), {len(out)} chains\n")
+    print(f"{args.country}: run {run_id} ({info['status']}), {len(out)} chains\n")
     print(f"{'chain':<18}{'counted':>8}{'not-op':>7}{'review':>7}{'pairs':>6}{'register':>13}  flags")
     for o in out:
         e = reg.get(o[0])
@@ -989,13 +1123,16 @@ def in_rect(lat, lon, rect):
 def cmd_list(args):
     con = db()
     run_id = args.run or latest_run(con, args.country)
-    grid = load_grid(args.country)
+    grid = grid_of_run(con, run_id)
     rect = None
     if args.area:
-        rect = {**grid["probe"], **grid["cities"]}.get(args.area)
+        areas = {**{k: (v["rect"] if isinstance(v, dict) else v) for k, v in grid["probe"].items()},
+                 **grid.get("cities", {})}
+        rect = areas.get(args.area)
         if not rect:
-            sys.exit(f"Unknown area {args.area}. Areas: {', '.join({**grid['probe'], **grid['cities']})}")
-    rows = con.execute("SELECT * FROM hits WHERE run_id=? AND chain=? ORDER BY bucket, name", (run_id, args.chain)).fetchall()
+            sys.exit(f"Unknown area {args.area}. Areas: {', '.join(areas)}")
+    rows = con.execute("SELECT * FROM hits WHERE run_id=? AND chain=? AND country=? ORDER BY bucket, name",
+                       (run_id, args.chain, args.country)).fetchall()
     if rows and all(r["purged"] for r in rows):
         sys.exit(f"Detail for {run_id} was purged after {DETAIL_DAYS} days; only counts and place IDs remain.")
     want = set(args.bucket.split(",")) if args.bucket else {"counted", "not_operational", "review"}
@@ -1023,50 +1160,68 @@ def cmd_reclassify(args):
     only works inside the 30-day window, while the names are still held."""
     con = db()
     run_id = args.run or latest_run(con, args.country)
-    u, al = load_chains(), load_aliases(args.country)
+    u = load_chains()
     changed = 0
-    chains = [r["chain"] for r in con.execute("SELECT DISTINCT chain FROM hits WHERE run_id=?", (run_id,))]
-    for cid in chains:
-        if cid not in u:
-            continue
-        rules = rules_for(u[cid], al)
-        for h in con.execute("SELECT * FROM hits WHERE run_id=? AND chain=? AND purged=0", (run_id, cid)).fetchall():
-            v, why = classify(h["name"] or "", rules)
-            b = bucket_of(v, h["status"], h["in_country"])
-            if b != h["bucket"] or v != h["verdict"]:
-                changed += 1
-                if args.verbose:
-                    print(f"  {cid}: {h['name']}  {h['bucket']} -> {b}")
-                con.execute("UPDATE hits SET verdict=?, reason=?, bucket=? WHERE run_id=? AND chain=? AND place_id=?",
-                            (v, why, b, run_id, cid, h["place_id"]))
-        n = {b: con.execute("SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND bucket=?",
-                            (run_id, cid, b)).fetchone()[0]
-             for b in ("counted", "not_operational", "review", "rejected", "nomatch")}
-        added = con.execute("SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND bucket='counted' AND phase='city'",
-                            (run_id, cid)).fetchone()[0]
-        con.execute("UPDATE counts SET counted=?, not_operational=?, review=?, rejected=?, nomatch=?, city_added=?, "
-                    "rules_source=?, near_pairs=? WHERE run_id=? AND chain=?",
-                    (n["counted"], n["not_operational"], n["review"], n["rejected"], n["nomatch"], added,
-                     rules["source"], near_pairs(con, run_id, cid), run_id, cid))
+    for cc in countries_of(args.country):
+        changed += _reclassify(con, run_id, cc, u, args.verbose)
     con.commit()
     print(f"{run_id}: {changed} listings changed bucket. Note: a rule change that needs a NEW search name "
           f"only takes effect on the next run.")
 
 
+def _reclassify(con, run_id, cc, u, verbose=False):
+    """Re-judge one country's listings in a run by that country's current rules. Returns the number changed."""
+    al = load_aliases(cc)
+    changed = 0
+    chains = [r["chain"] for r in con.execute("SELECT DISTINCT chain FROM counts WHERE run_id=? AND country=?", (run_id, cc))]
+    for cid in chains:
+        if cid not in u:
+            continue
+        rules = rules_for(u[cid], al)
+        for h in con.execute("SELECT * FROM hits WHERE run_id=? AND chain=? AND country=? AND purged=0",
+                             (run_id, cid, cc)).fetchall():
+            v, why = classify(h["name"] or "", rules)
+            b = bucket_of(v, h["status"], h["in_country"])
+            if b != h["bucket"] or v != h["verdict"]:
+                changed += 1
+                if verbose:
+                    print(f"  {cc} {cid}: {h['name']}  {h['bucket']} -> {b}")
+                con.execute("UPDATE hits SET verdict=?, reason=?, bucket=? WHERE run_id=? AND chain=? AND place_id=?",
+                            (v, why, b, run_id, cid, h["place_id"]))
+        n = {b: con.execute("SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND country=? AND bucket=?",
+                            (run_id, cid, cc, b)).fetchone()[0]
+             for b in ("counted", "not_operational", "review", "rejected", "nomatch")}
+        added = con.execute("SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND country=? AND bucket='counted' "
+                            "AND phase='city'", (run_id, cid, cc)).fetchone()[0]
+        con.execute("UPDATE counts SET counted=?, not_operational=?, review=?, rejected=?, nomatch=?, city_added=?, "
+                    "rules_source=?, near_pairs=? WHERE run_id=? AND chain=? AND country=?",
+                    (n["counted"], n["not_operational"], n["review"], n["rejected"], n["nomatch"], added,
+                     rules["source"], near_pairs(con, run_id, cid, cc), run_id, cid, cc))
+    return changed
+
+
 def cmd_diff(args):
+    ccs = countries_of(args.country)
+    if len(ccs) > 1:
+        for cc in ccs:
+            args.country = cc
+            cmd_diff(args)
+            print()
+        return
+    cc = args.country
     con = db()
     a = args.frm or latest_run(con, args.country, -2)
     b = args.to or latest_run(con, args.country, -1)
     u = load_chains()
-    print(f"{a}  ->  {b}\n{'chain':<18}{'before':>7}{'after':>7}{'opened':>8}{'gone':>6}")
+    print(f"{cc}: {a}  ->  {b}\n{'chain':<18}{'before':>7}{'after':>7}{'opened':>8}{'gone':>6}")
     chains = [r["chain"] for r in con.execute(
-        "SELECT DISTINCT chain FROM counts WHERE run_id IN (?,?) ORDER BY chain", (a, b))]
+        "SELECT DISTINCT chain FROM counts WHERE run_id IN (?,?) AND country=? ORDER BY chain", (a, b, cc))]
     for cid in chains:
         def ids(run):
             return {r["place_id"] for r in con.execute(
-                "SELECT place_id FROM hits WHERE run_id=? AND chain=? AND bucket='counted'", (run, cid))}
-        in_a = con.execute("SELECT 1 FROM counts WHERE run_id=? AND chain=?", (a, cid)).fetchone()
-        in_b = con.execute("SELECT 1 FROM counts WHERE run_id=? AND chain=?", (b, cid)).fetchone()
+                "SELECT place_id FROM hits WHERE run_id=? AND chain=? AND country=? AND bucket='counted'", (run, cid, cc))}
+        in_a = con.execute("SELECT 1 FROM counts WHERE run_id=? AND chain=? AND country=?", (a, cid, cc)).fetchone()
+        in_b = con.execute("SELECT 1 FROM counts WHERE run_id=? AND chain=? AND country=?", (b, cid, cc)).fetchone()
         if not (in_a and in_b):
             continue                  # a chain searched in only one of the two runs is not a change
         A, B = ids(a), ids(b)
@@ -1238,6 +1393,23 @@ def cmd_selftest(args):
         check("near pairs: one shop listed twice is noticed",
               con.execute("SELECT near_pairs FROM counts WHERE run_id='T5'").fetchone()[0] >= 1, True)
         shops.remove(twin)
+        # A region grid: one large rectangle with named parts, two countries counted at once.
+        region = {"country": "RG", "countries": ["MY", "SG"], "max_depth": 9, "probe": {"all": {
+            "rect": [0.5, 99.0, 7.5, 119.5],
+            "parts": {"west": [1.0, 99.0, 7.0, 104.6], "east": [0.85, 109.5, 7.4, 119.3]}}}}
+        con.execute("INSERT INTO runs VALUES ('T6','RG','2026-01-01T00:00:00',NULL,'running','[]','','')")
+        Sweep(con, "T6", region, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet).chain("mixue", R("mixue"))
+        per = {r["country"]: r["counted"] for r in con.execute("SELECT country, counted FROM counts WHERE run_id='T6'")}
+        check("region: each country gets its own count", per, {"MY": truth, "SG": 70})
+        check("region: a full rectangle falls back to its named parts", con.execute(
+            "SELECT COUNT(*) FROM tiles WHERE run_id='T6' AND tile IN ('probe:all/west','probe:all/east')").fetchone()[0] > 0, True)
+        check("region: latest run for a country finds the region run", latest_run(con, "SG"), "T6")
+        con.execute("INSERT INTO runs VALUES ('T7','RG','2026-01-02T00:00:00',NULL,'running','[]','','')")
+        strict = dict(R("mixue"), match=["no such name"], weak=[])
+        Sweep(con, "T7", region, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet).chain(
+            "mixue", R("mixue"), {"MY": R("mixue"), "SG": strict})
+        per = {r["country"]: r["counted"] for r in con.execute("SELECT country, counted FROM counts WHERE run_id='T7'")}
+        check("region: a listing is judged by its own country's rules", per, {"MY": truth, "SG": 0})
         check("monthly cap is enforced before a call", _cap_blocks(con, grid, fake, R("mixue")), True)
         blanked = purge(con, today=dt.date.today() + dt.timedelta(days=DETAIL_DAYS + 1))
         left = con.execute("SELECT COUNT(*) FROM hits WHERE name IS NOT NULL OR lat IS NOT NULL").fetchone()[0]
@@ -1289,7 +1461,9 @@ def main():
                         "roughly doubles the calls (the first run found it added 0.3%%)")
     p.add_argument("--note")
     p.set_defaults(fn=cmd_run)
-    p = sub.add_parser("report"); common(p, False); p.add_argument("--run"); p.add_argument("--csv"); p.set_defaults(fn=cmd_report)
+    p = sub.add_parser("report"); common(p, False); p.add_argument("--run"); p.add_argument("--csv")
+    p.add_argument("--found", action="store_true", help="only chains with a listing or a register row")
+    p.set_defaults(fn=cmd_report)
     p = sub.add_parser("list"); common(p, False); p.add_argument("--chain", required=True); p.add_argument("--run")
     p.add_argument("--area"); p.add_argument("--bucket", help="comma-separated; default counted,not_operational,review")
     p.add_argument("--csv"); p.set_defaults(fn=cmd_list)

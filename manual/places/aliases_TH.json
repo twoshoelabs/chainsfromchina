@@ -1,0 +1,25 @@
+{
+ "_readme": [
+  "THAILAND: what is local, on top of aliases_common.json.",
+  "Thai words for office, head office, warehouse, factory, company, opposite, beside.",
+  "Thai script matches as a substring (no word breaks), tone and vowel marks ignored."
+ ],
+ "non_outlet_terms": [
+  "สำนักงาน",
+  "สำนักงานใหญ่",
+  "โกดัง",
+  "คลังสินค้า",
+  "โรงงาน",
+  "บริษัท",
+  "ตรงข้าม",
+  "co ltd",
+  "company limited"
+ ],
+ "chains": {
+  "mixue": {"add_match": ["มี่เสวี่ย"]},
+  "haidilao": {"add_match": ["ไห่ตี่เลา"]},
+  "miniso": {"add_match": ["มินิโซ"]},
+  "popmart": {"add_match": ["ป๊อปมาร์ท"]},
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."}
+ }
+}

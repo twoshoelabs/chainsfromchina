@@ -1,0 +1,23 @@
+{
+ "_readme": [
+  "VIETNAM: what is local, on top of aliases_common.json.",
+  "Vietnamese words for office, head office, warehouse, factory, company, opposite, beside, near.",
+  "Accents are ignored on both sides, so the words are written plainly below."
+ ],
+ "non_outlet_terms": [
+  "van phong",
+  "tru so",
+  "kho",
+  "tong kho",
+  "nha may",
+  "cong ty",
+  "tnhh",
+  "doi dien",
+  "canh",
+  "gan",
+  "bai xe"
+ ],
+ "chains": {
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."}
+ }
+}

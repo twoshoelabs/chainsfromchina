@@ -1,0 +1,9 @@
+{
+ "_readme": [
+  "TIMOR-LESTE: what is local, on top of aliases_common.json. Nothing yet."
+ ],
+ "non_outlet_terms": [],
+ "chains": {
+  "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": [], "weak": ["luckin", "瑞幸"], "note": "Luckin has no company-run shops here as of Nov 2026; the name is used by unrelated or copycat shops (Luckin Mart, Luckin tea), so nothing counts automatically."}
+ }
+}

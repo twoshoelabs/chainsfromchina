@@ -1,0 +1,15 @@
+{
+ "_readme": [
+  "SINGAPORE: what is local, on top of aliases_common.json."
+ ],
+ "non_outlet_terms": [
+  "pte ltd",
+  "pte",
+  "private limited",
+  "central kitchen"
+ ],
+ "chains": {
+  "teapulse": {"queries": ["悸动烧仙草"], "match": ["悸动烧仙草", "悸動燒仙草"], "weak": ["teapulse", "tea pulse"], "note": "Tea Pulse in Singapore is a local kombucha bubble-tea brand (founder Ivan Seow, 2019), not 悸动烧仙草. Only the Chinese name counts here."},
+  "makkee": {"add_weak": [], "note": "A 'Makkee Dessert' opened at 25 Neil Road in Nov 2026; local press could not say whether it belongs to 麦记牛奶公司. Read before counting."}
+ }
+}

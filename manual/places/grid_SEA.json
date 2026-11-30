@@ -1,0 +1,251 @@
+{
+ "_readme": [
+  "SEARCH AREAS FOR THE REST OF SOUTHEAST ASIA, read by scripts/places_count.py.",
+  "",
+  "A REGION grid: one run counts every country under `countries`, and each listing is filed",
+  "under the country in its own address. Searching chain by chain, country by country, would",
+  "send every search name to every rectangle of every country; most chains have a handful of",
+  "outlets in the whole region, so here each name is first sent to three very large rectangles",
+  "(`rect`), and only a rectangle that comes back full is searched again piece by piece (`parts`).",
+  "",
+  "Malaysia and Singapore have their own grids and baselines (grid_MY.json, grid_SG.json) and are",
+  "NOT counted here: their listings turn up in the large rectangles and are dropped. The parts are",
+  "drawn to keep out of both, and out of China, India and Bangladesh, so that a full rectangle",
+  "is never paid for twice. To fold a country in, add its code to `countries` and its",
+  "rectangles to the parts.",
+  "",
+  "Known gaps, left out because a rectangle there would cost a call per search name for nothing:",
+  "Natuna and Anambas, Sangihe and Talaud, Myanmar north of 24N (Myitkyina), Mong La.",
+  "",
+  "Rectangles are [south, west, north, east]. Overlap between parts is harmless (place IDs are",
+  "deduplicated). Border notes: Sumatra is cut in four to stay west of the Malay Peninsula;",
+  "sumatra_south_riau_islands stops at 1.19N, under Singapore and Johor; Kalimantan stops at",
+  "0.95N under Sarawak, with two extra pieces for Sambas and for Tarakan/Nunukan (to 4.16N,",
+  "under Tawau); mindanao_sulu starts at 119.3E, east of Sabah; Thailand's border provinces",
+  "are two small pieces beside Kelantan and Perlis; Vietnam's far north is three pieces along",
+  "the China border and still takes in a few Chinese border towns."
+ ],
+ "country": "SEA",
+ "country_name": "Southeast Asia (without Malaysia and Singapore)",
+ "countries": [
+  "ID",
+  "TH",
+  "VN",
+  "PH",
+  "KH",
+  "LA",
+  "MM",
+  "BN",
+  "TL"
+ ],
+ "region_code": "sg",
+ "max_depth": 9,
+ "probe": {
+  "islands": {
+   "rect": [
+    -11.1,
+    95.0,
+    6.1,
+    141.0
+   ],
+   "parts": {
+    "sumatra_north": [
+     2.0,
+     95.0,
+     6.1,
+     99.95
+    ],
+    "sumatra_asahan_coast": [
+     2.0,
+     99.95,
+     3.2,
+     100.9
+    ],
+    "sumatra_west_central": [
+     -6.2,
+     95.0,
+     2.0,
+     102.5
+    ],
+    "sumatra_south_riau_islands": [
+     -6.0,
+     102.5,
+     1.19,
+     108.4
+    ],
+    "java": [
+     -8.9,
+     105.0,
+     -5.8,
+     114.65
+    ],
+    "bali_nusa_tenggara": [
+     -11.1,
+     114.4,
+     -8.0,
+     125.4
+    ],
+    "kalimantan": [
+     -4.3,
+     108.6,
+     0.95,
+     119.0
+    ],
+    "kalimantan_sambas": [
+     0.95,
+     108.6,
+     2.1,
+     109.6
+    ],
+    "kalimantan_north": [
+     0.95,
+     115.8,
+     4.16,
+     119.0
+    ],
+    "sulawesi": [
+     -6.2,
+     118.7,
+     2.0,
+     125.4
+    ],
+    "maluku_papua_timor": [
+     -9.3,
+     125.4,
+     2.7,
+     141.0
+    ],
+    "brunei": [
+     4.0,
+     114.05,
+     5.1,
+     115.4
+    ]
+   }
+  },
+  "philippines": {
+   "rect": [
+    4.5,
+    116.9,
+    21.2,
+    127.0
+   ],
+   "parts": {
+    "luzon_visayas": [
+     7.4,
+     116.9,
+     21.2,
+     127.0
+    ],
+    "mindanao_sulu": [
+     4.5,
+     119.3,
+     7.4,
+     127.0
+    ]
+   }
+  },
+  "mainland": {
+   "rect": [
+    5.6,
+    92.3,
+    24.0,
+    109.5
+   ],
+   "parts": {
+    "thailand_yala_narathiwat": [
+     5.6,
+     100.9,
+     6.9,
+     102.0
+    ],
+    "thailand_satun_sadao": [
+     6.55,
+     99.6,
+     6.9,
+     100.9
+    ],
+    "south": [
+     6.9,
+     97.3,
+     16.5,
+     109.5
+    ],
+    "north": [
+     16.5,
+     97.3,
+     21.3,
+     108.2
+    ],
+    "vietnam_far_north": [
+     21.3,
+     102.0,
+     22.85,
+     106.35
+    ],
+    "vietnam_northeast": [
+     21.3,
+     106.35,
+     22.0,
+     108.05
+    ],
+    "vietnam_ha_giang": [
+     22.85,
+     104.3,
+     23.4,
+     106.0
+    ],
+    "myanmar_lower": [
+     15.0,
+     92.3,
+     21.9,
+     97.3
+    ],
+    "myanmar_upper": [
+     21.9,
+     93.4,
+     24.0,
+     98.6
+    ]
+   }
+  }
+ },
+ "cities": {
+  "jakarta": [
+   -6.45,
+   106.6,
+   -6.05,
+   107.05
+  ],
+  "bangkok": [
+   13.55,
+   100.35,
+   13.98,
+   100.9
+  ],
+  "ho_chi_minh": [
+   10.65,
+   106.5,
+   10.95,
+   106.9
+  ],
+  "hanoi": [
+   20.9,
+   105.7,
+   21.15,
+   105.95
+  ],
+  "manila": [
+   14.35,
+   120.9,
+   14.8,
+   121.15
+  ],
+  "phnom_penh": [
+   11.45,
+   104.8,
+   11.68,
+   105.0
+  ]
+ }
+}

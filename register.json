@@ -2947,14 +2947,16 @@
    "chain": "bingxue",
    "market": "SG",
    "status": "present",
-   "locations": null,
-   "locations_as_of": "2026-10",
-   "first_opened": null,
-   "precision": null,
+   "locations": 12,
+   "locations_as_of": "2026-04",
+   "first_opened": "2024",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-10-12",
-   "note": "Operating in Singapore (e.g. a Yishun outlet).",
+   "reviewed": "2026-11-30",
+   "note": "12 outlets per Vulcan Post (10 Apr 2026). Entered in Oct 2024 with outlets at Junction Nine, Yishun and Changi City Point, which still lists it; the entry month rests on a page that could not be opened.",
    "sources": [
+    "https://vulcanpost.com/?p=910614",
+    "https://changicitypoint.com.sg/stores/",
     "https://hungrygowhere.com/food-news/bingxue-singapore/"
    ]
   },
@@ -3207,15 +3209,18 @@
    "chain": "mixue",
    "market": "SG",
    "status": "present",
-   "locations": null,
-   "first_opened": "2022",
-   "precision": "year",
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Year reported secondhand; not confirmed against a first-party announcement.",
+   "locations": 38,
+   "first_opened": "2022-03",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "38 outlets per Vulcan Post (20 Oct 2026: 'from 10 outlets in 2023 to 38 outlets today'); a Dec 2025 report citing the Business Times said more than 30. No company figure: Mixue has no Singapore site. First outlet early 2022 at Grantral Mall, Clementi (reported 3 Mar 2022).",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea"
-   ]
+    "https://vulcanpost.com/913968/are-chinese-brands-taking-over-singapores-malls/",
+    "https://e.vnexpress.net/news/business/companies/chagee-mixue-and-luckin-coffee-expand-despite-wave-of-closures-in-singapore-s-f-b-scene-4995003.html",
+    "https://mothership.sg/2022/03/mixue-1-dollar-soft-serve"
+   ],
+   "locations_as_of": "2026-10"
   },
   {
    "chain": "mixue",
@@ -3529,16 +3534,16 @@
    "chain": "popmart",
    "market": "SG",
    "status": "present",
-   "locations": 12,
-   "locations_as_of": "2026-01",
+   "locations": 5,
+   "locations_as_of": "2026-11",
    "first_opened": null,
    "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-11-12",
-   "note": "Singapore flagship at 26 Sentosa Gateway (WEAVE #01-233) houses POP BAKERY — Pop Mart's F&B / café concept — operator-observed open (Google 4.7/440), Nov 2026. The earlier '12 stores' figure is an aggregator count (see JP note).",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "5 permanent stores on Pop Mart's own Singapore store list (read 30 Nov 2026): Resorts World Sentosa, Funan, ION Orchard, Westgate and Plaza Singapura. Roboshop vending kiosks are not counted. The Sentosa store, with the POP BAKERY café, opened in late Jul 2026. Replaces an earlier '12 stores' figure that came from an aggregator.",
    "sources": [
-    "Google Maps 'POP BAKERY' Sentosa (operator-observed, 12 Nov 2026)",
-    "https://smartbuy.alibaba.com/popmart/where's-pop-mart"
+    "https://www.popmart.com/sg/store-list",
+    "https://insideretail.asia/2026/08/05/what-pop-marts-sentosa-bakery-says-about-the-business-of-ips/"
    ]
   },
   {
@@ -4434,12 +4439,17 @@
    "chain": "kkv",
    "market": "SG",
    "status": "present",
-   "locations": null,
+   "locations": 3,
    "first_opened": "2025-05-17",
    "precision": "day",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Singapore debut 17 May 2025."
+   "reviewed": "2026-11-30",
+   "note": "Singapore debut 17 May 2025 at Tiong Bahru Plaza. At least 3: the mall's own page (read 30 Nov 2026) names Tiong Bahru Plaza, Causeway Point and Northpoint City. More are open; no full list was found.",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "sources": [
+    "https://www.tiongbahruplaza.com.sg/stores/kkv"
+   ]
   },
   {
    "chain": "kkv",
@@ -6255,15 +6265,17 @@
    "chain": "anta",
    "market": "SG",
    "status": "present",
-   "locations": null,
+   "locations": 11,
    "first_opened": null,
    "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-30",
-   "note": "Flagship stores on Marina Bay and Orchard Road; SE-Asia HQ in Singapore.",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "11 stores on ANTA's own Singapore store locator (read 30 Nov 2026): 9 ANTA (VivoCity, Paragon, Jurong Point, Westgate, Junction 8, Pasir Ris, Tampines 1, IMM, Plaza Singapura) and 2 ANTA KIDS (IMM, City Square Mall). Southeast Asia headquarters in Singapore.",
    "sources": [
+    "https://sg.anta.com/pages/store-locator",
     "https://www.thestar.com.my/business/business-news/2025/09/18/anta-winning-big-in-southeast-asia"
-   ]
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "anta",
@@ -6549,15 +6561,17 @@
    "chain": "xtep",
    "market": "SG",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-30",
-   "note": "Running-club store, Kallang Wave.",
+   "locations": 1,
+   "first_opened": "2025-09",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "One store: the Xtep Running Club store at Kallang Wave Mall, opened Sep 2025 (the company's own announcement) and listed in the mall's directory on 30 Nov 2026 as XTEP / Key Power Sports.",
    "sources": [
-    "https://www.globalxtep.com/news/xtep-fortifies-southeast-asia-push-with-6-new-stores-in-malaysia/"
-   ]
+    "https://www.globalxtep.com/news/xtep-launches-1st-asian-running-club-store/",
+    "https://www.thekallang.com.sg/en/mall-and-offers/directory.html?category=sports"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "laopu",
@@ -11696,16 +11710,17 @@
    "chain": "meowbbq",
    "market": "SG",
    "status": "present",
-   "locations": 2,
-   "locations_as_of": "2024",
+   "locations": 1,
+   "locations_as_of": "2026-11",
    "first_opened": "2022-09",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-10-18",
-   "note": "Two Singapore outlets (press-sourced, not hand-verified): Bugis+ (first overseas store, Sep 2022) and VivoCity (2024). Brand's debut outside China.",
+   "reviewed": "2026-11-30",
+   "note": "Meow Barbecue 猫抓烤肉. One outlet, Bugis+ (first overseas store, 24 Sep 2022), still on CapitaLand's directory on 30 Nov 2026. The second outlet at VivoCity (2024) is no longer in that mall's directory.",
    "sources": [
-    "https://sethlui.com/meow-barbeque-bugis-singapore-sep-2022/",
-    "sethlui / hungrygowhere (Meow Barbecue Singapore Bugis+ + VivoCity)"
+    "https://hungrygowhere.com/food-news/meow-barbecue-bugis/",
+    "https://www.capitaland.com/sg/en/shop/malls/stores/meow-barbecue.html",
+    "https://sethlui.com/meow-barbeque-bugis-singapore-sep-2022/"
    ]
   },
   {
@@ -11725,17 +11740,16 @@
   {
    "chain": "yaoyao",
    "market": "SG",
-   "status": "present",
-   "locations": 1,
-   "locations_as_of": "2023-08",
+   "status": "exited",
+   "locations": null,
    "first_opened": "2023-08",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-10-18",
-   "note": "One Singapore outlet — VivoCity (opened Aug 2023; press-sourced, not hand-verified).",
+   "reviewed": "2026-11-30",
+   "note": "Entered Aug 2023 with one outlet at VivoCity. That outlet is no longer in VivoCity's own directory (read 30 Nov 2026) and no other Singapore outlet was found; closing date not found.",
    "sources": [
-    "https://sethlui.com/?p=190505",
-    "sethlui / hungrygowhere (Yao Yao Sauerkraut Fish, Singapore VivoCity)"
+    "https://www.vivocity.com.sg/find-a-store?search=yao",
+    "https://sethlui.com/?p=190505"
    ]
   },
   {
@@ -13961,14 +13975,16 @@
    "chain": "yuanjiyunjiao",
    "market": "SG",
    "status": "present",
-   "locations": null,
-   "locations_as_of": "2026-11",
-   "first_opened": "2024",
-   "precision": "year",
+   "locations": 47,
+   "locations_as_of": "2026-10",
+   "first_opened": "2024-12",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-11-20",
-   "note": "First store outside Greater China: Fortune Centre (190 Middle Rd), Dec 2024. Now its largest overseas market — a 2026 report cited ~47 operating Singapore stores (an earlier Jan 2026 count was ~10); the number is growing and uncertain, so left unquantified here. Branches include Funan, IMM, Westgate, AMK Hub, Clementi, Chinatown Point, 313@Somerset, and VivoCity/Mandai Food Republic food courts.",
+   "reviewed": "2026-11-30",
+   "note": "47 operating stores in Singapore per Shenzhen News (10 Oct 2026); a Jul 2026 report said over 40, and the brand's own Instagram gave 10 in Jan 2026, so the number is rising fast. First store outside Greater China, Dec 2024 (Fortune Centre, 190 Middle Rd). Its largest overseas market.",
    "sources": [
+    "https://www.sznews.com/news/content/2026-10/10/content_32188689.htm",
+    "https://www.chnfund.com/article/AR0214df43-92e3-a934-7e18-3a229a620a31",
     "https://www.mothership.sg/2026/01/yuen-kee-dumpling-free-meals-monthly/",
     "https://www.investhk.gov.hk/en/our-clients/yuan-ji-hong-kong-limited/"
    ]
@@ -14694,6 +14710,227 @@
     "https://gurneyplaza.com.my/gurneyplaza-stores/vivaia/"
    ],
    "locations_as_of": "2026-11"
+  },
+  {
+   "chain": "xiaomi",
+   "market": "SG",
+   "status": "present",
+   "locations": 18,
+   "first_opened": "2016-10",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "18 stores on Xiaomi's own Singapore store list (read 30 Nov 2026): 9 labeled Xiaomi Store and 9 Xiaomi Authorized Store. Press on 26 Jun 2026 gave the same total with a plan to pass 20 by year-end. First store Oct 2016 at Suntec City, run with a distributor; the first directly managed store was Funan (21 Dec 2024). Whether all nine Xiaomi Store entries are company-run is not stated.",
+   "sources": [
+    "https://www.mi.com/sg/store/xiaomi-store",
+    "https://alvinology.com/2026/06/26/xiaomi-opens-its-largest-singapore-store-at-vivocity-as-retail-expansion-continues/",
+    "https://vulcanpost.com/590147/xiaomi-just-opened-store-singapore-first-outside-china",
+    "https://www.techedt.com/xiaomi-opens-its-first-directly-managed-store-in-singapore-at-funan"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "SG",
+   "status": "present",
+   "locations": 5,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "5 stores on Huawei's own Singapore retail page (read 30 Nov 2026): two Experience Stores (313@Somerset, Westgate) and three Authorised Stores (Suntec City, Northpoint City, NEX). In Singapore since before Nov 2014, when the Plaza Singapura store was reported as its second; some stores have been partner-run (TeleChoice, 2018).",
+   "sources": [
+    "https://consumer.huawei.com/sg/retail/",
+    "https://www.hardwarezone.com.sg/tech-news-huawei-opens-new-concept-store-plaza-singapura-6-inch-ascend-mate-7-flagship-phablet-go-sa",
+    "https://www.telecompaper.com/news/telechoice-opens-two-huawei-concept-stores-in-singapore--1249050"
+   ]
+  },
+  {
+   "chain": "hla",
+   "market": "SG",
+   "status": "present",
+   "locations": 4,
+   "first_opened": "2018-05-18",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 4: Jurong Point, PLQ Mall, Lot One and Jem each list an HLA store on the mall's own directory (read 30 Nov 2026); more are named only on third-party directories. No brand-published Singapore count. First store 18 May 2018 at Suntec City (Winshang). HLA's Hong Kong listing prospectus, as reported, counts Singapore among 11 countries with directly operated stores.",
+   "sources": [
+    "https://sg.linkreit.com/malls/jurong-point/stores/hla/",
+    "https://www.payalebarquarter.com/directory/mall/hla/",
+    "https://www.capitaland.com/sg/en/shop/malls/stores/hla.html",
+    "https://www.jem.sg/store-directory/hla/",
+    "https://m.winshang.com/news639190.html",
+    "https://www.21jingji.com/article/20251129/herald/18fa710369e8e2646b46307986472652.html"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "SG",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2009",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 2 brand stores, Bugis+ and Plaza Singapura, on CapitaLand's directory (read 30 Nov 2026); a third at IMM was still tagged 'Opening Soon' there. The current stores date from Oct 2024. An earlier flagship at ION Orchard opened in Jul 2009 and is reported to have closed in 2014; that date rests on a ministry speech title and was not read in full. The Singapore web store is run by a distributor, Sunlight Sports.",
+   "sources": [
+    "https://www.capitaland.com/sg/en/shop/malls/stores/li-ning.html",
+    "https://www.capitaland.com/sg/malls/imm/en/stores/li-ning.html",
+    "https://www.scribblinggeek.com/index.php/2024/10/21/li-ning-singapore-stores-opening/",
+    "https://sg.lining.studio/"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "SG",
+   "status": "present",
+   "locations": 4,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 4 stores on the malls' own pages (read 30 Nov 2026): Bugis Junction, Westgate, Jewel Changi Airport and Parkway Parade. Others are named only in search results. The brand's Singapore store list could not be read (the site redirects by region). The company says it works with a different business partner in each market; no Singapore operator is named.",
+   "sources": [
+    "https://www.capitaland.com/sg/en/shop/malls/stores/vivaia.html",
+    "https://www.jewelchangiairport.com/en/shop/vivaia.html",
+    "https://www.parkwayparade.com.sg/store-directory/vivaia/",
+    "https://insideretail.com.au/sectors/asia-pacific-in-focus-vivaias-next-big-move-202409"
+   ]
+  },
+  {
+   "chain": "moco",
+   "market": "SG",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2025",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "2 stores per the brand's own Singapore page (read 30 Nov 2026): Raffles City and Jewel Changi Airport; both malls list them. The page also says the Singapore online store has closed. Opened late 2025 at Raffles City (month not confirmed from a page that could be read).",
+   "sources": [
+    "https://en.moco.com/pages/guide-singapore",
+    "https://www.capitaland.com/sg/malls/rafflescity/en/stores/mo-co-.html",
+    "https://www.jewelchangiairport.com/en/shop/mo-co-.html"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "SG",
+   "status": "present",
+   "locations": 4,
+   "first_opened": "2003",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "4 branches on the Singapore company's own site (read 30 Nov 2026): South Bridge Road, Upper Cross Street, Institute of Mental Health and French Road. Medicine hall with clinic. Run since 2003 by Beijing Tong Ren Tang Science Arts (Singapore), a joint venture between Beijing Tongrentang and the Singapore firm Science Arts, not a wholly owned arm.",
+   "sources": [
+    "https://tongrentang.com.sg/index.php?route=information%2Fabout"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One showroom on OPPEIN's own showroom finder (read 30 Nov 2026): 12 Tai Seng Link, visits by appointment. Dealer-run or direct is not stated.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "SG",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2018",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Trades as Shoo Loong Kan / Xiao Long Kan Hotpot. Westgate lists it on the mall's own directory, and a booking platform lists four addresses (Bugis Junction, Smith Street, Orchard Shopping Centre, Westgate) while its text says five, so no count is recorded. First outlet at Smith Street, Chinatown, 2018 (the brand's own page for the opening could not be opened).",
+   "sources": [
+    "https://www.capitaland.com/sg/malls/westgate/en/stores/shoo-loong-kan-.html",
+    "https://www.chope.co/singapore-restaurants/pages/xiaolongkanhotpotlocations"
+   ]
+  },
+  {
+   "chain": "chajiu",
+   "market": "SG",
+   "status": "present",
+   "locations": 2,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "Trades as Jo's Cha 茶救星球. At least 2: Jurong Point (the mall's own page calls it Guangzhou-based and expanding in Singapore) and Junction Nine, Yishun (local directory, reviews to May 2026). Yishun appears to date from about Aug 2024; not confirmed.",
+   "sources": [
+    "https://sg.linkreit.com/malls/jurong-point/stores/jos-cha/",
+    "https://makannorth.com/shop/jos-chayi-shun"
+   ]
+  },
+  {
+   "chain": "mamaxita",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2025-04",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2025-05",
+   "note": "Trades as Xita Lao Tai Tai. One outlet at Bugis+, opened Apr 2025 and described as the chain's first in Southeast Asia (food press, Apr and May 2025). Not re-read against a 2026 source.",
+   "sources": [
+    "https://www.misstamchiak.com/xita-lao-tai-tai-singapore",
+    "https://www.sgfoodonfoot.com/2025/05/xita-lao-tai-tai-bugis-chinas-number-1.html"
+   ]
+  },
+  {
+   "chain": "zhengxin",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2025",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "One outlet with a live tenant page on CapitaLand's directory (Plaza Singapura; read 30 Nov 2026). A second at Paya Lebar Square is no longer in that mall's directory. Open by Apr 2025, when a food blog reported 'a couple of outlets'.",
+   "sources": [
+    "https://www.capitaland.com/sg/en/shop/malls/stores/zhengxin-chickensteak.html",
+    "https://eatbma.blogspot.com/2025/04/chinas-zhengxin-chicken-steak-in.html"
+   ]
+  },
+  {
+   "chain": "toys52",
+   "market": "SG",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2024-09-05",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "Opened 5 Sep 2024 at PLQ Mall (the brand's own news post), an authorized store with a local partner; a second post on 16 Dec 2025 announced a directly operated store at Great World. Which stores are open today could not be confirmed from the malls' own pages on 30 Nov 2026, so no count is recorded.",
+   "sources": [
+    "https://www.52toys.com/news/411",
+    "https://www.52toys.com/news/438",
+    "https://www.capitaland.com/sg/en/shop/malls/stores/52toys.html"
+   ]
   }
  ]
 }
