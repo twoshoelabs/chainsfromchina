@@ -192,7 +192,9 @@ def load_chains():
             if not latin and not zh_runs:
                 continue
             cid = "wl_" + slug(latin[0] if latin else zh_runs[0])
-            if cid in out or cid == "wl_":
+            # A watchlist chain that has since been given a register record (Mumuso, Ilahui and
+            # Insta360 were, on 30 Nov 2026) is the register's chain now, not a second one.
+            if cid in out or cid == "wl_" or cid[3:] in out:
                 continue
             out[cid] = {
                 "id": cid, "name": latin[0] if latin else zh_runs[0],

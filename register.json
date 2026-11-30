@@ -2791,6 +2791,75 @@
    "franchise_available_us": 0,
    "fdd_available": 0,
    "franchise_note": "Chengdu hotpot chain that grew by franchising in China and entered Taiwan through a local agent. The operator of its US restaurants is not identified; the brand's US site has a franchise page, but no US franchise offer or FDD has been confirmed."
+  },
+  "mumuso": {
+   "name": "MUMUSO",
+   "name_intl": "MUMUSO",
+   "name_zh": "木槿生活",
+   "aliases": [
+    "Mumuso",
+    "MUMUSO KOREA",
+    "Mumuso Korea",
+    "木槿生活",
+    "Mumu Family"
+   ],
+   "format": "variety",
+   "global": "China-origin variety and lifestyle retailer, founded in Shanghai in late 2014 (operating company 上海木木生活贸易有限公司; first store Qingdao, Dec 2014) and now giving its global headquarters as Hangzhou. Long marketed with 'Korea' and 'KR' on its signs on the strength of a Korean trademark registration; Korean and Vietnamese press and regulators have described it as a Chinese company selling goods made in China, and some Middle East stores still carried the Korean wording in early 2026. Expands through country master partners; a Dubai branch manages the Middle East and Africa. Its own site claims more than 2,000 stores and partnerships in more than 80 countries and regions (undated, round figures). Largest verified estates abroad: Mexico and the Philippines. No US store.",
+   "operating_model": "franchise",
+   "franchise_available_us": 1,
+   "fdd_available": 0,
+   "franchise_note": "Franchise and country master-partner model worldwide. Has been reported recruiting US franchisees; no US store and no US FDD confirmed."
+  },
+  "ilahui": {
+   "name": "ILAHUI",
+   "name_intl": "ILAHUI",
+   "name_zh": "恋惠优品",
+   "aliases": [
+    "Ilahui",
+    "iLahui",
+    "ILAHUI KOREA",
+    "Ilahui Korea",
+    "恋惠优品",
+    "恋惠",
+    "伊蘭慧"
+   ],
+   "format": "variety",
+   "global": "China-origin fast-fashion variety retailer from Yiwu, Zhejiang: launched in Dec 2015 by the team behind the lingerie chain 都市恋人坊 (operating company 义乌优恋品牌管理有限公司), first company store Mar 2016. Its branding has carried 'Korea'; Korean and Vietnamese press list it among Chinese businesses presenting as Korean. Franchised in China and run abroad by country agents or partners (in Saudi Arabia by the listed bookstore company Abo Moati). Its own site claims 30+ countries; press has cited 1,500+ points of sale in 40+ countries (2025, unattributed). No US store.",
+   "operating_model": "franchise",
+   "franchise_available_us": 1,
+   "fdd_available": 0,
+   "franchise_note": "Franchise in China, country agents abroad. Has been reported recruiting US franchisees; no US store and no US FDD confirmed."
+  },
+  "insta360": {
+   "name": "Insta360",
+   "name_intl": "Insta360",
+   "name_zh": "影石",
+   "aliases": [
+    "Insta360",
+    "影石创新",
+    "影石Insta360",
+    "Arashi Vision"
+   ],
+   "format": "electronics",
+   "global": "Shenzhen maker of 360-degree and action cameras (影石创新科技, founded 2015 by JK Liu; listed on Shanghai's STAR Market in June 2025). Sells mostly through dealers, but also has single-brand Insta360 stores in malls, most of them partner-run under the Insta360 name: its own store locator shows them across Southeast Asia, with flagships in Tokyo and New York (2026). The company speaks of 'dozens of authorized stores across Asia'; a press figure of 300+ brand stores worldwide is unattributed.",
+   "franchise_available_us": 0,
+   "fdd_available": 0,
+   "franchise_note": "Brand stores are partner-run under the Insta360 name; no franchise offer."
+  },
+  "sanfu": {
+   "name": "SANFU",
+   "name_intl": "SANFU",
+   "name_zh": "三福",
+   "aliases": [
+    "Sanfu",
+    "三福百货",
+    "三福时尚"
+   ],
+   "format": "apparel",
+   "global": "Fuzhou fashion and variety chain, founded in Fujian in 1992 (its predecessor was Fuzhou Rongxin Department Store); about 900 to 1,000 stores in China. Began a move abroad in 2025: its first store outside China opened in Jakarta in Dec 2025. Presents itself openly as a Fujian brand. Whether its stores are company-run or franchised is not stated.",
+   "franchise_available_us": 0,
+   "fdd_available": 0,
+   "franchise_note": "No US presence or franchise offer known."
   }
  },
  "entries": [
@@ -16217,6 +16286,325 @@
    "sources": [
     "https://retail-insider.squarespace.com/retail-insider/2018/4/high-end-mattress-company-derucci-expands-in-canada",
     "https://global.derucci.com/shop"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "MX",
+   "status": "present",
+   "locations": 57,
+   "first_opened": "2018-02",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-10",
+   "note": "57 stores in 20 states on MUMUSO Mexico's own store directory (page updated 28 Oct 2026; counted 30 Nov 2026); two entries are unclear. Expansion (4 Nov 2026) put the chain at about 56. First store Feb 2018. Run as Mumuso Mexico. Five 'corners' inside Soriana supermarkets reported in 2021 are not counted.",
+   "sources": [
+    "https://mumusomx.com/directorio-2/",
+    "https://expansion.mx/empresas/2026/11/04/flying-tiger-copenhagen-mexico-tiendas",
+    "https://forbes.com.mx/?p=510382"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "PH",
+   "status": "present",
+   "locations": 37,
+   "first_opened": "2016-03",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 37: MUMUSO Philippines' own site lists 37 locations (read 30 Nov 2026) while its text claims 45 branches. First store Mar 2016 at Farmers Market, Cubao, which the brand calls the start of its expansion abroad.",
+   "sources": [
+    "https://mumuso.ph/"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "AE",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2017-10",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "MUMUSO's UAE site and its Dubai branch, which manages the Middle East and Africa, confirm the market: first Dubai store Oct 2017, Dubai Mall flagship Nov 2019. The site's store list (7 stores in Dubai, Abu Dhabi, Sharjah and Ras Al Khaimah) dates from Jan 2021 and no current total is published, so no count is recorded; the network is larger today.",
+   "sources": [
+    "https://www.mumuso.ae/",
+    "https://www.mumuso.ae/store-locator",
+    "https://www.mumuso.com/news.aspx?category_id=9"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2023-10",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "note": "Entered Oct 2023 with a first flagship, per the brand's own news; later openings include Bali (Jun 2024) and Batam (Dec 2025). No count is published.",
+   "sources": [
+    "https://www.mumuso.com/news.aspx?category_id=9"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "QA",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "A Doha Mall release says MUMUSO launched there on 16 Dec 2024; the brand announced a Qatar signing in Jan 2021. No count, and whether Doha Mall was the first store is not established.",
+   "sources": [
+    "https://www.zawya.com/en/press-release/companies-news/doha-mall-welcomes-exciting-new-tenants-ahead-of-qatar-national-day-tx6w9ha5",
+    "https://www.mumuso.com/news.aspx?category_id=9"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "SA",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "The brand announced a Saudi signing in Jan 2022 and Westfield Jeddah's directory lists MUMUSO as coming soon. No open store could be confirmed from a company or press source; shops under the name are listed in Saudi cities and need a look by hand.",
+   "sources": [
+    "https://www.westfield.com/en/saudi-arabia/jeddah/shops/mumuso/85021",
+    "https://www.mumuso.com/news.aspx?category_id=9"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Traded in Vietnam by 2018 as Mumuso Vietnam Import-Export Co., when the trade ministry found nearly all of its product lines were imported from China. No 2024-2026 source was found, so current trading is not confirmed and no count is recorded.",
+   "sources": [
+    "https://vnbusiness.vn/treo-hang-han-quoc-ban-hang-trung-quoc-mumuso-chi-bi-xu-phat-hanh-chinh.html",
+    "https://vietnamnet.vn/en/mumuso-and-likes-getting-away-with-gentle-fines-E206858.html"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "CA",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2018-01",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "note": "First Canadian store opened Jan 2018 in Kerrisdale, Vancouver, with a second at Aberdeen Centre, Richmond; a first Toronto store followed in mid-2019. The Canadian site could not be opened, so current stores and a count are not confirmed.",
+   "sources": [
+    "https://dailyhive.com/vancouver/mumuso-vancouver-stores",
+    "https://www.blogto.com/fashion_style/2019/07/mumoso-just-opened-first-toronto-location/"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "CA",
+   "status": "present",
+   "locations": 9,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "9 addresses on iLahui Canada's own locations page (read 30 Nov 2026; the page says ten): five in Edmonton, and one each in Nisku, Red Deer, Fort McMurray and Mississauga.",
+   "sources": [
+    "https://www.ilahui.ca/pages/locations"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "SA",
+   "status": "present",
+   "locations": 9,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2021-10",
+   "note": "9 stores as of Oct 2021: the Saudi-listed operator, Abdullah Saad Mohammed Abo Moati for Bookstores Co., announced the Jeddah Park store as its ninth ILAHUI. Nothing later was found. Saudi clients signed in Apr 2016.",
+   "sources": [
+    "https://www.argaam.com/en/article/articledetail/id/1500187",
+    "http://www.ilahui.com/index.action"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "VN",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2016",
+   "precision": "year",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "A Vietnamese client took the country agency in 2016 and the brand claimed 30 stores there by Sep 2017. No 2024-2026 source was found, so current trading is not confirmed and no count is recorded.",
+   "sources": [
+    "http://www.ilahui.com/newsShowf/849.html",
+    "https://vietnamnet.vn/en/mumuso-and-likes-getting-away-with-gentle-fines-E206858.html"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "AE",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "The brand reported five stores opened by its Dubai franchise partner by May 2018. Nothing current was found, so no count is recorded.",
+   "sources": [
+    "http://www.ilahui.com/newsShowf/1220.html"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "ID",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2019-03",
+   "precision": "month",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "A 600 sqm flagship opened in a Bandung mall on 1 Mar 2019, per the brand's own news. Current trading is not confirmed.",
+   "sources": [
+    "http://www.ilahui.com/newsShowf/1562.html"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "PH",
+   "status": "present",
+   "locations": null,
+   "first_opened": "2017-03",
+   "precision": "month",
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Entered in Mar 2017 and had opened 15 shops by 2019, per Korea JoongAng Daily citing Kotra Manila. Current trading is not confirmed and no count is recorded.",
+   "sources": [
+    "https://www.koreajoongangdaily.com/business/hallyu-knockoffs-are-stealing-valuable-image/11275871"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "MX",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Mexico is named among ILAHUI's countries on its own home page, and a signing with Mexican representatives was held on 29 Jul 2018. No store list, operator or count was found.",
+   "sources": [
+    "http://www.ilahui.com/index.action",
+    "http://www.ilahui.com/newsShowf/1346.html"
+   ]
+  },
+  {
+   "chain": "ilahui",
+   "market": "MY",
+   "status": "present",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "low",
+   "reviewed": "2026-11-30",
+   "note": "Malaysia is named among ILAHUI's countries on its own home page and in its 2017-2019 news. No store, operator or count was found.",
+   "sources": [
+    "http://www.ilahui.com/index.action"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "PH",
+   "status": "present",
+   "locations": 23,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "23 stores on Insta360's own store locator (read 30 Nov 2026), every one named Insta360 plus its mall, with no dealers on the Philippine list. Press said more than 30 authorized locations in 2025 with 50 targeted for 2026. The operator is not named.",
+   "sources": [
+    "https://www.insta360.com/support/buy-map?id=146",
+    "https://www.techpinas.com/2026/06/Insta360-Luna-Ultra-Philippines-Launch-More-Stores-Nationwide.html"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "MY",
+   "status": "present",
+   "locations": 10,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "10 stores named 'Insta360 Authorised Store' plus a mall on Insta360's own store locator (read 30 Nov 2026), in Kuala Lumpur, Selangor, Penang and Kuching. Not counted: about 150 dealers on the same list under their own names, and five rows that carry a dealer's name beside the brand's.",
+   "sources": [
+    "https://www.insta360.com/support/buy-map?id=143"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "TH",
+   "status": "present",
+   "locations": 10,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "10 stores under the Insta360 name on its own store locator (read 30 Nov 2026): nine labeled Insta360 Authorised Store plus a mall and one at Dusit Central Park. The other 170 rows are camera dealers and are not counted.",
+   "sources": [
+    "https://www.insta360.com/support/buy-map?id=157"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "SG",
+   "status": "present",
+   "locations": 4,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_as_of": "2026-11",
+   "note": "4 stores labeled Insta360 Authorised Store on its own store locator (read 30 Nov 2026): VivoCity, Plaza Singapura, Suntec City and Jewel Changi. Plaza Singapura was the first, which Insta360 calls an official store. Dealers on the same list are not counted.",
+   "sources": [
+    "https://www.insta360.com/support/buy-map?id=156",
+    "https://www.insta360.com/blog/news/insta360-expands-with-hamburg-store.html"
+   ]
+  },
+  {
+   "chain": "sanfu",
+   "market": "ID",
+   "status": "present",
+   "locations": 2,
+   "first_opened": "2025-12",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-11-30",
+   "locations_floor": true,
+   "locations_as_of": "2026-11",
+   "note": "At least 2: the first store outside China opened in Dec 2025 at Mall Artha Gading, Jakarta (per its IT vendor's releases), and Gandaria City's own directory lists Sanfu. Three more malls are named only on a weak source. SANFU's own site lists no Indonesian stores.",
+   "sources": [
+    "https://en.hd123.com/resource-center/news-information/heading-news/data_677.html",
+    "https://www.gandariacity.co.id/shop/detail/brand/462/sanfu"
    ]
   }
  ]

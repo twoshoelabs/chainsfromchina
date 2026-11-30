@@ -186,8 +186,8 @@
   "dezhuang": {"queries": ["De Zhuang Hotpot 德庄火锅"], "match": ["德庄火锅", "德莊火鍋", "de zhuang hotpot", "de zhuang hot pot"], "weak": ["德庄"]},
   "henjiuyiqian": {"queries": ["Ages Ago 很久以前"], "match": ["很久以前", "ages ago"]},
   "mamaxita": {"queries": ["Mama Xita BBQ", "西塔老太太"], "match": ["mama xita", "xita lao tai tai", "西塔老太太"]},
-  "wl_mumuso": {"queries": ["Mumuso"], "match": ["mumuso"], "note": "Watchlist chain, Miniso-style variety retailer with Malaysian outlets reported. CHECK."},
-  "wl_ilahui": {"queries": ["Ilahui"], "match": ["ilahui"], "note": "Watchlist chain, variety retailer with Malaysian outlets reported. CHECK."},
+  "mumuso": {"queries": ["Mumuso"], "match": ["mumuso", "木槿生活"], "note": "Miniso-style variety chain from Shanghai, often signed 'MUMUSO KOREA'. In the register since 30 Nov 2026."},
+  "ilahui": {"queries": ["Ilahui"], "match": ["ilahui", "恋惠优品"], "note": "Variety chain from Yiwu, often signed 'ILAHUI KOREA'. In the register since 30 Nov 2026."},
   "wl_darryringdr": {"queries": ["Darry Ring"], "match": ["darry ring"]},
   "wl_mingmingverybusy": {"queries": ["零食很忙", "赵一鸣零食"], "match": ["零食很忙", "赵一鸣零食", "趙一鳴零食"], "note": "鸣鸣很忙 is the group; the shopfronts are 零食很忙 and 赵一鸣零食."},
   "wl_zhongjie1946": {"queries": ["中街1946"], "match": ["中街1946"]},
@@ -195,6 +195,8 @@
   "feidachu": {"queries": ["费大厨辣椒炒肉", "Fei Da Chu"], "match": ["费大厨", "費大廚", "fei da chu"], "note": "Singapore run: 'Chef Fei' is a hotel restaurant's chef, not 费大厨."},
   "hibake": {"queries": ["HiBAKE 派悦坊", "派悦坊"], "match": ["派悦坊", "派悅坊"], "weak": ["hibake", "hi bake"], "note": "Hi Bake is an ordinary bakery name; only the Chinese name counts."},
   "icicle": {"queries": ["ICICLE 之禾"], "match": ["之禾"], "weak": ["icicle"], "note": "Icicle is an ordinary word (an ice maker, a food company); only the Chinese name counts."},
-  "nanhotpot": {"queries": ["楠火锅", "Nan Hotpot 楠火锅"], "match": ["楠火锅", "楠火鍋"], "weak": ["nan hotpot", "nan hot pot"], "reject": ["jiang nan", "jiangnan", "江南"], "note": "Regional run: 'Jiang Nan Hotpot' is an unrelated Philippine chain."}
+  "nanhotpot": {"queries": ["楠火锅", "Nan Hotpot 楠火锅"], "match": ["楠火锅", "楠火鍋"], "weak": ["nan hotpot", "nan hot pot"], "reject": ["jiang nan", "jiangnan", "江南"], "note": "Regional run: 'Jiang Nan Hotpot' is an unrelated Philippine chain."},
+  "insta360": {"queries": ["Insta360 Store"], "match": ["insta360 store", "insta360 authorised store", "insta360 authorized store", "insta360 concept store", "insta360 brandshop", "insta360 shop", "影石"], "weak": ["insta360"], "reject": ["sewa", "rental", "repair", "service center", "service centre"], "note": "Camera dealers list Insta360 beside DJI and GoPro in their names; only store wording counts, and a listing named 'Insta360 - <mall>' with nothing else goes to review to be read."},
+  "sanfu": {"queries": ["SANFU 三福", "Sanfu"], "match": ["三福时尚", "三福百货", "sanfu mall"], "weak": ["sanfu", "三福"], "reject": ["plastic", "farm", "textile", "automotive", "lou", "huoguo", "temple", "宫", "卤"], "note": "三福 and San Fu are common names for temples, restaurants and factories; a mall store reads 'SANFU <mall>' and is sent to review to be read."}
  }
 }
