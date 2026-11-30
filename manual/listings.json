@@ -1463,6 +1463,22 @@
    "ir": "https://cm.tongrentang.com/en/",
    "note": "State-owned Tong Ren Tang (Group). Flagship China A-share = China Beijing Tong Ren Tang (SSE:600085); Tong Ren Tang Technologies = HKEX:1666; the overseas/US stores run under Beijing Tong Ren Tang Chinese Medicine = HKEX:3613 (the accessible exposure).",
    "sisters": []
+  },
+  "insta360": {
+   "status": "listed",
+   "tickers": [
+    "SSE:688775"
+   ],
+   "exchange": "SSE",
+   "relationship": "brand-is-listco",
+   "group": null,
+   "group_zh": null,
+   "china_a_share": true,
+   "us_inaccessible": true,
+   "disclosure": "http://www.cninfo.com.cn",
+   "ir": "",
+   "note": "Arashi Vision 影石创新科技 (Shenzhen); Shanghai STAR Market, listed 11 Jun 2025.",
+   "sisters": []
   }
  }
 }
