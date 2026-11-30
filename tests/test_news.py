@@ -1,5 +1,5 @@
 """
-The news ledger holds three streams in one file, and the thing that must never slip is the gate:
+The news ledger holds four streams in one file, and the thing that must never slip is the gate:
 a filing's US read-out is Pro, a held item is invisible, and the public file carries only
 allowlisted fields. These checks pin the rules and the gate.
 
@@ -63,32 +63,56 @@ def main():
     check("a mention needs the story's URL", has(dict(mention, url=""), "carries the URL"), True)
     check("a mention says how the site was used", has(dict(mention, how="seen"), "how must be"), True)
 
+    # --- entry announcements: a brand coming to the US is news, and may not be tracked yet ---
+    newcomer = [{"name": "Example Tea", "name_zh": "示例茶"}]
+    entry = base(topic="entry", chains=[], brands=newcomer, url="https://example.com/e")
+    check("an entry announcement may name an untracked brand", problems(entry), [])
+    check("...and may name a tracked chain as well", problems(dict(entry, chains=["haidilao"])), [])
+    check("an entry item still names someone", has(dict(entry, brands=[]), "names at least one chain"), True)
+    check("only an entry item may rely on brands", has(dict(entry, topic="theme"), "brands is for"), True)
+    check("a brand needs a name", has(dict(entry, brands=[{"name_zh": "示例茶"}]), "brands must be"), True)
+
+    # --- China-side sources: what is said inside China about a chain's US plans or status ---
+    china = base(stream="china", tier="pro", lang="zh", chains=["haidilao"], source_kind="media",
+                 us="What the article says about the US.", url="https://example.com/c")
+    check("a well-formed china item is clean", problems(china), [])
+    check("a china item can never be public", has(dict(china, tier="public"), "always tier 'pro'"), True)
+    check("a china item says where it comes from", has(dict(china, source_kind="rumor"), "source_kind"), True)
+    check("a china item must say what it says about the US", has(dict(china, us=""), "about the US"), True)
+    check("a china item may be about an untracked brand", problems(dict(china, chains=[], brands=newcomer)), [])
+
     check("same citation, same id", news.item_id(base()), news.item_id(base(summary="edited")))
 
     # --- the gate ---
     held = base(url="https://example.com/held", status="held")
     pro_chain = base(url="https://example.com/pro", tier="pro", note="internal")
-    ledger = {"items": [base(), held, pro_chain, filing, mention]}
+    ledger = {"items": [base(), held, pro_chain, filing, mention, entry, china]}
     pub = news.select(ledger, tier="public")
     pro = news.select(ledger, tier="pro")
     check("public sees only public + published", sorted(x["url"] for x in pub),
-          ["https://example.com/a", "https://example.com/m"])
-    check("pro adds the filing and the Pro-held chain item", len(pro), 4)
+          ["https://example.com/a", "https://example.com/e", "https://example.com/m"])
+    check("pro adds the filing, the china item and the Pro-held chain item", len(pro), 6)
+    check("an entry item keeps its brands on the public slice",
+          [x.get("brands") for x in pub if x["url"] == "https://example.com/e"], [newcomer])
     check("a held item is invisible at every tier",
           any(x["url"] == "https://example.com/held" for x in pub + pro), False)
     check("public items carry only allowlisted fields",
           all(set(x) <= set(news.PUBLIC_FIELDS) for x in pub), True)
     check("no Pro field reaches the public slice",
-          any(k in x for x in pub for k in ("us", "note", "tier", "period")), False)
+          any(k in x for x in pub for k in ("us", "note", "tier", "period", "source_kind")), False)
     check("per-chain filter", [x["stream"] for x in news.select(ledger, tier="pro", chain="miniso")],
           ["filing"])
+    check("a chain's Pro slice carries its China-side items",
+          sorted(x["stream"] for x in news.select(ledger, tier="pro", chain="haidilao")), ["china"])
 
     tmp = Path(tempfile.mkdtemp())
     out = news.export(tmp, ledger)
     written = json.loads((tmp / "news.json").read_text(encoding="utf-8"))
-    check("export counts", out, {"items": 2, "chain": 1, "mention": 1})
+    check("export counts", out, {"items": 3, "chain": 2, "entry": 1, "mention": 1})
     check("the exported file never contains a filing's US read-out",
           "What the report says about the US." in json.dumps(written), False)
+    check("the exported file never contains a China-side read-out",
+          "What the article says about the US." in json.dumps(written), False)
 
     # add(): validates, derives the id, replaces on re-add
     path = tmp / "ledger.json"

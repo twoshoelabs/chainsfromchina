@@ -1,27 +1,37 @@
 """
 The news ledger — dated reports ABOUT the tracked chains and about this project, accumulated over time.
 
-Three streams, one ledger, because they share a shape (who published what, when, about which chain)
+Four streams, one ledger, because they share a shape (who published what, when, about which chain)
 and differ only in who may see them:
 
   chain     News relevant to an individual chain that is NOT a new-outlet announcement: a special
             offering, a collaboration, a themed store, a promotion, a brand move at its US stores.
-            For general users. Public by default.
+            Also a chain's announced ENTRY into the US (topic 'entry'), which may be about a brand
+            that is not tracked yet. For general users. Public by default.
   filing    A quarterly / interim / annual report, results release or earnings call (English or
             Chinese) INSOFAR AS IT MENTIONS THE US. Each item carries `us`: our summary of what the
             document says about the chain's US presence, plans and operations. Pro only, always.
+  china     A source published INSIDE CHINA that says something about a chain's US expansion plans
+            or status: a primary source (company announcement, exchange notice, the brand's official
+            account) or a media article (trade or business press). Each item carries `us`: our
+            summary of what it says about the US. Pro only, always. A periodic report stays a
+            `filing` whatever its language.
   mention   A news story that quotes or references chainsfromchina.com. Public by default.
 
-New-outlet news is deliberately out of scope here: an opening is a census fact (sightings / events),
-not a news item.
+One more store opening is deliberately out of scope here: an opening is a census fact (sightings /
+events), not a news item. A brand announcing that it is coming to the US at all is news ('entry').
+
+WHO AN ITEM IS ABOUT. `chains` lists tracked chain ids. A brand with no record yet (an announced
+entrant on a watchlist) goes in `brands` instead, as {"name": ..., "name_zh": ...}; only an 'entry'
+chain item or a china item may rely on `brands` alone.
 
 WHAT IS STORED. Citation metadata plus OUR OWN summary. Never the article text: that is copyrighted
 and belongs, if kept at all, in the git-ignored source library (`sources.py`); an item may point at
 it through `source_id`. A `quote` is optional, short, and attributed by the citation itself.
 
 THE GATE. Two independent switches decide what reaches the public site:
-  tier    'public' or 'pro'. A filing is always 'pro'. A chain item may be marked 'pro' when the owner
-          wants it kept as intelligence rather than shown.
+  tier    'public' or 'pro'. A filing or china item is always 'pro'. A chain item may be marked 'pro'
+          when the owner wants it kept as intelligence rather than shown.
   status  'published', 'held' or 'rejected'. Anything a routine finds, and anything not yet looked at
           by the owner, is 'held'. Only 'published' items are ever exported.
 `export()` writes ONLY public + published items, field by field from an allowlist, so a Pro summary
@@ -29,8 +39,8 @@ cannot leak into map/data even if the item shape grows. Pro items ride the tier 
 
 WHERE IT LIVES. Two files, split by tier, because the repository is public on GitHub:
   manual/news.json   public-tier items (committed). Held public items wait here too.
-  pro/news.json      Pro-tier items (git-ignored, on this machine only): filings' US read-outs and
-                     chain items kept as intelligence. A Pro item in the committed file is an error.
+  pro/news.json      Pro-tier items (git-ignored, on this machine only): filings' and China-side
+                     sources' US read-outs, and chain items kept as intelligence. A Pro item in the committed file is an error.
 `load()` reads both as one ledger and `save()` files each item by its tier, so callers never choose.
 
 `python -m chain_atlas news [--chain X] [--stream S] [--held]`, `news validate`,
@@ -45,12 +55,15 @@ _ROOT = Path(__file__).resolve().parents[1]
 NEWS_PATH = _ROOT / "manual" / "news.json"       # public-tier items, committed
 PRO_PATH = _ROOT / "pro" / "news.json"           # Pro-tier items, git-ignored (never on GitHub)
 
-STREAMS = ("chain", "filing", "mention")
+STREAMS = ("chain", "filing", "china", "mention")
 TIERS = ("public", "pro")
 STATUSES = ("published", "held", "rejected")
-# What a chain item is about. 'expansion' covers plans and strategy, not individual openings.
+# What a chain item is about. 'expansion' covers plans and strategy of a chain already in the US,
+# not individual openings. 'entry' is a brand announcing that it is coming to the US.
 TOPICS = ("offering", "collaboration", "theme", "promotion", "brand", "operations", "expansion",
-          "legal", "other")
+          "entry", "legal", "other")
+# Where a china item comes from: the company itself, or the press.
+SOURCE_KINDS = ("primary", "media")
 DOC_TYPES = ("quarterly", "interim", "annual", "call", "prospectus", "other")
 MENTION_HOW = ("quoted", "cited", "linked", "data_used")
 LANGS = ("en", "zh")
@@ -60,9 +73,10 @@ SUMMARY_MAX = 600          # a summary is a pointer to the report, not a substit
 QUOTE_MAX_WORDS = 15
 
 # The only fields a public item may carry into map/data. Everything else stays behind.
-PUBLIC_FIELDS = ("id", "stream", "chains", "date", "publisher", "author", "title", "url", "lang",
-                 "topic", "summary", "summary_zh", "how", "quote")
-PRO_FIELDS = PUBLIC_FIELDS + ("tier", "doc_type", "period", "us", "us_relevant", "note", "source_id")
+PUBLIC_FIELDS = ("id", "stream", "chains", "brands", "date", "publisher", "author", "title", "url",
+                 "lang", "topic", "summary", "summary_zh", "how", "quote")
+PRO_FIELDS = PUBLIC_FIELDS + ("tier", "doc_type", "period", "source_kind", "us", "us_relevant", "note",
+                              "source_id")
 
 
 def item_id(item: dict) -> str:
@@ -144,8 +158,9 @@ def validate(d: dict | None = None, chains: set | None = None) -> list:
     arguments: d — the loaded ledger (defaults to manual/news.json); chains — the known chain ids
                (defaults to known_chains(); injectable for tests)
     returns:   a list of problem strings, empty when clean
-    other:     The rules that matter most are the gate rules: a filing is Pro and says what the
-               document says about the US; a public chain item is about the chain's US business.
+    other:     The rules that matter most are the gate rules: a filing or china item is Pro and says
+               what the source says about the US; a public chain item is about the chain's US
+               business.
     """
     errs = misfiled() if d is None else []
     d = d if d is not None else load()
@@ -187,8 +202,20 @@ def validate(d: dict | None = None, chains: set | None = None) -> list:
             if c not in chains:
                 errs.append(f"{at}: unknown chain {c!r}")
 
+        bs = it.get("brands") or []
+        if not isinstance(bs, list) or any(
+                not isinstance(b, dict) or not str(b.get("name") or "").strip()
+                or set(b) - {"name", "name_zh"} for b in bs):
+            errs.append(f"{at}: brands must be a list of {{name, name_zh}} with a name")
+            bs = []
+
         s = it["stream"]
-        if s in ("chain", "filing") and not cs:
+        # An untracked brand may stand in for a chain id only where the item is about a brand that
+        # is not in the US yet: an entry announcement, or a China-side source.
+        by_brand = bool(bs) and (s == "china" or (s == "chain" and it.get("topic") == "entry"))
+        if bs and not by_brand:
+            errs.append(f"{at}: brands is for an 'entry' chain item or a china item")
+        if s in ("chain", "filing", "china") and not cs and not by_brand:
             errs.append(f"{at}: a {s} item names at least one chain")
         if s == "chain":
             if it.get("topic") not in TOPICS:
@@ -207,6 +234,13 @@ def validate(d: dict | None = None, chains: set | None = None) -> list:
                 errs.append(f"{at}: a filing item names its period")
             if not str(it.get("us") or "").strip():
                 errs.append(f"{at}: a filing item says what the document says about the US")
+        elif s == "china":
+            if it.get("tier") != "pro":
+                errs.append(f"{at}: a china item is always tier 'pro'")
+            if it.get("source_kind") not in SOURCE_KINDS:
+                errs.append(f"{at}: source_kind must be one of {SOURCE_KINDS}")
+            if not str(it.get("us") or "").strip():
+                errs.append(f"{at}: a china item says what the source says about the US")
         elif s == "mention":
             if it.get("how") not in MENTION_HOW:
                 errs.append(f"{at}: how must be one of {MENTION_HOW}")
@@ -290,20 +324,51 @@ def select(d: dict | None = None, tier: str = "public", chain: str | None = None
     return out
 
 
+def chain_names(ids, out_dir: Path) -> dict:
+    """
+    name:      chain_names
+    purpose:   Display names for the chains the exported items mention, so the landing-page feed
+               needs no second, larger data file.
+    arguments: ids — chain ids; out_dir — map/data (its stores.json says which chains have a page)
+    returns:   {chain_id: {"name", "name_zh", "page"}}; `page` is true when the chain has US stores
+               and therefore a /chain/<id>/ page to link to
+    """
+    with_page = {}
+    try:
+        meta = json.loads((Path(out_dir) / "stores.json").read_text(encoding="utf-8")).get("meta", {})
+        with_page = dict(meta.get("chains") or {})
+        with_page.update({b["chain_id"]: b for b in meta.get("blocked") or [] if b.get("chain_id")})
+    except (OSError, ValueError):
+        pass
+    try:
+        reg = json.loads((_ROOT / "register.json").read_text(encoding="utf-8")).get("chains", {})
+    except (OSError, ValueError):
+        reg = {}
+    out = {}
+    for c in sorted(set(ids)):
+        info = with_page.get(c) or reg.get(c) or {}
+        out[c] = {"name": info.get("name") or c, "name_zh": info.get("name_zh") or None,
+                  "page": c in with_page}
+    return out
+
+
 def export(out_dir: Path, d: dict | None = None) -> dict:
     """
     name:      export
     purpose:   Write the public news file the site reads.
     arguments: out_dir — map/data; d — the ledger (defaults to manual/news.json)
-    returns:   {"items": n, "chain": n, "mention": n}
-    effects:   Writes out_dir/news.json holding public + published items only.
+    returns:   {"items": n, "chain": n, "entry": n, "mention": n} ('entry' is part of 'chain')
+    effects:   Writes out_dir/news.json holding public + published items only, plus `names`: the
+               display name of every chain those items mention.
     """
     items = select(d, tier="public")
     Path(out_dir).mkdir(parents=True, exist_ok=True)
+    names = chain_names([c for x in items for c in x.get("chains") or []], Path(out_dir))
     (Path(out_dir) / "news.json").write_text(
-        json.dumps({"items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+        json.dumps({"items": items, "names": names}, ensure_ascii=False, indent=1), encoding="utf-8")
     return {"items": len(items),
             "chain": sum(1 for x in items if x["stream"] == "chain"),
+            "entry": sum(1 for x in items if x.get("topic") == "entry"),
             "mention": sum(1 for x in items if x["stream"] == "mention")}
 
 
@@ -325,5 +390,6 @@ def report(d: dict | None = None, chain: str | None = None, stream: str | None =
     for it in sorted(items, key=lambda x: str(x.get("date")), reverse=True):
         flag = "" if it.get("status") == "published" else f" [{it.get('status')}]"
         print(f"  {it.get('date'):10} {it.get('stream'):8} {it.get('tier'):6} "
-              f"{','.join(it.get('chains') or []) or '-':14} {str(it.get('title'))[:60]}{flag}")
+              f"{','.join((it.get('chains') or []) + [b['name'] for b in it.get('brands') or []]) or '-':14} "
+              f"{str(it.get('title'))[:60]}{flag}")
         print(f"             {it.get('publisher')}" + (f" · {it.get('url')}" if it.get("url") else ""))

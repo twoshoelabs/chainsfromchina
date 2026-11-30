@@ -264,6 +264,7 @@
  "news.topic.brand": "品牌",
  "news.topic.operations": "运营",
  "news.topic.expansion": "扩张",
+ "news.topic.entry": "进入美国",
  "news.topic.legal": "法律",
  "chain.kv.first": "美国首店",
  "chain.kv.ussite": "美国官网",
@@ -563,5 +564,9 @@
  "c.ok.chain": "谢谢——你推荐的品牌已送交审核。",
  "c.foot.1": "<strong>中国连锁在美门市</strong>是一个独立的商业项目，与本站所列任何公司均无关联。",
  "centers.cap.novo": "<strong style=\"color:var(--ink)\">Novo Marketplace（波士顿·奥尔斯顿）</strong>——同一美食广场内，茉莉奶白、库迪咖啡与正新鸡排同场经营，一张照片即是共址聚集的写照。",
- "centers.cap.ellicott": "<strong style=\"color:var(--ink)\">埃利科特城（马里兰州）</strong> — 鱼你在一起（Yonny）与十秒到共用同一排商铺门面（10040）：两家中国品牌同框。"
+ "centers.cap.ellicott": "<strong style=\"color:var(--ink)\">埃利科特城（马里兰州）</strong> — 鱼你在一起（Yonny）与十秒到共用同一排商铺门面（10040）：两家中国品牌同框。",
+ "home.news.eyebrow": "相关报道",
+ "home.news.h2": "这些连锁品牌在美国的动向，以及下一批来美的品牌。",
+ "home.news.ctx": "有关本普查所收录连锁品牌以及宣布进入美国的品牌的报道，由我们摘要并链接至原出处。",
+ "home.js.news.older": "更早的 {n} 条"
 }

@@ -10,21 +10,24 @@ The repository is public, so the ledger is two files split by tier:
 | file | holds | in git |
 |---|---|---|
 | [`manual/news.json`](../manual/news.json) | public-tier items, including held ones awaiting approval | yes |
-| `pro/news.json` | Pro-tier items: every filing, and chain items kept as intelligence | no (git-ignored, this machine only) |
+| `pro/news.json` | Pro-tier items: every filing, every China-side source, and chain items kept as intelligence | no (git-ignored, this machine only) |
 
 `news.load()` reads both as one ledger and `news.save()` files each item by its tier. `news validate`
 fails if a Pro item is found in the committed file. The private file has no backup beyond this
 machine yet; a proper private home for Pro material is an open decision (see [todo.md](todo.md)).
 
-## The three streams
+## The four streams
 
 | stream | what it holds | who sees it |
 |---|---|---|
-| `chain` | News about one chain that is **not** a new-outlet announcement: a special offering, a collaboration, a themed store, a promotion, a brand move at its US stores | General users (public), unless the owner marks an item Pro |
+| `chain` | News about one chain that is **not** a new-outlet announcement: a special offering, a collaboration, a themed store, a promotion, a brand move at its US stores. Also a brand's announced **entry** into the US (topic `entry`) | General users (public), unless the owner marks an item Pro |
 | `filing` | Quarterly, interim and annual reports, results releases and earnings calls, in English or Chinese, **insofar as they mention the US**. Each item's `us` field is our summary of what the document says about US presence, plans and operations | Pro only, always |
+| `china` | Sources published **inside China** that say something about a chain's US expansion plans or status: primary sources (company announcements, exchange notices, the company's own releases) and media articles (business and trade press). Each item's `us` field is our summary of what it says about the US. A periodic report stays a `filing` whatever its language | Pro only, always |
 | `mention` | News stories that quote or reference chainsfromchina.com | General users (public) |
 
-New-outlet news stays out: an opening is a census fact (sightings, events), not a news item.
+One more store opening stays out: an opening is a census fact (sightings, events), not a news item.
+A brand announcing that it is coming to the US at all is news: topic `entry` (owner ruling,
+30 Nov 2026). An entry item is about a brand with no US store yet, or its very first one.
 
 ## What an item stores
 
@@ -32,12 +35,16 @@ Citation metadata (`date`, `publisher`, `author`, `title`, `url`, `lang`) plus *
 `summary`, and optionally `summary_zh` for the /zh/ site (English is shown when it is absent). Never
 the article text. An optional `quote` is capped at 15 words. Stream-specific fields:
 
-- `chain`: `topic` (offering, collaboration, theme, promotion, brand, operations, expansion, legal,
-  other) and `us_relevant` (true or false).
+- `chain`: `topic` (offering, collaboration, theme, promotion, brand, operations, expansion, entry,
+  legal, other) and `us_relevant` (true or false).
+- `china`: `source_kind` (primary or media) and `us`.
 - `filing`: `doc_type` (quarterly, interim, annual, call, prospectus, other), `period`, and `us`.
 - `mention`: `how` (quoted, cited, linked, data_used); `url` is required.
 
-`chains` lists the chain ids the item is about (required for `chain` and `filing`). `note` is an
+`chains` lists the chain ids the item is about (required for `chain`, `filing` and `china`). A brand
+with no record yet, such as an announced entrant, goes in `brands` instead, as
+`{"name": ..., "name_zh": ...}`; only an `entry` chain item or a `china` item may rely on `brands`
+alone. `note` is an
 internal remark and `source_id` can point at the git-ignored source library where the full document
 is kept.
 
@@ -45,7 +52,7 @@ is kept.
 
 Two switches decide what reaches the site:
 
-- `tier`: `public` or `pro`. A filing is always `pro`. A public chain item must be about the
+- `tier`: `public` or `pro`. A filing or a China-side source is always `pro`. A public chain item must be about the
   chain's US business; news about a tracked chain elsewhere is kept as `pro` context.
 - `status`: `published`, `held` or `rejected`. Anything a routine finds, and anything the owner has
   not approved, is `held`.
@@ -72,21 +79,32 @@ report updates it.
 
 ## Where it shows
 
+- **Landing page.** `index.html` has an "In the news" section (`#newsfeed`, after the map) fed by
+  `data/news.json`: every public `chain` item, entry announcements included, newest first; five on
+  the page and up to fifteen more behind a fold. Each row names the chains (linked to their pages)
+  or the untracked brand. The export adds a `names` map to the file so the feed needs no other data.
+  No items, no section.
 - **Chain pages.** `chain.html` reads `data/news.json` and renders an "In the news" section (after
   the About and listing sections) from the chain's public `chain` items: date, publisher, topic, the
   linked title and our summary. No items, no section. `scripts/prerender_chains.py` bakes the same
   citations into the static body of `/chain/<id>/` for crawlers.
 - **Method page.** `method.html` has an "In the press" section (`#press`) listing `mention` items.
   It stays hidden until there is at least one.
-- **Pro.** `export-tier pro` gives each brand a `news` list that includes filings with their `us`
-  read-out.
+- **Pro.** `export-tier pro` gives each brand a `news` list that includes filings and China-side
+  sources with their `us` read-outs. A China-side item about an untracked brand has no brand slice
+  to ride yet.
 
 ## Discovery
 
-A weekly cloud routine, "CFC News Sweep" (Mondays 02:00 UTC), searches all three streams and reads
-new company reports for their US passages. It is read-only: it sends a push notification and
+Two weekly cloud routines. "CFC China Press Sweep" (Thursdays 02:00 UTC) reads what is published
+inside China about the chains' US plans and status (`china` items) and proposes public `entry`
+items for brands announcing a US entry when an English-language or brand-official source exists;
+its prompt is kept in [china_press_routine_prompt.md](china_press_routine_prompt.md).
+
+"CFC News Sweep" (Mondays 02:00 UTC) searches the `chain`, `filing` and `mention` streams and reads
+new company reports for their US passages. Both are read-only: each sends a push notification and
 returns the proposed items as JSON, each `held`. Nothing reaches the ledger until a person adds it
-with `news.add()` and approves it with `news publish <id>`. Its prompt is kept in
-[news_routine_prompt.md](news_routine_prompt.md). The routine sees only the committed file, so it
-cannot tell which filings are already in the private file; `news.add()` replaces by id, so a repeat
+with `news.add()` and approves it with `news publish <id>`. The News Sweep's prompt is kept in
+[news_routine_prompt.md](news_routine_prompt.md). A routine sees only the committed file, so it
+cannot tell which Pro items are already in the private file; `news.add()` replaces by id, so a repeat
 does no harm.

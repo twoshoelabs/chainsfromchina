@@ -118,6 +118,22 @@
 
   /* ---------- Map ---------- */
   #mapsec { padding:28px 0 32px; border-bottom:1px solid var(--ink); }
+  /* News feed: a ruled list, one report per row (date and source on the left, the report on the right). */
+  #newsfeed { padding:28px 0 30px; border-bottom:1px solid var(--ink); }
+  .newsfeed { list-style:none; margin:18px 0 0; padding:0; border-top:3px solid var(--ink); }
+  .newsfeed li { display:flex; flex-wrap:wrap; gap:4px 28px; padding:14px 0; border-bottom:1px solid var(--ink); }
+  .newsfeed .nf-meta { flex:0 0 190px; font-size:13px; line-height:1.45; color:var(--muted); }
+  .newsfeed .nf-meta b { display:block; font-weight:600; color:var(--ink); }
+  .newsfeed .nf-tag { display:inline-block; margin-top:5px; padding:1px 7px; border:1.5px solid var(--ink); font-size:12px; font-weight:600; color:var(--ink); }
+  .newsfeed .nf-tag.entry { border-color:var(--accent-text); color:var(--accent-text); }
+  .newsfeed .nf-body { flex:1 1 420px; min-width:0; max-width:760px; }
+  .newsfeed .nf-who { margin:0 0 3px; font-size:13px; font-weight:600; }
+  .newsfeed .nf-who .zh { font-family:var(--zh); font-weight:500; color:var(--muted); }
+  .newsfeed .nf-title { margin:0 0 4px; font-size:17px; font-weight:700; line-height:1.3; }
+  .newsfeed .nf-title a { text-underline-offset:3px; }
+  .newsfeed .nf-sum { margin:0; font-size:15px; line-height:1.5; color:var(--ink-2); }
+  .nf-more { margin-top:12px; } .nf-more summary { cursor:pointer; font-size:14px; font-weight:600; }
+  .nf-more .newsfeed { margin-top:12px; }
   .maphead { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:12px 24px; margin-bottom:18px; }
   .maphead h2 { font-size:clamp(30px,3vw,42px); font-weight:400; letter-spacing:-0.04em; line-height:1; }
   .seg { display:inline-flex; border:1.5px solid var(--ink); }
@@ -484,6 +500,20 @@
         <p id="method" data-i18n="home.map.method">National view. Zooming in replaces clusters with brand-logo pins. For a breakdown by state, the <a href="states.html">by-state view</a> lists every state.</p>
       </div>
     </div>
+  </section>
+
+  <!-- NEWS · reports about the chains in the census and about brands announcing a US entry.
+       Filled from data/news.json (approved public items only); hidden while there are none. -->
+  <section id="newsfeed" hidden>
+    <div class="photohead">
+      <div>
+        <p class="seclabel red" data-i18n="home.news.eyebrow">In the news</p>
+        <h2 class="find sm" data-i18n="home.news.h2">What these chains are doing in the US, and who is coming next.</h2>
+      </div>
+      <p class="ctx" data-i18n="home.news.ctx">Reports about the chains in this census and about brands announcing a US entry, summarized by us and linked to the publisher.</p>
+    </div>
+    <ul class="newsfeed" id="nf-rows"></ul>
+    <details class="nf-more" id="nf-more" hidden><summary id="nf-more-sum"></summary><ul class="newsfeed" id="nf-rest"></ul></details>
   </section>
 
   <!-- PHOTO · There and here (placeholder until images arrive) -->
@@ -886,6 +916,55 @@ function animateGrandTotal(outlets, prevTotal){
     '<figure><div class="ph-frame r32">' +
     '<img src="photos/' + s.f + '" alt="' + s.alt + '" loading="lazy"></div>' +
     '<figcaption><b>' + s.chain + '</b>, ' + s.city + '<br><span class="meta">' + sCredit(s) + '</span></figcaption></figure>').join('');
+})();
+</script>
+<!-- News feed (self-contained; data/news.json holds approved public items only, see chain_atlas/news.py).
+     Shows reports about tracked chains' US business and US-entry announcements, newest first. Each row
+     is a citation plus OUR summary, linked to the publisher; article text is never reproduced. -->
+<script>
+(async function () {
+  const DATAV = window.CFC_DATA_V || '';
+  let d; try { d = await fetch('data/news.json' + DATAV).then(r => r.json()); } catch (e) { return; }
+  const items = ((d && d.items) || []).filter(n => n.stream === 'chain')
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const sec = document.getElementById('newsfeed');
+  if (!sec || !items.length) return;
+  const t = window.t || function (k, en, v) { return en.replace(/\{(\w+)\}/g, function (_, n) { return v[n]; }); };
+  const zh = window.CFC_LANG === 'zh';
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+  const TOPIC = { offering:'Offering', collaboration:'Collaboration', theme:'Themed store', promotion:'Promotion',
+    brand:'Brand', operations:'Operations', expansion:'Expansion', entry:'US entry', legal:'Legal' };
+  const names = (d && d.names) || {};
+  // Dates are plain YYYY-MM-DD (or YYYY-MM) strings, formatted in UTC so the reader's zone cannot shift them.
+  const date = s => {
+    const p = String(s || '').split('-').map(Number);
+    if (!p[0] || !p[1]) return '';
+    return new Date(Date.UTC(p[0], p[1] - 1, p[2] || 1)).toLocaleDateString(zh ? 'zh-CN' : 'en-US',
+      Object.assign({ year:'numeric', month:'short', timeZone:'UTC' }, p[2] ? { day:'numeric' } : {}));
+  };
+  const zhName = z => z ? ' <span class="zh" lang="zh-Hans">' + esc(z) + '</span>' : '';
+  const who = n => (n.chains || []).map(c => {
+      const m = names[c] || { name: c };
+      return (m.page ? '<a href="chain/' + esc(c) + '/">' + esc(m.name) + '</a>' : esc(m.name)) + zhName(m.name_zh);
+    }).concat((n.brands || []).map(b => esc(b.name) + zhName(b.name_zh))).join(zh ? '、' : ', ');
+  const row = n => {
+    const topic = TOPIC[n.topic] ? t('news.topic.' + n.topic, TOPIC[n.topic]) : '';
+    const sum = (zh && n.summary_zh) ? n.summary_zh : n.summary;
+    const title = n.url ? '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a>' : esc(n.title);
+    return '<li><div class="nf-meta"><b>' + date(n.date) + '</b>' + esc(n.publisher || '') +
+      (topic ? '<br><span class="nf-tag' + (n.topic === 'entry' ? ' entry' : '') + '">' + esc(topic) + '</span>' : '') + '</div>' +
+      '<div class="nf-body">' + (who(n) ? '<p class="nf-who">' + who(n) + '</p>' : '') +
+      '<p class="nf-title">' + title + '</p>' + (sum ? '<p class="nf-sum">' + esc(sum) + '</p>' : '') + '</div></li>';
+  };
+  const TOP = 5, MAX = 20;                     // five on the page, up to fifteen more behind a fold
+  document.getElementById('nf-rows').innerHTML = items.slice(0, TOP).map(row).join('');
+  const rest = items.slice(TOP, MAX);
+  if (rest.length) {
+    document.getElementById('nf-rest').innerHTML = rest.map(row).join('');
+    document.getElementById('nf-more-sum').textContent = t('home.js.news.older', '{n} earlier', { n: rest.length });
+    document.getElementById('nf-more').hidden = false;
+  }
+  sec.hidden = false;
 })();
 </script>
 <!-- China-origin share of new mall openings (self-contained; data/mall_openings.json).

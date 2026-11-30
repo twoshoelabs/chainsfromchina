@@ -549,7 +549,7 @@ const STATE_NAMES = { AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'Ca
 // collaboration, a themed store). Each row is a citation plus OUR summary, linked to the publisher;
 // the article text itself is never reproduced. Newest first; older rows fold into a <details>.
 const NEWS_TOPIC = { offering:'Offering', collaboration:'Collaboration', theme:'Themed store',
-  promotion:'Promotion', brand:'Brand', operations:'Operations', expansion:'Expansion', legal:'Legal' };
+  promotion:'Promotion', brand:'Brand', operations:'Operations', expansion:'Expansion', entry:'US entry', legal:'Legal' };
 function newsDate(s) {
   const p = String(s || '').split('-').map(Number);
   if (!p[0] || !p[1]) return '';
