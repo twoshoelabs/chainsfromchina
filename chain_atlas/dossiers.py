@@ -8,14 +8,14 @@ PROVENANCE. Every item carries `as_of` + `source` (and a `source_url` where ther
 fabricated — an unknown field is absent. First-party / official / filings / reputable press /
 licensed sources only, never review/delivery/aggregator platforms.
 
-DATA: manual/dossiers.json (curated, version-controlled). PRO ONLY — never written to the public
+DATA: pro/dossiers.json (curated; version-controlled in the PRIVATE Pro repository, see docs/pro_private.md). PRO ONLY — never written to the public
 map/data; it rides the Pro export. `python -m chain_atlas dossiers` validates and summarizes. See
 china_stores.py (the sibling counts store) and [[cfc-analytics-paywall]].
 """
 import json
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parents[1] / "manual" / "dossiers.json"
+PATH = Path(__file__).resolve().parents[1] / "pro" / "dossiers.json"
 
 LIST_FIELDS = ("popular_items", "flagship_outlets", "notes")
 

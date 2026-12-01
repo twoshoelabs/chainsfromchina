@@ -1,5 +1,5 @@
 """
-US LANDING intelligence (Pro / intelligence tier). Reads manual/pro_landing.json and reports:
+US LANDING intelligence (Pro / intelligence tier). Reads pro/pro_landing.json and reports:
 
   * landing-readiness scores — 7 weighted 0-5 dimensions roll up to a 0-100 score + A-F grade,
   * non-compete store-count caps — a realistic US ceiling vs the outlets that currently exist.
@@ -16,7 +16,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "manual" / "pro_landing.json"
+DATA = ROOT / "pro" / "pro_landing.json"
 GEOJSON = ROOT / "map" / "data" / "stores.geojson"
 
 DIMS = ["entry_model", "fdd_discipline", "territory_protection", "supply_chain",

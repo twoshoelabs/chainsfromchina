@@ -130,7 +130,7 @@ def queue(con, include_resolved: bool = False, resolved_path: str = VERDICT_LOG)
         pass
 
     # china_stores totals below 'high' — the public "~"-marked worldwide figures.
-    for brand, e in _load("manual/china_stores.json").get("brands", {}).items():
+    for brand, e in _load("pro/china_stores.json").get("brands", {}).items():
         if e.get("total") is not None and e.get("confidence") != "high":
             items.append(_item(f"cs:{brand}", brand, "scale", "store_count_total", e.get("total"),
                                e.get("confidence"), e.get("source"), "unverified_count",

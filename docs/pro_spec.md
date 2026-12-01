@@ -2,8 +2,8 @@
 
 Status: draft, 2026-10-16 (repositioned). Owner: Twoshoe Labs. The US census is complete or nearly so;
 this spec covers the next phase — turning the measured census and the Pro-tier dimensions
-([china_stores](../manual/china_stores.json), [financial_anchors](phase2_revenue_spec.md),
-[dossiers](../manual/dossiers.json), the [FDD miner](../chain_atlas/fdd.py)) into a **researched,
+([china_stores](pro_private.md), [financial_anchors](phase2_revenue_spec.md),
+[dossiers](pro_private.md), the [FDD miner](../chain_atlas/fdd.py)) into a **researched,
 verifiable, sellable PRO product**.
 
 This is a formalization, not a rebuild: ~70% of the platform already exists (the typed stores, the

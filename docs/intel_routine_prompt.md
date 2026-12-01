@@ -47,11 +47,11 @@ a loader). One row per `(brand_id, period, metric)`. Metrics:
 filing breaks them out. Each carries `value, unit, period, source, source_url, page_ref, confidence`
 (`high` = primary filing).
 
-**B. Home-market store counts → `manual/china_stores.json`** (`brands[<id>] = {china, overseas,
+**B. Home-market store counts → `pro/china_stores.json`** (`brands[<id>] = {china, overseas,
 total, as_of, source, confidence}`). `high` only from a primary filing with a clean split; else
 `medium`.
 
-**C. Qualitative → `manual/dossiers.json`** (`brands[<id>]` with `history`, `popular_items[]`,
+**C. Qualitative → `pro/dossiers.json`** (`brands[<id>]` with `history`, `popular_items[]`,
 `flagship_outlets[]`, `notes[]`). Every item needs `as_of`, `source`, `confidence`; add `source_url`
 where there is one. This is where **history, most popular items, and flagship/best-known outlets** go.
 

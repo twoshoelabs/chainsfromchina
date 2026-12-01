@@ -10,11 +10,11 @@ The repository is public, so the ledger is two files split by tier:
 | file | holds | in git |
 |---|---|---|
 | [`manual/news.json`](../manual/news.json) | public-tier items, including held ones awaiting approval | yes |
-| `pro/news.json` | Pro-tier items: every filing, every China-side source, and chain items kept as intelligence | no (git-ignored, this machine only) |
+| `pro/news.json` | Pro-tier items: every filing, every China-side source, and chain items kept as intelligence | not in this repository: `pro/` is the private Pro repository, see [pro_private.md](pro_private.md) |
 
 `news.load()` reads both as one ledger and `news.save()` files each item by its tier. `news validate`
-fails if a Pro item is found in the committed file. The private file has no backup beyond this
-machine yet; a proper private home for Pro material is an open decision (see [todo.md](todo.md)).
+fails if a Pro item is found in the committed file. The private file is backed up to the private Pro repository on every deploy
+([pro_private.md](pro_private.md)).
 
 ## The four streams
 

@@ -1,7 +1,7 @@
 # Pro: US Landing intelligence schema
 
 Two Pro-tier datasets that model the *landing* side of China→US expansion — the signal the public
-map structurally can't show. Data lives in **`manual/pro_landing.json`**, logic in
+map structurally can't show. Data lives in **`pro/pro_landing.json`**, logic in
 **`chain_atlas/pro_landing.py`**, surfaced only via `python -m chain_atlas pro-landing [--full]`.
 **Not published** — kept out of `map/data`, never exported into `stores.json` (paywalled, like
 `us_entry_models`). Source insight: the Zhixiang Chuhai interviews with the US-landing service layer

@@ -33,7 +33,7 @@ def _all_brands() -> list:
     brands |= {s.get("chain") for s in sj.get("stores", []) if s.get("chain")}
     brands |= {b.get("chain_id") for b in sj.get("meta", {}).get("blocked", []) if b.get("chain_id")}
     brands |= set(dossier._load("register.json").get("chains", {}))
-    brands |= set(dossier._load("manual/china_stores.json").get("brands", {}))
+    brands |= set(dossier._load("pro/china_stores.json").get("brands", {}))
     return sorted(b for b in brands if b)
 
 

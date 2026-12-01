@@ -424,7 +424,7 @@ def export(out_dir: Path) -> dict:
     # page in step with the filings behind china_stores. Best-effort: absent file -> no column data.
     worldwide: dict[str, dict] = {}
     try:
-        cs_path = Path(__file__).resolve().parents[1] / "manual" / "china_stores.json"
+        cs_path = Path(__file__).resolve().parents[1] / "pro" / "china_stores.json"
         for cid, b in (json.loads(cs_path.read_text(encoding="utf-8")).get("brands") or {}).items():
             if b.get("total") is not None:
                 entry = {"n": b["total"], "as_of": b.get("as_of")}

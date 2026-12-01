@@ -10,7 +10,7 @@ figure (confidence 'medium', often a worldwide total rather than a China-only co
 carries an `as_of` and a `source`. No third-party review/delivery/aggregator platforms (Dianping, Meituan,
 窄门餐眼, …) — same posture as the rest of the project.
 
-DATA: manual/china_stores.json (curated, version-controlled). The 'high' rows are refreshed when the
+DATA: pro/china_stores.json (curated; version-controlled in the PRIVATE Pro repository, see docs/pro_private.md). The 'high' rows are refreshed when the
 filings collector (chain_atlas/filings.py) flags a new annual report for that chain; the 'medium' rows are
 curated from company/press. PRO ONLY — this is never written to the public map/data; it rides the Pro
 export when that is built. `python -m chain_atlas china-stores` prints the China-vs-US view.
@@ -18,7 +18,7 @@ export when that is built. `python -m chain_atlas china-stores` prints the China
 import json
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parents[1] / "manual" / "china_stores.json"
+PATH = Path(__file__).resolve().parents[1] / "pro" / "china_stores.json"
 
 
 def load() -> dict:

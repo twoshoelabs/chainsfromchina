@@ -1,7 +1,7 @@
 # US-entry / expansion models (Pro / intelligence)
 
 How each tracked China-origin chain actually **enters and scales in the US**. Data lives in
-[`manual/us_entry_models.json`](../manual/us_entry_models.json) (keyed by `chain_id`, so it covers
+[`pro/us_entry_models.json`](pro_private.md) (keyed by `chain_id`, so it covers
 every US-present chain, including the many that have no `register.chains` entry). Report:
 `python -m chain_atlas entry-models`. **Pro tier** — not surfaced on the public map/register yet.
 

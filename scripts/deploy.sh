@@ -16,6 +16,8 @@ if git push -q origin main 2>/dev/null; then
 else
   echo "WARNING: could not push main to origin (diverged or offline) — reconcile and push manually"
 fi
+# Back up the private Pro material (pro/, its own private repository). Never fatal.
+"$(dirname "$0")/backup_pro.sh" || true
 
 "$PY" -m chain_atlas export >/dev/null           # fresh data into map/data
 

@@ -83,7 +83,7 @@ def _presence(brand: str) -> dict:
 
 def _scale(brand: str) -> dict:
     """Home-market counts (china_stores) and the abroad register markets."""
-    home = _load("manual/china_stores.json").get("brands", {}).get(brand)
+    home = _load("pro/china_stores.json").get("brands", {}).get(brand)
     abroad = [{"market": e.get("market"), "status": e.get("status"), "locations": e.get("locations"), "locations_floor": e.get("locations_floor"),
                "note": e.get("note"), "sources": e.get("sources")}
               for e in _load("register.json").get("entries", []) if e.get("chain") == brand]
@@ -153,7 +153,7 @@ def _structure(con, brand: str) -> dict:
 
 def _narrative(brand: str) -> dict:
     """History / popular items / flagships / notes from the qualitative dossiers store."""
-    return _load("manual/dossiers.json").get("brands", {}).get(brand)
+    return _load("pro/dossiers.json").get("brands", {}).get(brand)
 
 
 def assemble(con, brand: str) -> dict:

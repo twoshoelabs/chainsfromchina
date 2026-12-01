@@ -1,7 +1,7 @@
 """
 US-entry / expansion model layer (Pro / intelligence).
 
-Reads manual/us_entry_models.json (per-chain `us_entry_model` + the US operator/importer roster)
+Reads pro/us_entry_models.json (per-chain `us_entry_model` + the US operator/importer roster)
 and reports how the US-present China chains entered and scale here. Keyed by chain_id, so it covers
 every chain with US outlets, including those with no register.chains entry. Pro tier — not public.
 
@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "manual" / "us_entry_models.json"
+DATA = ROOT / "pro" / "us_entry_models.json"
 GEOJSON = ROOT / "map" / "data" / "stores.geojson"
 
 MODELS = ["direct_subsidiary", "us_franchise", "regional_operators",

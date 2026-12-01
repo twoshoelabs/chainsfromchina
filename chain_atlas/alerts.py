@@ -114,7 +114,7 @@ def snapshot(con=None) -> dict:
             "source": (e.get("sources") or [None])[0]}
 
     scale = {}
-    for b, e in _load("manual/china_stores.json").get("brands", {}).items():
+    for b, e in _load("pro/china_stores.json").get("brands", {}).items():
         if e.get("total") is not None:
             scale[b] = {"total": e.get("total"), "as_of": e.get("as_of"),
                         "confidence": e.get("confidence"), "source": e.get("source")}

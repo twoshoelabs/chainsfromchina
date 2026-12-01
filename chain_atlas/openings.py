@@ -5,7 +5,7 @@ that sits beside a chain's current size and its US footprint.
 
 SOURCE OF THE COUNTS. Every dated count comes from somewhere already measured and cited: a
 `store_count` row in `financial_anchors` (filing-sourced), and the current snapshot in
-`manual/china_stores.json` (filing 'high' / press 'medium'). Pace is computed between consecutive
+`pro/china_stores.json` (filing 'high' / press 'medium'). Pace is computed between consecutive
 dated points — it is a DERIVATION of measured numbers, never an estimate, and it inherits the
 weakest confidence of the two endpoints. With fewer than two dated counts it reports "insufficient
 history" rather than inventing a trend.
