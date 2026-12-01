@@ -68,6 +68,19 @@ English site shows in place of the published title, marked "(in Chinese)". The v
 `title_en` on any public item whose `lang` is `zh`. China-side material that is not posted stays in
 the Pro `china` stream.
 
+**Public or Pro (owner ruling, 1 Dec 2026).** Events lean public; metrics stay Pro.
+
+- *Public:* things a company has said openly about its own US operations and outreach: a launch
+  event, a franchising or entry announcement, a tie-up, a new format, an opening, a named plan. A
+  self-published or promotional piece is acceptable when what we report is the company's own facts
+  about its own operations; word the summary as the company's statements. Store counts and cities a
+  company states openly are public facts.
+- *Pro:* the metrics that matter, whether from a financial report or the press: revenue or sales
+  per store, US or North America revenue, same-store sales, actual growth rates, margins, unit
+  economics, investment amounts.
+- *A piece with both* gets two items: the public one leaves the metrics out; the Pro one (a `china`
+  or Pro `chain` item) carries them, with `#pro` added to its `url` so the two ids differ.
+
 Two owner rulings of 30 Nov 2026 decide what the site posts:
 
 - **Particular chains only.** A general piece about China chains in the US as a group takes topic

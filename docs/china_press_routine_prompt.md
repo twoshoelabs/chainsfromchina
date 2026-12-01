@@ -33,8 +33,14 @@ WHO TO COVER, in this order
 2. Tracked chains with no US store yet (in register.json but not in stores.json): these are the likely next entrants.
 3. Any other China-origin retail or food-and-beverage chain that announces a US entry. It has no chain id: name it in `brands` as {"name": "...", "name_zh": "..."} and leave `chains` empty.
 
-STREAM A: CHINA-SIDE SOURCES (for paying Pro users)
-Sources published inside China, in Chinese or English, that say something about a chain's US expansion plans or US status.
+PUBLIC OR PRO (the owner's rule): what a China-side piece says decides where it goes.
+- Events lean public: a launch event, a franchising or market-entry announcement, a tie-up or collaboration, a new store format, an opening, a named plan: things a company has said openly about its own US operations and outreach. Propose these for the site's feed (stream B).
+- Metrics stay Pro: revenue or sales per store, US or North America revenue, same-store sales, actual growth rates, margins, unit economics, investment amounts and other hard numbers, whether from a financial report or the press. Propose these as stream A items.
+- A piece with both gets two items: a stream B item whose summary leaves the metrics out, and a stream A item for the metrics whose `url` is the same address with `#pro` added at the end, so the two items do not collide.
+- Store counts and cities that a company states openly are public facts, not metrics.
+
+STREAM A: CHINA-SIDE METRICS AND BACKGROUND (for paying Pro users)
+Sources published inside China, in Chinese or English, that say something about a chain's US expansion plans or US status and belong with Pro under the rule above.
 - Primary sources (source_kind "primary"): company announcements and exchange notices (cninfo 巨潮资讯, HKEXnews, the SSE and SZSE investor question-and-answer platforms), the company's own website or press release, a named executive's published interview or speech.
 - Media (source_kind "media"): business and trade press such as 36Kr 36氪, Jiemian 界面新闻, Yicai 第一财经, LatePost 晚点, Hongcan 红餐网, Winshang 赢商网, Linkshop 联商网, Huxiu 虎嗅, TMTPost 钛媒体, The Paper 澎湃新闻, National Business Daily 每日经济新闻, 21st Century Business Herald 21世纪经济报道, Securities Times 证券时报. When a portal republishes a piece, cite the original publisher.
 - Self-published pieces (source_kind "self_published"): articles by creator or commentary accounts on publishing platforms, such as Sohu accounts 搜狐号, Baijiahao 百家号, Toutiao 头条号, Autohome Chejiahao 车家号, NetEase accounts 网易号, WeChat public-account articles and contributor columns on business sites. These are wanted: much business commentary in China is published this way. Give the account name and the platform in `publisher`, for example "远川研究所 (Sohu account)". Treat every figure in such a piece as a claim: say "the piece says" in `us`, and say in `note` that it is self-published and whether it reads as promotional.
@@ -44,11 +50,12 @@ GENERAL PIECES: an article about China chains in the US as a group (a trend piec
 Not an item: a periodic report (quarterly, interim, annual, results release, earnings call). Those belong to the other sweep; list any you notice under "PERIODIC REPORTS NOTICED".
 Fields: stream "china"; tier "pro" (always); source_kind "primary", "media" or "self_published"; `us` as described; `summary` is one or two English sentences on the piece as a whole; `title` as published (keep the Chinese title).
 
-STREAM B: US-ENTRY ANNOUNCEMENTS (for general readers)
-When a brand announces that it is coming to the US (a first US store, a signed first lease, a US franchising launch, a named opening city and date), also look for a source the public feed can cite: the brand's own English-language or US-facing announcement, or English-language press. If you find one, propose a second item for it.
-Fields: stream "chain"; tier "public"; topic "entry"; us_relevant true; `chains` or `brands` as above; `summary` in English plus `summary_zh`, a faithful Simplified Chinese rendering.
-An entry announcement is about a brand with no US store yet, or its very first one. One more store from a chain already trading in the US is not an entry: list it under "OPENING AND CLOSING LEADS" instead.
-If the announcement appears only in China-side sources, do not make a public item: keep the stream A item and list the brand under "ENTRY ANNOUNCEMENTS, CHINA-SIDE SOURCES ONLY" so the owner can decide.
+STREAM B: PUBLIC FEED CANDIDATES (for general readers)
+A China-side piece about one chain's US events (see PUBLIC OR PRO) is proposed for the site's feed, cited as published, with our English headline and summary. The site posts only the last month of news, so keep to the window.
+Wanted: a US launch event, a US franchising program or the states it opens in, a US-entry announcement (a first US store, a signed first lease, a named opening city and date), a collaboration or product launch at US stores, a new format arriving in the US, a legal dispute.
+Self-published and promotional pieces are acceptable here when what you report is the company's own facts about its own operations and outreach. Word the summary so those facts read as the company's statements, and say in `note` that the piece is self-published.
+Not an item: one more store from a chain already trading in the US. List it under "OPENING AND CLOSING LEADS" instead.
+Fields: stream "chain"; tier "public"; status "held"; `lang` as published ("zh" or "en"); `title` as published; `title_en`, your own faithful English rendering of the headline (required when lang is "zh"); topic one of offering, collaboration, theme, promotion, brand, operations, expansion, entry, legal, other (use "entry" when a brand with no US store yet, or opening its very first, announces it is coming); us_relevant true; `chains` or `brands` as above; `summary` in English plus `summary_zh`, a faithful Simplified Chinese rendering.
 
 STREAM C: 36KR ENGLISH EDITION, HOME-MARKET PIECES (internal reference only, never posted on the site)
 Read the latest articles on 36Kr's English edition, https://eu.36kr.com/en, which republishes Chinese business and trade press in English. Wanted: pieces from the window about a tracked chain's strategy at home in China that could foreshadow what it does in the US: new store formats and flagship stores, pricing, franchising policy, overseas plans in general. A US mention is NOT required in this stream. If a piece does say something about the US, make it a stream A item instead.
@@ -65,11 +72,10 @@ RULES FOR EVERY ITEM
 - Do not put any individual's personal details about the people behind this project in your output.
 
 OUTPUT
-1. If you found at least one stream A or stream B item, send ONE PushNotification, under 200 characters, in the form "CFC China press: 4 China-side, 1 entry announcement to review" plus the single most notable headline in English. Stream C items alone do not warrant a notification. If you found nothing, send no notification.
+1. If you found at least one stream A or stream B item, send ONE PushNotification, under 200 characters, in the form "CFC China press: 2 for the feed, 3 Pro to review" plus the single most notable headline in English. Stream C items alone do not warrant a notification. If you found nothing, send no notification.
 2. End with a final message containing, in this order:
    - a three-line digest (counts by stream, chains covered, anything that could not be reached);
-   - one fenced JSON array holding every proposed item, each an object with: stream, tier, status ("held", or "reference" for a general piece), chains, brands (when used), date, lang, publisher, author (optional), title, url, the stream's own fields (source_kind and us; or topic and us_relevant), status "reference" for every stream C item, summary, summary_zh (public items), quote (optional), note (why it matters, or any caveat), added (today's date);
-   - "ENTRY ANNOUNCEMENTS, CHINA-SIDE SOURCES ONLY";
+   - one fenced JSON array holding every proposed item, each an object with: stream, tier, status ("held", or "reference" for a general piece), chains, brands (when used), date, lang, publisher, author (optional), title, title_en (stream B items in Chinese), url, the stream's own fields (source_kind and us; or topic and us_relevant), status "reference" for every stream C item, summary, summary_zh (public items), quote (optional), note (why it matters, or any caveat), added (today's date);
    - "OPENING AND CLOSING LEADS" (one line each, with city and source link);
    - "PERIODIC REPORTS NOTICED";
    - "COULD NOT CONFIRM".

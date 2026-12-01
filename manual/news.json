@@ -38,6 +38,27 @@
    "stream": "chain",
    "tier": "public",
    "status": "published",
+   "chains": [
+    "popmart"
+   ],
+   "date": "2026-11-25",
+   "lang": "en",
+   "publisher": "ContentGrip",
+   "author": "Zoe Park",
+   "title": "Shake Shack and POP MART turn 5 Nyota toys into a holiday ritual",
+   "url": "https://www.contentgrip.com/shake-shack-pop-mart-nyota/",
+   "topic": "collaboration",
+   "us_relevant": true,
+   "summary": "POP MART's holiday tie-up with Shake Shack runs in selected markets from December 1, 2026 to early January, but the US, Shake Shack's home market and a country where POP MART also has stores, is not among them. An eligible meal comes with one of five limited-edition figures of POP MART's character Nyota, with a new design each week.",
+   "summary_zh": "泡泡玛特与 Shake Shack 的节日联名自2026年12月1日至次年1月初在部分市场推出，但美国不在其列，尽管美国是 Shake Shack 的本土市场，泡泡玛特在当地也有门店。顾客购买指定套餐即可获得泡泡玛特旗下角色 Nyota 的限量公仔，共五款，每周更换一款。",
+   "note": "Included at the owner's instruction (2026-12-01), with the blurb to highlight that the tie-up is outside the US only. us_relevant is set true on that basis: the US angle is the absence. The article lists the participating markets and does not itself remark on the US; the absence is our observation from its list. A Pro item on the same campaign (MARKETING-INTERACTIVE, 24 Nov 2026) is on file.",
+   "added": "2026-12-01",
+   "id": "news_c16cb34e9e7a"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
    "lang": "en",
    "us_relevant": true,
    "added": "2026-11-30",
