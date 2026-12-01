@@ -1,12 +1,12 @@
 {
- "outlets_analyzed": 1157,
- "with_tract_asian": 1151,
+ "outlets_analyzed": 1158,
+ "with_tract_asian": 1152,
  "national_pct_asian": 6.2,
  "asian_density": {
   "median_tract_pct": 16.2,
   "ge_national": 75.6,
-  "ge_2x": 57.5,
-  "ge_5x": 31.3,
+  "ge_2x": 57.6,
+  "ge_5x": 31.2,
   "ge_10x": 12.0
  },
  "metro": {
@@ -15,7 +15,7 @@
   "top": [
    {
     "name": "New York-Newark, NY-NJ-CT-PA CSA",
-    "n": 226
+    "n": 227
    },
    {
     "name": "Los Angeles-Long Beach, CA CSA",
@@ -48,7 +48,7 @@
   ]
  },
  "university": {
-  "within_half_mi": 32.2,
+  "within_half_mi": 32.3,
   "within_1mi": 48.6,
   "within_3mi": 86.9,
   "median_miles": 1.1
