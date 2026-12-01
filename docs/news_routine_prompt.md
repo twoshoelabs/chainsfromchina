@@ -15,9 +15,12 @@ GOAL: find new reports in three streams and hand back merge-ready ledger items f
 
 WHAT THE SITE POSTS: only news about particular chains, and only from the last month. General pieces are kept for internal reference and never posted.
 
+PRIVATE REPOSITORY: a second repository, twoshoelabs/chainsfromchina-pro, is checked out for you alongside the public one. It holds the Pro files. Find it first: run `pwd; ls; ls -d ../chainsfromchina-pro ./chainsfromchina-pro ~/chainsfromchina-pro 2>/dev/null`. Say in your digest whether you found it and at what path. If it is missing, carry on with the public files and say so. Never commit or push to either repository, and never copy the private files' contents into anything public.
+
 READ FIRST
 - docs/news_spec.md and chain_atlas/news.py: the ledger's rules and field lists. If they are missing from the checkout, the rules in this prompt are sufficient.
 - manual/news.json: the public half of the ledger (may be missing: then treat it as empty). Skip any report whose URL is already there, whatever its status, including "rejected".
+- news.json in the private repository: the Pro half of the ledger, where filings and reference items are filed. Skip any report whose URL is already there too.
 - https://chainsfromchina.com/data/stores.json: `meta.chains` and `meta.blocked` together are the chains with US stores (chain id, name, Chinese name). Use these chain ids in your items. `register.json` in the checkout lists every tracked chain id, including chains with no US store.
 - manual/listings.json: which tracked brands are stock-listed (tickers, exchange, listed parent, disclosure page).
 

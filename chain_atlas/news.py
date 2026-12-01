@@ -26,6 +26,11 @@ WHO AN ITEM IS ABOUT. `chains` lists tracked chain ids. A brand with no record y
 entrant on a watchlist) goes in `brands` instead, as {"name": ..., "name_zh": ...}; only an 'entry'
 chain item or a china item may rely on `brands` alone.
 
+A CHINESE-LANGUAGE REPORT may be posted on the site when it is about a particular chain's US
+business and recent (owner ruling, 1 Dec 2026): file it as a public `chain` item with our English
+`summary`, `summary_zh`, and `title_en`, our English rendering of the headline. The `china` stream
+remains the Pro home for China-side material that is not posted.
+
 WHAT IS STORED. Citation metadata plus OUR OWN summary. Never the article text: that is copyrighted
 and belongs, if kept at all, in the git-ignored source library (`sources.py`); an item may point at
 it through `source_id`. A `quote` is optional, short, and attributed by the citation itself.
@@ -86,8 +91,8 @@ SUMMARY_MAX = 600          # a summary is a pointer to the report, not a substit
 QUOTE_MAX_WORDS = 15
 
 # The only fields a public item may carry into map/data. Everything else stays behind.
-PUBLIC_FIELDS = ("id", "stream", "chains", "brands", "date", "publisher", "author", "title", "url",
-                 "lang", "topic", "summary", "summary_zh", "how", "quote")
+PUBLIC_FIELDS = ("id", "stream", "chains", "brands", "date", "publisher", "author", "title", "title_en",
+                 "url", "lang", "topic", "summary", "summary_zh", "how", "quote")
 PRO_FIELDS = PUBLIC_FIELDS + ("tier", "doc_type", "period", "source_kind", "us", "us_relevant", "note",
                               "source_id")
 
@@ -205,6 +210,11 @@ def validate(d: dict | None = None, chains: set | None = None) -> list:
         for k in ("summary", "summary_zh"):
             if len(it.get(k) or "") > SUMMARY_MAX:
                 errs.append(f"{at}: {k} over {SUMMARY_MAX} characters")
+        # A Chinese-language report may be posted on the site (owner, 1 Dec 2026), but the English
+        # site must not show a headline its readers cannot read: `title_en` is our own English
+        # rendering, shown there in place of the published title.
+        if it.get("tier") == "public" and it.get("lang") == "zh" and not str(it.get("title_en") or "").strip():
+            errs.append(f"{at}: a public Chinese-language item needs title_en (our English rendering)")
         if it.get("quote") and len(str(it["quote"]).split()) > QUOTE_MAX_WORDS:
             errs.append(f"{at}: quote over {QUOTE_MAX_WORDS} words")
         cs = it.get("chains") or []

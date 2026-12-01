@@ -183,8 +183,10 @@ def main():
     def news_lines(cid, label, zh_side):
         out = []
         for it in sorted(news_by.get(cid, []), key=lambda x: str(x.get("date")), reverse=True)[:5]:
-            head = (f'<a href="{a(it["url"])}" rel="noopener">{t(it["title"])}</a>' if it.get("url")
-                    else t(it["title"]))
+            # English page: our English rendering of a Chinese headline; Chinese page: as published.
+            shown = it["title"] if zh_side else (it.get("title_en") or it["title"])
+            head = (f'<a href="{a(it["url"])}" rel="noopener">{t(shown)}</a>' if it.get("url")
+                    else t(shown))
             src = ", ".join(x for x in (it.get("publisher"), it.get("date")) if x)
             text = (it.get("summary_zh") if zh_side else None) or it.get("summary") or ""
             out.append(f'<p>{label}{head} ({t(src)}). {t(text)}</p>')

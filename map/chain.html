@@ -558,7 +558,10 @@ function newsDate(s) {
 function newsRow(n) {
   const topic = NEWS_TOPIC[n.topic] ? t('news.topic.' + n.topic, NEWS_TOPIC[n.topic]) : '';
   const meta = [newsDate(n.date), esc(n.publisher || ''), esc(topic)].filter(Boolean).join(' &middot; ');
-  const title = n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title);
+  const isZhSite = window.CFC_LANG === 'zh';
+  const shown = (!isZhSite && n.title_en) ? n.title_en : n.title;
+  const inZh = (!isZhSite && n.lang === 'zh') ? ` <span style="font-weight:400;color:var(--dim);font-size:.85rem">${t('news.lang.zh','(in Chinese)')}</span>` : '';
+  const title = (n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(shown)}</a>` : esc(shown)) + inZh;
   const sum = (window.CFC_LANG === 'zh' && n.summary_zh) ? n.summary_zh : n.summary;
   return `<li><div class="nmeta">${meta}</div><div class="ntitle">${title}</div>` +
     (sum ? `<p>${esc(sum)}</p>` : '') +

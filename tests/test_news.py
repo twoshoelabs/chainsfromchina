@@ -116,6 +116,13 @@ def main():
     check("the exported file never contains a China-side read-out",
           "What the article says about the US." in json.dumps(written), False)
 
+    zh_item = base(lang="zh", title="中文标题", url="https://example.com/zh")
+    check("a public Chinese-language item needs an English headline", has(zh_item, "needs title_en"), True)
+    check("...and is clean with one", problems(dict(zh_item, title_en="Our English rendering")), [])
+    check("the English headline reaches the public slice",
+          news.select({"items": [dict(zh_item, title_en="Our English rendering")]}, tier="public")[0].get("title_en"),
+          "Our English rendering")
+
     # --- what the site posts: particular chains only, and only the last month ---
     landscape = base(topic="landscape", chains=["miniso", "popmart"], url="https://example.com/l")
     check("a general landscape piece can never be public", has(landscape, "never public"), True)

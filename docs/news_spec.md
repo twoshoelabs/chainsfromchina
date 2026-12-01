@@ -61,6 +61,13 @@ Two switches decide what reaches the site:
   the owner has not approved, is `held`. `reference` is kept for internal reference and awareness and
   is never shown at any tier.
 
+A Chinese-language report may be posted on the site when it is about a particular chain's US
+business and recent (owner ruling, 1 Dec 2026). File it as a public `chain` item with our English
+`summary`, a `summary_zh`, and `title_en`: our own English rendering of the headline, which the
+English site shows in place of the published title, marked "(in Chinese)". The validator requires
+`title_en` on any public item whose `lang` is `zh`. China-side material that is not posted stays in
+the Pro `china` stream.
+
 Two owner rulings of 30 Nov 2026 decide what the site posts:
 
 - **Particular chains only.** A general piece about China chains in the US as a group takes topic

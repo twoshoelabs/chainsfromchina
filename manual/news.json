@@ -57,6 +57,28 @@
   {
    "stream": "chain",
    "tier": "public",
+   "status": "published",
+   "chains": [
+    "mixue"
+   ],
+   "date": "2026-11-10",
+   "lang": "zh",
+   "publisher": "环球科技网, on ifeng.com",
+   "title": "从双海岸到多州布局：蜜雪冰城背后的美国茶饮新机遇",
+   "title_en": "From two coasts to many states: MIXUE and the new opening in US tea drinks",
+   "url": "https://tech.ifeng.com/c/8xwFTggmViJ",
+   "topic": "expansion",
+   "us_relevant": true,
+   "summary": "MIXUE held its first US launch event in Flushing, New York, on 28 Oct 2026 and said it is opening franchising in more US states. It reported more than 1,000 applications from the US and Canada since it began in the Americas; its website then showed 10 stores open across the two countries and 20 more on the way. Franchising is already open in New York, California, Texas, Massachusetts, New Jersey and Pennsylvania, with further state registrations planned. The piece also draws on a market report by MenuSifu, MIXUE's US point-of-sale provider.",
+   "summary_zh": "蜜雪冰城于2026年10月28日在纽约法拉盛举行全美首场发布会，宣布向美国更多州开放加盟。品牌称，启动美洲市场以来已收到来自美国和加拿大的一千多份合作意向申请；当时其官网显示，两国已有10家门店开业，另有20家即将开业。纽约、加州、德州、麻省、新泽西和宾州已开放加盟，后续还将在更多州注册。文章同时引用了蜜雪冰城美国POS服务商 MenuSifu 的市场报告。",
+   "note": "Sent by the owner 2026-12-01 for posting. A self-published account piece on ifeng's Dafeng Hao platform; it reads as promotional and leans on MenuSifu, a MIXUE vendor, so its figures are company claims. Counts are for the US and Canada together as of late Oct 2026; our census on 1 Dec 2026 has 15 MIXUE stores open and 18 coming soon in the US.",
+   "added": "2026-12-01",
+   "source_id": "src_c9c42f99e5a8",
+   "id": "news_68bb2a6d0689"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
    "status": "reference",
    "lang": "en",
    "us_relevant": true,
