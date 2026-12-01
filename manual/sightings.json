@@ -2150,7 +2150,7 @@
   {
    "chain": "heytea",
    "supplied_on": "2026-10-30",
-   "reviewed": "2026-10-30",
+   "reviewed": "2026-11-30",
    "source": "Operator-observed operating Google Business listing \"heytea gelato lab (863 Broadway Store)\" (hand screenshot, 30 Oct 2026).",
    "scope": "HEYTEA (喜茶) gelato-concept store (its GELATO LAB format) at 863 Broadway on Union Square, Manhattan. Not previously held; nearest existing HEYTEA sightings are 128 2nd Ave and 10 Waverly Pl.",
    "locations": [
@@ -2158,9 +2158,12 @@
      "name": "HEYTEA gelato lab (863 Broadway)",
      "address": "863 Broadway, New York, NY 10003",
      "confidence": "confirmed",
-     "verified_by": "Operating Google Business listing \"heytea gelato lab (863 Broadway Store)\" open, 4.6 / 158 reviews (hand screenshot 30 Oct 2026)",
+     "verified_by": "Operating Google Business listing \"heytea gelato lab (863 Broadway Store)\" open, 4.6 / 158 reviews (hand screenshot 30 Oct 2026) Re-checked 30 Nov 2026 (owner screenshot): same listing still trading, 4.3 / 198 reviews, hours posted.",
      "lat": 40.737438,
-     "lon": -73.990313
+     "lon": -73.990313,
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/heytea-gelato-lab-863-broadway_google_2026-11-30.png",
+     "evidence_sha256": "251b314b4f20dc51f68c2e22126bc51e5f18995b5de46cbfb1d623c2d16a3dc7"
     }
    ]
   },
@@ -5632,9 +5635,9 @@
   {
    "chain": "happylamb",
    "supplied_on": "2026-11-29",
-   "reviewed": "2026-11-29",
-   "source": "Mall tenant directory (owner-observed) — fills a gap the Happy Lamb adapter (happylambhotpot.com/locations) misses",
-   "scope": "Happy Lamb Hot Pot (快乐小羊) outlets open but absent from the brand's own locations page: one — Tacoma Mall WA. Auto-retires if the locator later lists it.",
+   "reviewed": "2026-11-30",
+   "source": "Mall tenant directory and resort dining page (owner-observed) — fills gaps the Happy Lamb adapter (happylambhotpot.com/locations) misses",
+   "scope": "Happy Lamb Hot Pot (快乐小羊) outlets open but absent from the brand's own locations page: two — Tacoma Mall WA, and Copper Sun at Resorts World Las Vegas (its fine-dining concept, counted under Happy Lamb with a label). Each auto-retires if the locator later lists it.",
    "locations": [
     {
      "name": "Tacoma (The Village at Tacoma Mall)",
@@ -5647,6 +5650,21 @@
      "evidence_status": "filed",
      "evidence_ref": "evidence/open-store-checks-2026-11/happylamb-tacoma-mall_mall-directory_2026-11-29.webp",
      "evidence_sha256": "4018397bc4be001f155dfc4419086a5ade434a7dcba19157f695fe65b3e39a29"
+    },
+    {
+     "name": "Las Vegas (Copper Sun, Resorts World)",
+     "label": "(Copper Sun)",
+     "address": "3000 S Las Vegas Blvd S138, Las Vegas, NV 89109",
+     "confidence": "confirmed",
+     "verified_by": "Copper Sun Hot Pot and BBQ, billed by Resorts World Las Vegas as 'Copper Sun by Happy Lamb', the chain's first fine-dining concept and flagship. Owner's screenshots of 30 Nov 2026: Google listing open, 4.2 from 56 reviews; the resort's dining page. Counted under Happy Lamb with a Copper Sun label by the owner's ruling of 30 Nov 2026. Trades under its own name and site (copper-sun.com) and is not on Happy Lamb's locations page.",
+     "lat": 36.133962,
+     "lon": -115.163792,
+     "coord_src": "US Census geocoder (resort street address 3000 Las Vegas Blvd S; the restaurant's own unit is not placed)",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-11/happylamb-coppersun-lasvegas_google_2026-11-30.webp",
+     "evidence_sha256": "b635924833f4557962bfdda42a28c846190c024139883b9d7a37b9366330166b",
+     "evidence_ref_2": "evidence/open-store-checks-2026-11/happylamb-coppersun-lasvegas_resortsworld_2026-11-30.png",
+     "evidence_sha256_2": "d59cd20479bdb1d8746c35a9464e9949a8560af32d19ffa234b66243957eb8c8"
     }
    ]
   },

@@ -167,6 +167,8 @@ def build(con, d: dict | None = None) -> dict:
             "address": _street(s.get("address"), s.get("city"), s.get("state")),
             "city": s.get("city"), "state": s.get("state"),
         }))
+        if s.get("label"):                      # a hand row's own format label (sightings.json)
+            feats[-1]["properties"]["label"] = s["label"]
     last = con.execute(
         "SELECT MAX(last_seen) AS d FROM stores WHERE country='US' AND status IN ('active','pre_opening')"
     ).fetchone()

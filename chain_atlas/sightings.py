@@ -127,6 +127,9 @@ def geocoded(cache_only: bool = False) -> list[dict]:
                 # A sighting the operator flagged "maybe" is not the same claim as one they
                 # confirmed, and the map should not draw them identically.
                 "confidence": loc.get("confidence"), "verified_by": loc.get("verified_by"),
+                # A format label for the map (e.g. "(Copper Sun)" on a Happy Lamb row). Display
+                # only, like manual/store_labels.json for census stores: the row counts as before.
+                "label": (loc.get("label") or "").strip() or None,
             })
     _save_cache(cache)
     return out
