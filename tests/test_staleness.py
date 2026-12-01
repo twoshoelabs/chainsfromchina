@@ -118,7 +118,7 @@ def test_sightings_stale():
 
 
 def test_closings_summary():
-    cs = closings.summary()               # the real manual/closings.json
+    cs = closings.summary()               # the real pro/closings.json
     check("closings load and total is positive", cs["total"] > 0, True)
     check("confirmed + uncertain == total", cs["confirmed"] + cs["uncertain"], cs["total"])
     check("at least one chain recorded", len(cs["chains"]) > 0, True)

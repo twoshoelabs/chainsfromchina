@@ -1,5 +1,5 @@
 """
-US app presence — a structure-layer datum (chain_atlas/apps.py). These pin: the live manual/apps.json
+US app presence — a structure-layer datum (chain_atlas/apps.py). These pin: the live pro/apps.json
 validates and carries own-vs-platform records; the pure match scorer; the probe against a FAKE session
 (no network); and the three integrations — the dossier structure layer surfaces us_app, the Pro dataset
 exposes an `apps` table that is pro-gated (absent public/observer), and the alerts detector emits an
@@ -72,7 +72,7 @@ def main():
             fails.append(label)
 
     # --- live store validates + shape ---
-    check("manual/apps.json validates", apps.validate(), [])
+    check("pro/apps.json validates", apps.validate(), [])
     v = apps.verified()
     check("verified includes chagee (own)", v.get("chagee", {}).get("kind"), "own")
     check("verified includes a platform app", any(r.get("kind") == "platform" for r in v.values()), True)

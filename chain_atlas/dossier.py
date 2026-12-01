@@ -76,7 +76,7 @@ def _presence(brand: str) -> dict:
     states = sorted({r["state"] for r in roster if r.get("state")})
     closings = [{"name": c.get("name"), "address": c.get("address"), "closed_note": c.get("closed_note"),
                  "confidence": c.get("confidence"), "source": c.get("source")}
-                for c in _load("manual/closings.json").get("closings", []) if c.get("chain") == brand]
+                for c in _load("pro/closings.json").get("closings", []) if c.get("chain") == brand]
     return {"us_outlets": len(roster), "states": states, "roster": roster, "closings": closings,
             "tier": "measured", "source": "daily US census (operator-observed / hand-verified)"}
 

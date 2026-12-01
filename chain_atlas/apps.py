@@ -11,7 +11,7 @@ Apple's public iTunes Search API (US storefront) per brand and scores candidates
 name appears in the app name and/or the developer. It NEVER writes the verified store: the App Store is
 full of name collisions (an "Anta.kz" from Kazakhstan, a "Happy Lamb Stickers", a wellness app called
 "Commune"), so candidates go to a human, exactly like a sighting. The verified truth lives in
-`manual/apps.json`, curated by the owner. Google Play has no free API, so iOS is the automatable signal
+`pro/apps.json`, curated by the owner. Google Play has no free API, so iOS is the automatable signal
 and Android is a manual field.
 
 PRO ONLY — a structure-layer datum; it rides the Pro export (structure), never the public map/data.
@@ -25,7 +25,7 @@ from pathlib import Path
 from . import config
 
 _ROOT = Path(__file__).resolve().parents[1]
-STORE = str(_ROOT / "manual" / "apps.json")
+STORE = str(_ROOT / "pro" / "apps.json")
 
 KINDS = ("own", "platform", "none")           # own-brand app / third-party ordering platform / no app
 PLATFORMS = ("ios", "android")
@@ -61,7 +61,7 @@ def record_of(brand: str, path: str = STORE) -> dict:
 
 
 def validate(path: str = STORE) -> list:
-    """Structural checks on manual/apps.json. Returns a list of problems ([] = valid)."""
+    """Structural checks on pro/apps.json. Returns a list of problems ([] = valid)."""
     d = load(path)
     problems = []
     for b, r in d.get("brands", {}).items():
@@ -173,7 +173,7 @@ def probe(brands=None, pause: float = 2.2, session=None, detail: bool = False) -
                attach full lookup() metadata (genre/languages/desc/seller_url) to each candidate so the
                own-vs-platform-vs-collision call can be made without a second trip.
     returns:   {brand: [ {app, seller, score, ios_url, ratings_n, updated[, genre, languages, desc,
-               seller_url]} ]} — only brands with ≥1 candidate. Does NOT write manual/apps.json.
+               seller_url]} ]} — only brands with ≥1 candidate. Does NOT write pro/apps.json.
     effects:   Network I/O. Retries each call up to 3× with backoff; a brand that never returns 200 is
                omitted (not recorded as 'no app').
     """

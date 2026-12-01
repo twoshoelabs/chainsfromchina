@@ -517,4 +517,4 @@ def status():
     if cs["total"]:
         print(f"hand-recorded historical closings: {cs['total']} "
               f"({cs['confirmed']} confirmed, {cs['uncertain']} uncertain) "
-              f"across {len(cs['chains'])} chains — see manual/closings.json")
+              f"across {len(cs['chains'])} chains — see pro/closings.json")

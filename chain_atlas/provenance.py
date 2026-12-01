@@ -18,7 +18,7 @@ edited or retired; what is proven is the content as it stood when it was stamped
 
 This is an internal integrity record. Per-location closure detail built on top of it is Pro-tier and
 is exported only to the access-controlled location, never to the public map/data. See closings.py,
-manual/closings.json and cfc-analytics-paywall.
+pro/closings.json and cfc-analytics-paywall.
 """
 import hashlib
 import json

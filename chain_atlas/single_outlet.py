@@ -10,7 +10,7 @@ AFTER closures is the opposite signal entirely: a retreat.
 SOURCES (all already measured and cited elsewhere — this is a DERIVATION, never an estimate):
   - current counted US outlets: map/data/stores.geojson (status 'open' + hand-verified 'sighting';
     'coming_soon' excluded) — the single source for every US count site-wide ([[cfc-us-count-governs]]).
-  - historical US closures: manual/closings.json (hand-recorded; may miss a pre-tracking closure, so
+  - historical US closures: pro/closings.json (hand-recorded; may miss a pre-tracking closure, so
     "never expanded" means "no closure ON RECORD" — stated as a caveat, not a claim of omniscience).
   - global scale: the register chain blurb (register.json). US entry date / first outlet: companies.json.
 
@@ -45,12 +45,12 @@ def analyze() -> dict:
     purpose:   Compute the single-US-outlet breakdown from the exported census + closings.
     returns:   dict with counts and the classified chain lists (always_one / shrank_to_one),
                each enriched with name, us_since year, global scale and first US outlet.
-    effects:   Reads map/data/stores.geojson, manual/closings.json, register.json, manual/companies.json.
+    effects:   Reads map/data/stores.geojson, pro/closings.json, register.json, manual/companies.json.
     """
     g = json.load(open("map/data/stores.geojson"))
     reg = json.load(open("register.json")).get("chains", {})
     comp = (json.load(open("manual/companies.json")).get("companies") or {})
-    cl = json.load(open("manual/closings.json"))
+    cl = json.load(open("pro/closings.json"))
     closerows = cl.get("closings", cl) if isinstance(cl, dict) else cl
 
     cur = collections.Counter()

@@ -104,7 +104,7 @@ def snapshot(con=None) -> dict:
                 "source": "hand-verified sighting"}
 
     closings = {}
-    for c in _load("manual/closings.json").get("closings", []):
+    for c in _load("pro/closings.json").get("closings", []):
         closings.setdefault(c.get("chain"), []).append(_norm(c.get("address")))
 
     register = {}

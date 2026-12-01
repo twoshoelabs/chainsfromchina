@@ -377,7 +377,7 @@ def main(argv=None):
                         print(f"        {c.get('genre','?')} · {','.join((c.get('languages') or [])[:6])}"
                               f" · {c.get('desc','')[:150]}")
             print(f"-- {len(hits)} brand(s) with candidate US app(s); VERIFY before adding to "
-                  "manual/apps.json (name collisions are common) --")
+                  "pro/apps.json (name collisions are common) --")
             return 0
         apps.report()
         return 0

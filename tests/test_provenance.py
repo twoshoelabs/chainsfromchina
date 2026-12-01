@@ -1,7 +1,7 @@
 """
 The tamper-evident provenance ledger: an append-only, hash-chained record of what we knew and when,
 used to document that we knew a store was closed on a date its operator's own locator still listed it
-open (see chain_atlas/provenance.py, manual/closings.json).
+open (see chain_atlas/provenance.py, pro/closings.json).
 
   append/verify   Fresh stamps form an intact chain: genesis prev on the first entry, each later
                   entry's prev linking to the one before, and every entry's own hash recomputable.

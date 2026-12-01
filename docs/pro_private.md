@@ -13,9 +13,11 @@ repository ignores the folder (`.gitignore`), and the code reads the files from 
 | `pro/china_stores.json` | `chain_atlas/china_stores.py`, `alerts.py`, `verify.py`, `tier_export.py`, `register.py` |
 | `pro/us_entry_models.json` | `chain_atlas/entry_models.py` |
 | `pro/pro_landing.json` | `chain_atlas/pro_landing.py` |
+| `pro/apps.json` | `chain_atlas/apps.py` (US mobile-app presence) |
+| `pro/closings.json` | `chain_atlas/closings.py`, `alerts.py`, `dossier.py`, `single_outlet.py` (the log of verified US closures and their evidence) |
 | `pro/menus/` | menu boards with legible prices |
 
-The four JSON files other than `news.json` were in `manual/` of this repository until 1 Dec 2026.
+The JSON files other than `news.json` were in `manual/` of this repository until 1 Dec 2026.
 Their earlier versions remain in this repository's history; the history was not rewritten.
 
 ## What a checkout without `pro/` does

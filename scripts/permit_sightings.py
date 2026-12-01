@@ -88,7 +88,7 @@ CONFIRMED_ELSEWHERE = {("heytea", street_key("2813 BROADWAY, Manhattan, NY 10025
                        ("heytea", street_key("2855 STEVENS CREEK BL # 1329, San Jose, CA 95050"))}
 
 # Permit rows for a store VERIFIED CLOSED BY HAND while its health permit may still read active (a
-# permit outlives the shop). Dropped here, and logged in manual/closings.json, so a later merge
+# permit outlives the shop). Dropped here, and logged in pro/closings.json, so a later merge
 # cannot re-add the address as a "new" open candidate. Retire an entry if the store reopens.
 #   heytea @ 4505 8th Ave, Brooklyn — Yelp "Yelpers report this location has closed" (claimed
 #     page), hand-observed by the operator 24 Nov 2026.
