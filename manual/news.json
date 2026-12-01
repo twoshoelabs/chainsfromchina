@@ -17,6 +17,27 @@
    "stream": "chain",
    "tier": "public",
    "status": "published",
+   "chains": [
+    "popmart"
+   ],
+   "date": "2026-11-29",
+   "lang": "en",
+   "publisher": "Yahoo News",
+   "author": "Neia Balao",
+   "title": "Macy's Thanksgiving Day Parade recap: 100th parade marches 2 days late after storm postponement",
+   "url": "https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html",
+   "topic": "brand",
+   "us_relevant": true,
+   "summary": "POP MART's float returned for the 100th Macy's Thanksgiving Day Parade in New York, held on Saturday 28 Nov 2026 after a storm forced the parade's first weather postponement. The float carried 16-foot inflatable versions of its characters Labubu and Mokoko, and Broadway actor Derek Klena performed alongside Labubu at Herald Square.",
+   "summary_zh": "泡泡玛特的花车再度亮相纽约梅西感恩节大游行。这是第100届游行，因风暴首次因天气延期，改在2026年11月28日（周六）举行。花车上有16英尺高的 Labubu 和 Mokoko 充气造型，百老汇演员 Derek Klena 在先驱广场与 Labubu 同台表演。",
+   "note": "Found 2026-12-01 while checking the owner's Macy's pop-up link. The article is a general parade recap; POP MART is one segment of it. The float's second year (it debuted in 2025).",
+   "added": "2026-12-01",
+   "id": "news_6b09ef365f76"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
    "lang": "en",
    "us_relevant": true,
    "added": "2026-11-30",
@@ -177,6 +198,26 @@
    "summary_zh": "《Daily Coffee News》查阅公开记录后发现，库迪咖啡通过多家特拉华州公司在美国布局：特许经营方 Cotti Partners LLC，以及向现有多数门店发放授权的关联公司 Cotti Tech LLC。其2026年特许经营披露文件列出25家授权门店和1家位于洛杉矶的直营店。记录显示库迪在美至少有过29家门店（该媒体未能独立核实），并计划在加州继续开店。",
    "note": "Backfill 2026-11-30; page read in the browser. Older than the other items (June 2026) but the fullest public account of Cotti's US structure.",
    "id": "news_cc1e510e8af3"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "reference",
+   "chains": [
+    "popmart"
+   ],
+   "date": "2025-11-29",
+   "lang": "en",
+   "publisher": "Secret NYC",
+   "author": "Danielle Valente",
+   "title": "A Brand-New Pop Mart Pop-Up Has Arrived At Macy’s Herald Square With Limited-Edition Merch",
+   "url": "https://secretnyc.co/pop-mart-popup-macys-herald-square/",
+   "topic": "theme",
+   "us_relevant": true,
+   "summary": "For the 2025 holiday season POP MART ran a pop-up on the main level of Macy's Herald Square in New York, with Labubu, Nyota, Baby Molly, Lazy Panda and Crybaby lines and some limited-edition items. It followed the brand's first float in the Macy's Thanksgiving Day Parade that year, which its Americas president tied to the start of its 15th anniversary.",
+   "note": "Sent by the owner 2026-12-01 as news rather than an outlet. Dated 29 Nov 2025, a year old, so outside the one-month posting rule: kept as reference. A temporary pop-up is never counted as an outlet. No source found for a 2026 edition of the pop-up.",
+   "added": "2026-12-01",
+   "id": "news_fd15dee28460"
   }
  ]
 }
