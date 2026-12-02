@@ -36,17 +36,16 @@ const CAT_BY_FORMAT = { tea: 'Tea', coffee: 'Coffee', restaurant: 'Restaurants',
   apparel: 'Apparel & Accessories', beauty: 'Beauty', electronics: 'Electronics', jewelry: 'Jewelry', pharmacy: 'Pharmacy & TCM' };
 const CAT_OVERRIDE = { mixue: 'Ice Cream' };
 let D = null;
-// Regions shown folded into one narrow column until the reader opens them: thin markets that would
-// otherwise fill the grid with empty cells (owner, 2 Dec 2026: the Gulf). A reader's own choice is
-// remembered in this browser and wins over the default.
-const COLLAPSED_BY_DEFAULT = ['Gulf'];
-const FOLD_KEY = 'cfc.register.folded';
-const folded = (() => {
+// Every region starts folded into one narrow column, so a reader sees all the geographies at once
+// and opens the ones they want (owner, 2 Dec 2026). A reader's own choice is remembered in this
+// browser and wins over the default.
+const FOLD_KEY = 'cfc.register.folded.v2';   // v2: the default became 'all folded'; older choices are dropped
+let folded = (() => {
   try {
     const saved = JSON.parse(localStorage.getItem(FOLD_KEY) || 'null');
     if (Array.isArray(saved)) return new Set(saved);
   } catch (e) { /* storage unavailable: use the default */ }
-  return new Set(COLLAPSED_BY_DEFAULT);
+  return null;   // no choice saved: main() folds every region once the markets are known
 })();
 function toggleRegion(r) {
   if (folded.has(r)) folded.delete(r); else folded.add(r);
@@ -69,6 +68,7 @@ async function main() {
     (D.derived.markets_present[b] || 0) - (D.derived.markets_present[a] || 0) || a.localeCompare(b));
 
   M = { markets, chains, cells };
+  if (!folded) folded = new Set(markets.map(m => D.markets[m].region));
   renderMatrix();
 
   // Per-chain US store counts, taken from the SAME stores.geojson the map draws and tallied by the
