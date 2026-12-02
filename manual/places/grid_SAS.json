@@ -1,0 +1,73 @@
+{
+ "_readme": [
+  "SEARCH AREAS FOR SOUTH ASIA, read by scripts/places_count.py; see grid_SEA.json for how a region grid works.",
+  "split_on = match: only firm name matches make a full rectangle worth cutting up.",
+  "max_calls_per_chain: one chain cannot cost more than this; a chain that hits it is flagged CAPPED.",
+  "crowd_min: the starting rectangle is cut into its parts once this many of a chain's results in it are",
+  "in a country not counted here. It takes in Tibet (Lhasa), Afghanistan and eastern Iran, so a brand's",
+  "branches in China could otherwise fill an answer and leave the counted countries out.",
+  "",
+  "India, Pakistan, Bangladesh, Sri Lanka and Nepal. The parts keep China out: the north-east part stops",
+  "at 28.4N, below Lhasa and Shigatse. Bhutan, the Maldives, Afghanistan and Myanmar's western edge fall",
+  "inside some parts; their listings are dropped. India's far north-east beyond 92.7E is not searched.",
+  "",
+  "Google is the main map in all five countries, but small-town coverage is thinner than in the cities."
+ ],
+ "country": "SAS",
+ "country_name": "South Asia",
+ "countries": [
+  "IN",
+  "PK",
+  "BD",
+  "LK",
+  "NP"
+ ],
+ "region_code": "in",
+ "max_depth": 10,
+ "split_on": "match",
+ "max_calls_per_chain": 200,
+ "crowd_min": 10,
+ "probe": {
+  "south_asia": {
+   "rect": [
+    5.8,
+    60.8,
+    37.1,
+    92.7
+   ],
+   "parts": {
+    "pakistan": [
+     23.6,
+     60.8,
+     37.1,
+     74.6
+    ],
+    "india_west_gujarat": [
+     20.0,
+     68.0,
+     24.7,
+     74.6
+    ],
+    "india_north": [
+     24.7,
+     74.6,
+     32.8,
+     81.0
+    ],
+    "india_east_nepal_bangladesh": [
+     20.0,
+     81.0,
+     28.4,
+     92.7
+    ],
+    "india_south_sri_lanka": [
+     5.8,
+     68.0,
+     20.0,
+     88.0
+    ]
+   }
+  }
+ },
+ "cities": {}
+}

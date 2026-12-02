@@ -1,0 +1,21 @@
+{
+ "_readme": [
+  "BANGLADESH: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "pvt ltd",
+  "private limited",
+  "godown",
+  "distributor",
+  "distributors",
+  "wholesale",
+  "service centre",
+  "service center",
+  "office",
+  "limited"
+ ],
+ "chains": {
+  "toptoy": {"queries": ["TOP TOY"], "match": [], "weak": ["top toy", "toptoy"], "note": "'Top toy' is an ordinary shop description here; the name only sends a listing to review."}
+ }
+}

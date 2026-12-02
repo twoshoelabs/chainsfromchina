@@ -1,0 +1,22 @@
+{
+ "_readme": [
+  "NEPAL: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "pvt ltd",
+  "private limited",
+  "godown",
+  "distributor",
+  "distributors",
+  "wholesale",
+  "service centre",
+  "service center",
+  "office",
+  "traders"
+ ],
+ "chains": {
+  "colorist": {"queries": ["The Colorist", "调色师"], "match": [], "weak": ["colorist", "调色师"], "note": "'The Colorist' is a common salon name here; the name only sends a listing to review."},
+  "xtep": {"add_reject": ["peak", "goldstar", "adidas", "humtto", "enterprises", "true value", "youngkers"], "note": "Multi-brand shoe dealers list Xtep beside other brands; only Xtep-signed showrooms count."}
+ }
+}

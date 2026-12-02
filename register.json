@@ -7820,17 +7820,6 @@
   },
   {
    "chain": "huawei",
-   "market": "LK",
-   "status": "present",
-   "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "Huawei experience stores in Sri Lanka via Singer (Colombo One Galle Face flagship, Majestic City, Kandy).",
-   "sources": [
-    "https://www.ft.lk/"
-   ]
-  },
-  {
-   "chain": "huawei",
    "market": "SI",
    "status": "present",
    "confidence": "medium",
@@ -7919,17 +7908,19 @@
    "chain": "xtep",
    "market": "IN",
    "status": "present",
-   "locations": 1,
-   "locations_as_of": "2026-11",
-   "first_opened": "2022",
-   "precision": "year",
+   "locations": 23,
+   "locations_as_of": "2026-12",
+   "first_opened": "2022-11",
+   "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-11-22",
-   "note": "Xtep entered India's offline market with its first store in Mumbai (Nov 2022) and has expanded brick-and-mortar retail since; interviews cite roughly 50 India stores (undated). Floor set to 1 (clearly multiple but exact current count unconfirmed).",
+   "reviewed": "2026-12-02",
+   "note": "Xtep India's own store locator (xtepindia.com, run by VIRISA Sports Pvt Ltd; read 2 Dec 2026) lists 23 XTEP stores in 14 cities, while the same page claims '25+ stores', so 23 is a floor. The first India store opened in Mumbai in Nov 2022. An undated report of 160 stores nationwide likely includes multi-brand doors and was not used.",
    "sources": [
+    "https://xtepindia.com/pages/store-locator",
     "https://in.fashionnetwork.com/news/Xtep-enters-India-s-offline-market-with-its-first-store-in-Mumbai,1457045.html",
-    "https://dfupublications.com/news/apparel/xtep-india-expands-reach-with-retail-boost-digital-enhancement"
-   ]
+    "https://www.indianretailer.com/news/xtep-expands-offline-presence-opens-first-store-mumbai"
+   ],
+   "locations_floor": true
   },
   {
    "chain": "balabala",
@@ -10454,16 +10445,19 @@
    "market": "IN",
    "status": "present",
    "locations": 200,
-   "locations_as_of": "2024",
+   "locations_as_of": "2026-01",
    "first_opened": "2017",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-11-22",
-   "note": "Entered India 2017; company reported 200+ stores across 120+ cities by 2022-2024, including flagship at DLF Mall of India and airport stores.",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "MINISO had more than 200 stores in India, per Indian Retailer (9 Jan 2026, read 2 Dec 2026). Other reported counts are higher: Retail4Growth (19 Mar 2025) said nearly 300, and an Indian Retailer interview (1 Sep 2026) said MINISO 'reportedly operates 430 stores'. None comes from MINISO itself, so the floor stays at 200 pending a company figure.",
    "sources": [
-    "https://www.aap.com.au/aapreleases/cision20220831ae59500",
-    "https://aap.com.au/aapreleases/cision20240229ae49169/"
-   ]
+    "https://indianretailer.com/franchisetv/archives/news/franchise-news-miniso-ignites-2026-expansion-new-gurugram-outlet-grows-200-plus",
+    "https://www.retail4growth.com/viewpoints/minisos-journey-to-becoming-the-worlds-leading-ip-design-retail-group-1257",
+    "https://indianretailer.com/brandlicense/archives/interviews/inside-minisos-playbook-winning-indias-gen-z-consumer.i5873",
+    "https://www.minisoindia.com/store-locator/"
+   ],
+   "locations_floor": true
   },
   {
    "chain": "miniso",
@@ -10558,44 +10552,60 @@
    "market": "PK",
    "status": "present",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "MINISO in Pakistan via franchise (~68 reported; Karachi, Lahore, Islamabad). Count dated.",
+   "reviewed": "2026-12-02",
+   "note": "MINISO launched in Pakistan in 2017 and had more than 70 retail locations by Sep 2022 (Business Recorder, 2 Sep 2022; read 2 Dec 2026). No current count found; miniso.pk's store page is behind a bot check.",
    "sources": [
-    "https://aurora.dawn.com/"
-   ]
+    "https://brecorder.com/news/amp/40195352"
+   ],
+   "locations": null,
+   "first_opened": "2017",
+   "precision": "year"
   },
   {
    "chain": "miniso",
    "market": "BD",
    "status": "present",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "MINISO in Bangladesh (entered 2017/18; Dhaka flagship Bashundhara City; Chattogram).",
+   "reviewed": "2026-12-02",
+   "note": "MINISO began operating in Bangladesh in 2017 and is run through franchise partners (TBS, 9 Feb 2026, read 2 Dec 2026). The Feb 2026 Meridian Kohinoor City opening was its third outlet in Chattogram; no current national total was found, and a 2021 figure of 14 is out of date.",
    "sources": [
-    "https://www.tbsnews.net/"
-   ]
+    "https://www.tbsnews.net/node/1356631"
+   ],
+   "locations": null,
+   "first_opened": "2017",
+   "precision": "year"
   },
   {
    "chain": "miniso",
    "market": "LK",
    "status": "present",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "MINISO in Sri Lanka via master franchisee Abans (~6 showrooms; Colombo, Kurunegala).",
+   "reviewed": "2026-12-02",
+   "note": "MINISO trades in Sri Lanka through Abans PLC, its exclusive partner since 2021. Daily FT (25 Jul 2025, read 2 Dec 2026) names 6 stores: Rajagiriya (Onyx Towers, opened 4 Jul 2025), One Galle Face, Colombo City Centre, Bambalapitiya, Kurunegala and Havelock City. Floor: later openings (e.g., Nugegoda) are not confirmed by a source.",
    "sources": [
-    "https://www.ft.lk/"
-   ]
+    "https://www.ft.lk/lifestyle/Abans-expands-global-lifestyle-giant-Miniso-to-Rajagiriya/8-779436",
+    "https://www.dailymirror.lk/other/Abans-partners-with-Miniso-as-master-franchisee/117-235548"
+   ],
+   "locations": 6,
+   "locations_as_of": "2025-07",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null
   },
   {
    "chain": "miniso",
    "market": "NP",
    "status": "present",
-   "confidence": "low",
-   "reviewed": "2026-11-22",
-   "note": "MINISO in Nepal (Kathmandu flagship Rising Mall, Patan). Sources dated; verify.",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "MINISO held a flagship opening at Rising Mall, Durbarmarg, Kathmandu on 1 to 8 Oct 2016 (ICT Frame, 30 Sep 2016), and Binayak Group opened a Pokhara showroom on 14 Dec 2017 (New Business Age). Read 2 Dec 2026; no current count found.",
    "sources": [
-    "https://en.wikipedia.org/wiki/MINISO"
-   ]
+    "https://ictframe.com/miniso-flagship-store-opening-soon",
+    "https://newbusinessage.com/news/7123/minisos-showroom-in-pokhara"
+   ],
+   "locations": null,
+   "first_opened": "2016",
+   "precision": "year"
   },
   {
    "chain": "miniso",
@@ -10744,12 +10754,15 @@
    "first_opened": "2017",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "Xiaomi runs exclusive-brand retail in India (flagship Mi Home stores in major cities plus small franchised Mi Store outlets). The widely-cited \"3,000\" is the 2020 \"3,000th Mi Store\" milestone — a peak-era figure; Xiaomi's India offline network has contracted substantially since 2022 and no current, independently verifiable store count is available, so recorded as present without a count.",
+   "reviewed": "2026-12-02",
+   "note": "Xiaomi sells through more than 400 exclusive stores in India, per Outlook Business (7 Aug 2026, read 2 Dec 2026) on the Mijia launch. These are Xiaomi-only stores (Mi Home and Mi Store formats). Multi-brand dealers and Xiaomi's roughly 18,000-outlet partner network (Reuters, Jul 2023) are not counted.",
    "sources": [
-    "https://m.gsmarena.com/xiaomi_opens_its_first_mi_home_in_india-news-24976.php",
-    "https://www.techradar.com/news/xiaomi-opens-its-3000th-mi-store-in-india"
-   ]
+    "https://www.outlookbusiness.com/corporate/xiaomi-expands-beyond-smartphones-with-mijia-launch-targets-indias-home-appliance-market",
+    "https://www.brecorder.com/news/amp/40252881"
+   ],
+   "locations": 400,
+   "locations_as_of": "2026-08",
+   "locations_floor": true
   },
   {
    "chain": "xiaomi",
@@ -10833,22 +10846,32 @@
    "market": "LK",
    "status": "present",
    "confidence": "medium",
-   "reviewed": "2026-11-22",
-   "note": "Xiaomi Exclusive Store opened ~2026 at One Galle Face, Colombo (via Abans).",
+   "reviewed": "2026-12-02",
+   "note": "Xiaomi Sri Lanka and Abans opened a Xiaomi Exclusive Store at One Galle Face Mall, Lower Ground, Colombo on 17 Jun 2026 with the Xiaomi 17T launch (Daily FT, 22 Jun 2026; read 2 Dec 2026). Xiaomi is also sold through Abans Elite showrooms, which are dealer-named and not counted.",
    "sources": [
-    "https://www.ft.lk/"
-   ]
+    "https://www.ft.lk/it-telecom-tech/Xiaomi-Exclusive-Store-powered-by-Abans-opens-at-OGF/50-793637",
+    "https://www.ft.lk/advertorial/Sri-Lanka-s-First-Official-Xiaomi-Exclusive-Store-Opens-at-One-Galle-Face-Mall/10529-793593"
+   ],
+   "locations": 1,
+   "locations_as_of": "2026-06",
+   "first_opened": "2026-06-17",
+   "precision": "day"
   },
   {
    "chain": "xiaomi",
    "market": "NP",
    "status": "present",
-   "confidence": "low",
-   "reviewed": "2026-11-22",
-   "note": "Authorized Mi Stores in Nepal (Kathmandu, Butwal, Biratnagar). Dated.",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "Xiaomi entered Nepal in 2018. It had 4 authorized Mi Stores in Mar 2020 (New Road, Chabahil, Pulchowk, Biratnagar; Annapurna Express), opened a fifth at Kalanki in Aug 2021, Butwal in Dec 2021, and Banepa and Balaju BG Mall in Jan 2022 (ShareSansar). Read 2 Dec 2026; no current count found.",
    "sources": [
-    "https://www.mi.com/np/"
-   ]
+    "https://theannapurnaexpress.com/story/17765",
+    "https://www.sharesansar.com/newsdetail/xiaomi-launches-its-authorized-mi-store-in-banepa-and-balaju-targets-to-double-up-number-of-mi-stores-in-nepal-2022-01-12",
+    "https://nepalitelecom.com/2021/08/xiaomi-launches-its-5th-authorized-mi-store-in-kalanki.html"
+   ],
+   "locations": null,
+   "first_opened": null,
+   "precision": null
   },
   {
    "chain": "xiaomi",
@@ -14018,16 +14041,16 @@
   {
    "chain": "yoyoso",
    "market": "IN",
-   "status": "present",
+   "status": "exited",
    "locations": null,
-   "locations_as_of": "2020",
-   "first_opened": "2018",
-   "precision": "year",
-   "confidence": "low",
-   "reviewed": "2026-11-14",
-   "note": "India: 2018 licensing deal with Tablez (LuLu Group) to open 30 stores; current count unverified.",
+   "first_opened": "2019-09",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "Exited: the owner's check on 2 Dec 2026 found every India YOYOSO store marked permanently closed. YOYOSO came to India under a licensing deal with Tablez (2018) and opened its first two stores at Vega City Mall and RMZ Galleria, Bengaluru, in Sep 2019. The closing dates were not found.",
    "sources": [
-    "https://in.fashionnetwork.com/news/Chinese-brand-yoyoso-partners-with-tablez-for-indian-entry,1005105.html"
+    "https://in.fashionnetwork.com/news/Chinese-brand-yoyoso-partners-with-tablez-for-indian-entry,1005105.html",
+    "https://fibre2fashion.com/news/fashion-news/tablez-launches-two-stores-of-lifestyle-brand-yoyoso-251831-newsdetails.htm?amp=true"
    ]
   },
   {
@@ -18580,6 +18603,235 @@
    "reviewed": "2026-12-02",
    "note": "A restaurant in Ueno, Tokyo (Yushima 3-41-2, 2F), was planned to open in Nov 2026 but was not yet open on 2 Dec 2026 (owner-checked). Watch for the opening.",
    "sources": []
+  },
+  {
+   "chain": "mumuso",
+   "market": "IN",
+   "status": "present",
+   "locations": 45,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2018",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "MUMUSO's India store locator (mumuso.co.in, read 2 Dec 2026) lists 44 open stores, run by MUMUSO Retail Private Limited and concentrated in West Bengal, the Northeast and Kerala. One Kokrajhar entry marked 'coming soon' was left out. The Aurus Mall, Guwahati store, opened Oct 2026 per Indian Retailer, is not on the locator yet and was added. The site claims '52+ stores', so 45 is a floor; the first store opened on Park Street, Kolkata in Sep 2018.",
+   "sources": [
+    "https://mumuso.co.in/pages/store-locator",
+    "https://www.indianretailer.com/news/tag/mumuso",
+    "https://franchiseindia.com/insights/en/article/mumuso-enters-india-by-opening-its-premiere-flagship-store-in-kolkata.51547"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "BD",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "Huawei returned to the Bangladesh device market in June 2026 through distributor DX Group (TBS, 5 Jun 2026). Huawei's own Bangladesh store list (read 2 Dec 2026) names about 110 partner outlets, but only 3 under Huawei's name: two \"HUAWEI Brandshop\" units (Sylhet; Akhtaruzzaman Center, Agrabad, Chattogram) and a \"HUAWEI Display Zone\" at Bashundhara City; the rest are dealer-named and not counted.",
+   "sources": [
+    "https://consumer.huawei.com/bd/retail/",
+    "https://www.tbsnews.net/tech/huawei-returns-bangladesh-smartphones-tablets-wearables-after-years-hiatus-1454521"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "BD",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-02",
+   "locations_floor": true,
+   "first_opened": "2026-02",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "MUMUSO launched in Bangladesh in early Feb 2026 at Center Point, Uttara, opened in Dhanmondi on 8 Feb and at Bashundhara City on 27 Feb 2026 (its third store), with Banani-11 announced as the fourth (The Report, Observer BD; read 2 Dec 2026). Count is a floor: no report confirms the Banani opening. Press calls it a Chinese lifestyle brand.",
+   "sources": [
+    "https://thereport.live/business/chineselifestyle-brand-mumuso-makes-grand-debut-in-dhaka-with-bachelor-point-team/39173",
+    "https://thereport.live/business/mumuso-opens-second-outlet-in-dhanmondi/39236",
+    "https://observerbd.com/news/568242"
+   ]
+  },
+  {
+   "chain": "yoyoso",
+   "market": "BD",
+   "status": "present",
+   "locations": 6,
+   "locations_as_of": "2025-10",
+   "locations_floor": true,
+   "first_opened": "2020-06-01",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "YOYOSO Bangladesh, brought in by Fakir Apparels (Fakir Group), opened its first store in Banani on 1 Jun 2020 (Daily Star). Its Bashundhara City store, opened Oct 2025, was its sixth, after Banani, Dhanmondi, Jamuna Future Park, Narayanganj and Khilgaon (Daily Star, 17 Oct 2025; read 2 Dec 2026). Floor: later openings are not covered.",
+   "sources": [
+    "https://www.thedailystar.net/business/organisation-news/press-releases/news/yoyoso-bangladesh-opens-new-outlet-bashundhara-city",
+    "https://www.thedailystar.net/business/news/new-stores-open-doors-defying-pandemic-1938981"
+   ]
+  },
+  {
+   "chain": "bingxue",
+   "market": "LK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-05",
+   "locations_floor": true,
+   "first_opened": "2026-05-16",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "Bingxue's first Sri Lanka outlet opened in Dehiwala on 16 May 2026, run by master franchisee Icetalk Time Ltd, Colombo (Daily FT, 21 May 2026; read 2 Dec 2026). A Sunday Times piece (30 Aug 2026) says Bing Chun, BingYu and Bingxue together had scaled to more than 32 branches, without a per-brand split, so only the Dehiwala store is counted (floor).",
+   "sources": [
+    "https://www.ft.lk/food__beverage/Bingxue-Sri-Lanka-opens-its-first-outlet-in-Dehiwala/39-792190",
+    "https://www.sundaytimes.lk/260830/business-times/proliferation-of-small-businesses-by-chinese-nationals-in-sri-lanka-653445.html"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "NP",
+   "status": "present",
+   "locations": 7,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2011-09",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "At least seven ANTA-signed stores, owner-checked 2 Dec 2026, all trading: Labim Mall, Civil Mall, Kumaripati, City Center, Durbar Marg, Kalanki and Radhe Radhe (Madhyapur Thimi). Three shops that share their sign with another brand are left out: Anta X-tep Showroom (Lalitpur Mall), ANTA PEAK (Boudha) and Skechers & Anta. Anta Sports Nepal, a franchise, opened its first store at Jyatha near Thamel in Sep 2011 (New Business Age, undated).",
+   "sources": [
+    "https://www.newbusinessage.com/Articles/view/1293"
+   ]
+  },
+  {
+   "chain": "yoyoso",
+   "market": "NP",
+   "status": "present",
+   "locations": 11,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Eleven YOYOSO stores in the Kathmandu valley, owner-checked 2 Dec 2026, all trading: Durbar Marg, Khusibu, Maitidevi, City Center, Bishalnagar, Tahachal, Jhamsikhel, Baneshwor, Bouddha, Budhanilkantha and Bhainsepati (Lalitpur). Shops outside the valley were not checked, so eleven is a floor.",
+   "sources": []
+  },
+  {
+   "chain": "xtep",
+   "market": "NP",
+   "status": "present",
+   "locations": 7,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2016",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "At least seven Xtep showrooms, owner-checked 2 Dec 2026: New Road (Ranjana Galli, signed XTEP), Koteshwor, Chitwan, Boudha, City Square Mall, Chakrapath and Kumaripati. A People's Plaza shop that also carries another store's name is left out. Rainbow Pvt Ltd is the authorized distributor and launched the brand in 2016 (Republica, 4 Aug 2016).",
+   "sources": [
+    "https://myrepublica.nagariknetwork.com/news/bimal-named-xtep-brand-ambassador"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "NP",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "At least three Li-Ning showrooms, owner-checked 2 Dec 2026: Civil Mall (stores 118 and 119, Kanti Path), Boudha (Tusal Chowk) and Jawalakhel. China Trade Link Co., the authorized distributor, had opened five by Aug 2023 (Himalayan Times, 20 Aug 2023), so later closures or openings are not known.",
+   "sources": [
+    "https://thehimalayantimes.com/ampArticle/1022065"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "LK",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2018-07",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Two stores signed Ximi Vogue, owner-checked 2 Dec 2026, both trading: One Galle Face Mall, Colombo, and Ward Street, Kandy. Ximivogue Sri Lanka opened in Jul 2018 with a Maharagama flagship (Daily FT, 28 Sep 2018); that shop now trades as Nick Nack under the same operator's phone number, so it is not counted.",
+   "sources": [
+    "https://www.ft.lk/lifestyle/Ximivogue-expands-to-Kandy-City-Centre/8-663617",
+    "https://www.ft.lk/apparel__fashion__design/Fast-fashion-Korean-brand-XIMIVOGUE-launches-in-Sri-Lanka/10404-660398"
+   ]
+  },
+  {
+   "chain": "yoyoso",
+   "market": "PK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One store, Shop 69, G Block, Sector G, DHA Phase 1, Lahore, owner-checked 2 Dec 2026: trading, signed YOYOSO over the entrance, with yoyosopk.com as its website. Opening date not found.",
+   "sources": [
+    "https://yoyosopk.com"
+   ]
+  },
+  {
+   "chain": "mumuso",
+   "market": "PK",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2020-01-19",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "At least three Mumuso stores, owner-checked 2 Dec 2026: Lucky One Mall, Karachi (the 2020 flagship), Emporium Mall, Lahore, and Islamabad near F-11 Markaz. Counters inside other retailers are not counted (owner): Debenhams at Dolmen Mall Clifton, Sanaullah on Tariq Road, and a D. Watson store in Islamabad. A KDA Gulshan listing in Karachi could not be confirmed and the head office is not a store. The first store opened at F-10 Markaz, Islamabad, on 19 Jan 2020 (Dawn Aurora). Marketed as Korean but China-origin.",
+   "sources": [
+    "https://aurora.dawn.com/news/1143911",
+    "https://profit.pakistantoday.com.pk/2020/09/28/mumuso-launches-flagship-store-at-lucky-one-mall"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "BD",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-02-22",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One showroom, OPPEIN Dhaka, House 07, first floor, Road 14, Dhaka 1212, owner-checked 2 Dec 2026: trading under the OPPEIN name and linking to OPPEIN's own site. It opened with a launch event on 22 Feb 2025 (press item, 24 Mar 2025).",
+   "sources": [
+    "https://www.thegolfhousebd.com/zamal-wins-bashundhara-open/img_5551"
+   ]
+  },
+  {
+   "chain": "ximivogue",
+   "market": "PK",
+   "status": "present",
+   "locations": 8,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Eight stores named Ximi Vogue, owner-checked 2 Dec 2026, all trading: Lahore (Fortress Square Mall, Emporium Mall, Gulberg Galleria), Rawalpindi (Zarkon Plaza, Saddar; Giga Mall, DHA Phase II), Peshawar (University Town), Swat (Swat Towers) and Wah (New City Arcade). The brand's own site reported the Swat store's opening, about 2021. Opening dates for the others were not found.",
+   "sources": [
+    "https://cn.ximiso.com/newsDetail/XIMIVOGUE%20New%20Store%20in%20Pakistan",
+    "https://www.ximiso.com/stores"
+   ]
   }
  ]
 }

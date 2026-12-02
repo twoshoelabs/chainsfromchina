@@ -1,0 +1,23 @@
+{
+ "_readme": [
+  "SRI LANKA: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "pvt ltd",
+  "private limited",
+  "godown",
+  "distributor",
+  "distributors",
+  "wholesale",
+  "service centre",
+  "service center",
+  "office",
+  "(pvt) ltd"
+ ],
+ "chains": {
+  "kkv": {"queries": ["KKV"], "match": [], "weak": ["kkv"], "note": "KKV is common initials in South Asia (KKV Chowk, KKV Auto Garage); the name only sends a listing to review."},
+  "anta": {"add_reject": ["hideout"], "note": "A guesthouse named Anta's Hideout."},
+  "yoyoso": {"add_reject": ["agency"], "note": "An agency, not a store."}
+ }
+}

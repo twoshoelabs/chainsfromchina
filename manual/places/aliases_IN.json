@@ -1,0 +1,37 @@
+{
+ "_readme": [
+  "INDIA: what is local, on top of aliases_common.json and aliases_world.json."
+ ],
+ "inherits": "world",
+ "non_outlet_terms": [
+  "pvt ltd",
+  "private limited",
+  "godown",
+  "distributor",
+  "distributors",
+  "wholesale",
+  "service centre",
+  "service center",
+  "office",
+  "dealer",
+  "showroom office"
+ ],
+ "chains": {
+  "xiaomi": {"add_match": ["mi home"], "note": "In India 'Mi Home' is Xiaomi's own store format, and 'Mi Store' its single-brand partner store; both are signed for Xiaomi alone."},
+  "kkv": {"queries": ["KKV"], "match": [], "weak": ["kkv"], "note": "KKV is common initials in South Asia (KKV Chowk, KKV Auto Garage); the name only sends a listing to review."},
+  "toptoy": {"queries": ["TOP TOY"], "match": [], "weak": ["top toy", "toptoy"], "note": "'Top toy' is an ordinary shop description here; the name only sends a listing to review."},
+  "ziyan": {"queries": ["Ziyan", "紫燕百味鸡"], "match": [], "weak": ["ziyan", "紫燕"], "note": "Ziyan is a common name for shawarma and chicken shops here; the name only sends a listing to review."},
+  "colorist": {"queries": ["The Colorist", "调色师"], "match": [], "weak": ["colorist", "调色师"], "note": "'The Colorist' is a common salon name here; the name only sends a listing to review."},
+  "baheli": {"queries": ["Baheli", "八合里"], "match": [], "weak": ["baheli", "八合里"], "note": "Baheli is a place name in India."},
+  "mollytea": {"queries": ["Molly Tea", "茉莉奶白"], "match": [], "weak": ["molly tea", "茉莉奶白"], "note": "'Molly Tea Shop' is a likely namesake; review by hand."},
+  "lining": {"queries": ["Li-Ning", "李宁"], "match": ["李宁", "李寧", "li ning badminton", "li ning sports", "li ning store", "li ning hundred"], "weak": ["li ning"], "reject": ["works", "car", "sofa", "boutique", "lace"], "note": "'Lining works' are upholstery and car-trim shops; only Li-Ning's own store wording counts."},
+  "olight": {"add_reject": ["fan o light", "air o light"], "note": "'Fan O Light' electrical shops."},
+  "dreame": {"add_reject": ["digital marketing", "car service", "dynamos"], "note": "A marketing firm and a car-service garage."},
+  "jnby": {"add_reject": ["media"], "note": "JNBY Media House is unrelated."},
+  "chabaidao": {"add_reject": ["lake"], "note": "Chapanda Lake is a place."},
+  "mstand": {"add_reject": ["xpo"], "note": "M-Stand Xpo is a display-stand maker."},
+  "wallace": {"add_reject": ["住宅", "花园", "garden"], "note": "A residential building in Chennai."},
+  "anta": {"add_reject": ["field", "gym"], "note": "Anta is also a place and a surname here."},
+  "sport361": {"queries": ["361 Degrees", "361度"], "match": ["361度", "361 sport", "361 degrees store", "361 store"], "weak": ["361 degrees", "361 degree"], "reject": ["marketing", "media", "design", "studio", "solutions", "online", "scope"], "note": "'361 Degrees' is a common firm name in India; only store wording counts."}
+ }
+}
