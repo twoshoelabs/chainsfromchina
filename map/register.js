@@ -36,6 +36,24 @@ const CAT_BY_FORMAT = { tea: 'Tea', coffee: 'Coffee', restaurant: 'Restaurants',
   apparel: 'Apparel & Accessories', beauty: 'Beauty', electronics: 'Electronics', jewelry: 'Jewelry', pharmacy: 'Pharmacy & TCM' };
 const CAT_OVERRIDE = { mixue: 'Ice Cream' };
 let D = null;
+// Regions shown folded into one narrow column until the reader opens them: thin markets that would
+// otherwise fill the grid with empty cells (owner, 2 Dec 2026: the Gulf). A reader's own choice is
+// remembered in this browser and wins over the default.
+const COLLAPSED_BY_DEFAULT = ['Gulf'];
+const FOLD_KEY = 'cfc.register.folded';
+const folded = (() => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FOLD_KEY) || 'null');
+    if (Array.isArray(saved)) return new Set(saved);
+  } catch (e) { /* storage unavailable: use the default */ }
+  return new Set(COLLAPSED_BY_DEFAULT);
+})();
+function toggleRegion(r) {
+  if (folded.has(r)) folded.delete(r); else folded.add(r);
+  try { localStorage.setItem(FOLD_KEY, JSON.stringify([...folded])); } catch (e) { /* ignore */ }
+  renderMatrix();
+}
+let M = null;   // what renderMatrix needs: { markets, chains, cells }
 const catOf = c => CAT_OVERRIDE[c] || CAT_BY_FORMAT[(D.chains[c] || {}).format] || 'Other';
 
 async function main() {
@@ -50,42 +68,8 @@ async function main() {
   const chains = Object.keys(D.chains).sort((a, b) =>
     (D.derived.markets_present[b] || 0) - (D.derived.markets_present[a] || 0) || a.localeCompare(b));
 
-  // Region headers span their markets, so Europe reads as one block.
-  const spans = [];
-  for (const m of markets) {
-    const r = D.markets[m].region;
-    if (spans.length && spans[spans.length - 1].r === r) spans[spans.length - 1].n++;
-    else spans.push({ r, n: 1 });
-  }
-
-  let h = '<table class="reg"><thead><tr><th class="corner"></th>' +
-    spans.map(s => `<th class="region" colspan="${s.n}">${esc(t('reg.region.'+s.r, s.r))}</th>`).join('') +
-    '</tr><tr><th class="corner"></th>' +
-    markets.map(m => `<th title="${esc(D.markets[m].name)}">${esc(m)}</th>`).join('') +
-    '</tr></thead><tbody>';
-  // Rows grouped by retail type; within each type the most-widely-expanded chain leads (chains is
-  // already sorted by markets present). A category band spans the whole width above its chains.
-  const byCat = {};
-  for (const c of chains) (byCat[catOf(c)] = byCat[catOf(c)] || []).push(c);
-  const cats = [...CAT_ORDER.filter(c => byCat[c]), ...Object.keys(byCat).filter(c => !CAT_ORDER.includes(c))];
-  for (const cat of cats) {
-    h += `<tr class="catrow"><th class="catcell" colspan="${markets.length + 1}">${esc(t('reg.cat.'+cat, cat))}</th></tr>`;
-    for (const c of byCat[cat]) {
-      h += `<tr data-chain="${esc(c)}"><th class="chain">${chainLabel(D.chains[c])}</th>`;
-      for (const m of markets) {
-        const e = cells[c + '/' + m];
-        h += `<td class="${cellClass(e)}" data-key="${esc(c + '/' + m)}">${cellText(e)}</td>`;
-      }
-      h += '</tr>';
-    }
-  }
-  h += '</tbody></table>';
-  document.getElementById('matrix').innerHTML = h;
-
-  for (const td of document.querySelectorAll('.reg td')) {
-    td.addEventListener('pointerenter', ev => tip(ev, cells[td.dataset.key], td.dataset.key));
-    td.addEventListener('pointerleave', () => { document.getElementById('tip').hidden = true; });
-  }
+  M = { markets, chains, cells };
+  renderMatrix();
 
   // Per-chain US store counts, taken from the SAME stores.geojson the map draws and tallied by the
   // SAME rule the map uses: OPEN outlets only (open + hand-verified sighting), with announced /
@@ -105,6 +89,90 @@ async function main() {
   usView(chains, markets, cells, usCount);
   document.getElementById('asof').textContent = t('register.asof', `Last updated ${D.as_of}.`, {date:D.as_of});
   setupRegFilter();
+}
+
+/*
+ * The chains x markets grid. A folded region becomes one narrow column whose cell says in how many
+ * of the region's markets the chain is present; its header is the button that opens it again.
+ */
+function renderMatrix() {
+  const { markets, chains, cells } = M;
+  // Region groups in column order, so each header spans its own markets (Europe reads as one block).
+  const groups = [];
+  for (const m of markets) {
+    const r = D.markets[m].region;
+    if (groups.length && groups[groups.length - 1].r === r) groups[groups.length - 1].ms.push(m);
+    else groups.push({ r, ms: [m] });
+  }
+  const regName = r => t('reg.region.' + r, r);
+  const head = g => {
+    const shut = folded.has(g.r);
+    const label = `${esc(regName(g.r))} <span class="fold-mark" aria-hidden="true">${shut ? '+' : '\u2212'}</span>`;
+    const what = shut ? t('reg.fold.open', `Show the ${g.ms.length} ${regName(g.r)} markets`, { n: g.ms.length, region: regName(g.r) })
+                      : t('reg.fold.close', `Fold the ${regName(g.r)} markets into one column`, { region: regName(g.r) });
+    return `<th class="region${shut ? ' folded' : ''}" colspan="${shut ? 1 : g.ms.length}">` +
+      `<button type="button" class="fold" data-region="${esc(g.r)}" aria-expanded="${!shut}" title="${esc(what)}">${label}</button></th>`;
+  };
+  const cols = groups.flatMap(g => folded.has(g.r) ? [{ fold: g }] : g.ms.map(m => ({ m })));
+
+  let h = '<table class="reg"><thead><tr><th class="corner"></th>' + groups.map(head).join('') +
+    '</tr><tr><th class="corner"></th>' +
+    cols.map(col => col.fold
+      ? `<th class="foldcol" title="${esc(col.fold.ms.map(m => D.markets[m].name).join(', '))}">${t('reg.fold.mkts', `${col.fold.ms.length} mkts`, { n: col.fold.ms.length })}</th>`
+      : `<th title="${esc(D.markets[col.m].name)}">${esc(col.m)}</th>`).join('') +
+    '</tr></thead><tbody>';
+  // Rows grouped by retail type; within each type the most-widely-expanded chain leads (chains is
+  // already sorted by markets present). A category band spans the whole width above its chains.
+  const byCat = {};
+  for (const c of chains) (byCat[catOf(c)] = byCat[catOf(c)] || []).push(c);
+  const cats = [...CAT_ORDER.filter(c => byCat[c]), ...Object.keys(byCat).filter(c => !CAT_ORDER.includes(c))];
+  for (const cat of cats) {
+    h += `<tr class="catrow"><th class="catcell" colspan="${cols.length + 1}">${esc(t('reg.cat.'+cat, cat))}</th></tr>`;
+    for (const c of byCat[cat]) {
+      h += `<tr data-chain="${esc(c)}"><th class="chain">${chainLabel(D.chains[c])}</th>`;
+      for (const col of cols) {
+        if (col.fold) {
+          const n = col.fold.ms.filter(m => (cells[c + '/' + m] || {}).status === 'present').length;
+          // The number of markets the chain is present in, not a store count; styled apart from counts.
+          h += `<td class="foldcell${n ? ' has' : ' c-none'}" data-fold="${esc(c + '|' + col.fold.r)}">` +
+            (n ? `<span class="mk">${n}/${col.fold.ms.length}</span>` : '<span class="dotmark">\u00b7</span>') + '</td>';
+        } else {
+          const e = cells[c + '/' + col.m];
+          h += `<td class="${cellClass(e)}" data-key="${esc(c + '/' + col.m)}">${cellText(e)}</td>`;
+        }
+      }
+      h += '</tr>';
+    }
+  }
+  h += '</tbody></table>';
+  document.getElementById('matrix').innerHTML = h;
+
+  for (const b of document.querySelectorAll('#matrix button.fold'))
+    b.addEventListener('click', () => toggleRegion(b.dataset.region));
+  for (const td of document.querySelectorAll('.reg td')) {
+    td.addEventListener('pointerenter', ev => td.dataset.fold ? foldTip(ev, td.dataset.fold) : tip(ev, cells[td.dataset.key], td.dataset.key));
+    td.addEventListener('pointerleave', () => { document.getElementById('tip').hidden = true; });
+  }
+  const box = document.getElementById('reg-filter');
+  if (box && box.value) applyRegFilter(box.value);
+}
+
+// Tooltip for a folded region's cell: where the chain is present, and how to open the region.
+function foldTip(ev, key) {
+  const [c, r] = key.split('|');
+  const ms = M.markets.filter(m => D.markets[m].region === r);
+  const here = ms.filter(m => (M.cells[c + '/' + m] || {}).status === 'present').map(m => D.markets[m].name);
+  const tipEl = document.getElementById('tip');
+  const reg = t('reg.region.' + r, r);
+  tipEl.innerHTML = `<b>${chainLabel(D.chains[c], { short: true })} · ${esc(reg)}</b>` +
+    (here.length
+      ? t('reg.fold.tip.in', `Present in ${here.length} of ${ms.length} markets: ${esc(here.join(', '))}.`,
+          { n: here.length, of: ms.length, list: esc(here.join('\u3001')) })
+      : t('reg.fold.tip.none', `Not recorded as present in any of the ${ms.length} markets.`, { of: ms.length })) +
+    `<div class="meta">${t('reg.fold.tip.how', 'Click the region heading to show each market.')}</div>`;
+  tipEl.hidden = false;
+  tipEl.style.left = Math.min(ev.clientX + 14, innerWidth - 320) + 'px';
+  tipEl.style.top = (ev.clientY + 14) + 'px';
 }
 
 // Every string a chain can be found by: its id, trading name, the alternate romanization (name_us /

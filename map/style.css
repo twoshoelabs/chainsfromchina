@@ -169,6 +169,17 @@ table.reg th.region{
   color:var(--muted); font-weight:600; background:var(--paper);
 }
 table.reg th.chain{text-align:left; white-space:nowrap; font-weight:600; background:var(--surface)}
+/* Region headings are buttons: a folded region is one narrow column ("+" opens it). */
+table.reg th.region button.fold{all:unset; cursor:pointer; display:block; width:100%; text-align:center;
+  font:inherit; letter-spacing:inherit; text-transform:inherit; color:inherit; white-space:nowrap}
+table.reg th.region button.fold:hover, table.reg th.region button.fold:focus-visible{color:var(--accent)}
+table.reg th.region button.fold:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+table.reg th.region .fold-mark{margin-left:3px; font-weight:700}
+table.reg th.region.folded{background:color-mix(in srgb, var(--accent) 6%, var(--paper))}
+table.reg th.foldcol{color:var(--muted); font-weight:600; white-space:nowrap; font-size:11px}
+/* A folded cell counts markets ("2/6"), not stores: small, italic, on a hatched ground. */
+table.reg td.foldcell{color:var(--muted); background:repeating-linear-gradient(135deg, var(--surface) 0 6px, color-mix(in srgb, var(--rule) 35%, var(--surface)) 6px 7px)}
+table.reg td.foldcell .mk{font-size:11px; font-style:italic; font-weight:600; color:var(--accent)}
 table.reg th.chain .zh{margin-left:6px}
 table.reg td{background:var(--surface); font-variant-numeric:tabular-nums; cursor:default}
 td.c-yes{background:color-mix(in srgb, var(--accent) 12%, var(--surface)); font-weight:600}
