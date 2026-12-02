@@ -3403,16 +3403,17 @@
    "chain": "luckin",
    "market": "SG",
    "status": "present",
-   "locations": 100,
-   "locations_as_of": "2026-09",
+   "locations": 108,
+   "locations_as_of": "2026-11",
    "first_opened": "2023-03-31",
    "precision": "day",
    "confidence": "high",
-   "reviewed": "2026-10-12",
-   "note": "First overseas market (Marina Square / Ngee Ann City, 31 Mar 2023). Opened its 100th Singapore store, in Bugis, in Sept 2026 — now Singapore's second-largest coffee chain by store count, with 1.9 million cumulative customers and 860+ staff there.",
+   "reviewed": "2026-12-02",
+   "note": "First overseas market (Marina Square / Ngee Ann City, 31 Mar 2023). Opened its 100th Singapore store, in Bugis, in Sept 2026; 108 directly operated outlets as of 27 Nov 2026 (Lianhe Zaobao), against Starbucks' 138. Mostly small grab-and-go units, now adding some seated cafes.",
    "sources": [
     "https://investor.luckincoffee.com/",
-    "https://www.taiwannews.com.tw/news/6447513"
+    "https://www.taiwannews.com.tw/news/6447513",
+    "https://www.zaobao.com.sg/en/finance/singapore/luckin-has-108-outlets-singapore-can-it-overtake-starbucks-138"
    ]
   },
   {

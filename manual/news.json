@@ -18,6 +18,27 @@
    "tier": "public",
    "status": "published",
    "chains": [
+    "luckin"
+   ],
+   "date": "2026-11-30",
+   "lang": "en",
+   "topic": "offering",
+   "us_relevant": true,
+   "publisher": "QSR Magazine",
+   "author": "Ben Coley",
+   "title": "Luckin Coffee Launches Snow Cheesecake Lineup",
+   "url": "https://www.qsrmagazine.com/food/beverage/luckin-coffee-launches-snow-cheesecake-lineup/",
+   "summary": "Luckin's Snow Cheesecake Latte and Snow Cheesecake Matcha Latte, both topped with a salted cheese cold foam, go on sale at participating US stores from December 7, 2026. It is Luckin's second US holiday launch this season, after the Toffee Hazelnut Latte and Crème Brûlée Latte in November.",
+   "summary_zh": "瑞幸的雪芝士拿铁和雪芝士抹茶拿铁均配咸芝士奶盖，自2026年12月7日起在美国部分门店发售。这是瑞幸本季在美国的第二轮节日新品，此前11月已推出太妃榛果拿铁和焦糖布蕾拿铁。",
+   "note": "Owner-supplied 2026-12-02 via the Yahoo copy (https://www.yahoo.com/lifestyle/food-drink/articles/luckin-coffee-launches-snow-cheesecake-211519681.html); cited at QSR, the original publisher. Reads as a company announcement.",
+   "added": "2026-12-02",
+   "id": "news_8cdd87887337"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
+   "chains": [
     "popmart"
    ],
    "date": "2026-11-29",
