@@ -176,7 +176,6 @@
   "xiangtianxia": {"queries": ["香天下火锅"], "match": ["香天下", "xiang tian xia"], "weak": [], "note": "The register name 'Xiang Hotpot' matched every '... Xiang Hotpot' in the country."},
   "laowang": {"queries": ["捞王锅物料理", "捞王猪肚鸡"], "match": ["捞王锅物", "捞王猪肚鸡", "撈王鍋物", "撈王豬肚雞"], "weak": ["laowang"], "reject": ["干捞王", "老王"]},
   "xiaocaiyuan": {"queries": ["小菜园新徽菜"], "match": ["小菜园新徽菜"], "weak": ["小菜园", "xiao cai yuan"], "reject": ["小小菜园", "民宿", "homestay"]},
-  "crvanguard": {"queries": ["华润万家"], "match": [], "weak": ["华润万家", "cr vanguard"], "note": "Malaysian 'China supermarkets' borrow mainland chain names; read before counting."},
   "xishi": {"queries": ["喜识糖葫芦"], "match": ["喜识"], "weak": []},
   "guoquan": {"queries": ["锅圈食汇"], "match": ["锅圈食汇", "鍋圈食匯"], "weak": ["guoquan"]},
   "leebai": {"queries": ["李与白"], "match": ["李与白", "李與白"], "weak": ["lee & bai"], "reject": ["home"]},

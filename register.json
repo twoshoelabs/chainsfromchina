@@ -1032,16 +1032,6 @@
    "fdd_available": 0,
    "franchise_note": "China's largest convenience franchise (~38,000) but China-only; overseas push is SE Asia."
   },
-  "crvanguard": {
-   "name": "CR Vanguard",
-   "name_zh": "华润万家",
-   "format": "supermarket",
-   "global": "China Resources supermarket group; long-established in Hong Kong.",
-   "operating_model": "company_owned",
-   "franchise_available_us": 0,
-   "fdd_available": 0,
-   "franchise_note": "State-owned supermarket (China Resources); operates in China and Hong Kong only."
-  },
   "qiandama": {
    "name": "Qiandama",
    "name_zh": "钱大妈",
@@ -8988,28 +8978,6 @@
   },
   {
    "chain": "meiyijia",
-   "market": "SA",
-   "status": "no_evidence",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-10-02",
-   "note": "Searched by English and Chinese name for a Saudi Arabia outlet (2026-10-02); none found."
-  },
-  {
-   "chain": "crvanguard",
-   "market": "AE",
-   "status": "no_evidence",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-10-02",
-   "note": "Searched by English and Chinese name for a UAE outlet (2026-10-02); none found."
-  },
-  {
-   "chain": "crvanguard",
    "market": "SA",
    "status": "no_evidence",
    "locations": null,

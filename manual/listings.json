@@ -1306,20 +1306,6 @@
    "note": "Cotti Coffee 库迪咖啡; private (ex-Luckin founders).",
    "sisters": []
   },
-  "crvanguard": {
-   "status": "private",
-   "tickers": [],
-   "exchange": null,
-   "relationship": "segment-of",
-   "group": "China Resources Holdings",
-   "group_zh": "华润(集团)",
-   "china_a_share": false,
-   "us_inaccessible": false,
-   "disclosure": "",
-   "ir": "",
-   "note": "华润万家; held by state-owned, UNLISTED China Resources Holdings. NOT ticker 0291 (that is China Resources Beer).",
-   "sisters": []
-  },
   "dalongyi": {
    "status": "private",
    "tickers": [],
