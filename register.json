@@ -3231,14 +3231,13 @@
    "first_opened": "2024-12-28",
    "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "At least 51 open Hong Kong stores: OpenRice's full search list read 1 Dec 2026 shows 53 open entries, 51 after merging two duplicate entries (Whampoa and Sai Wan Ho); two more marked 'under renovation' (Tuen Mun and New Town Plaza Phase 3) are not counted. Luckin announced in spring 2026 that it had passed 50 Hong Kong stores (SCMP and Longbridge, seen as search-result text only; pages not opened), and OpenRice lags new openings, so the true figure is higher. No dated company figure after that was found.",
+   "reviewed": "2026-12-02",
+   "note": "At least 51 open Hong Kong stores on OpenRice's full list, read 1 Dec 2026 (53 entries, two of them duplicates; two shops closed for renovation not counted). History: Luckin entered Hong Kong on 28 Dec 2024 with five stores at once, in Tsim Sha Tsui, Tseung Kwan O, Mong Kok, Sha Tin and Sheung Wan (InvestHK, 30 Dec 2024; the locations from HK01). It had 12 by May 2025, passed 20 when its airport store opened in Sep 2025, and said it had passed 50 in spring 2026.",
    "sources": [
     "https://www.openrice.com/zh/hongkong/restaurants?what=%E7%91%9E%E5%B9%B8",
-    "https://longbridge.com/en/news/280945799",
-    "https://www.scmp.com/business/china-business/article/3348412/chinese-coffee-brands-need-more-low-prices-compete-global-players-analysts",
-    "https://www.theangle.com.hk/tc/dines",
-    "https://www.citywalk.com.hk/en/Dining"
+    "https://www.investhk.gov.hk/en/news/mainland-coffee-chain-luckin-coffee-opens-five-stores-in-hong-kong-showing-confidence-in-local-market/",
+    "https://www.hk01.com/article/1088608",
+    "https://longbridge.com/en/news/280945799"
    ],
    "locations_floor": true
   },
@@ -3574,21 +3573,18 @@
    "chain": "miniso",
    "market": "KR",
    "status": "present",
-   "locations": 4,
+   "locations": 8,
    "first_opened": "2016",
    "precision": "year",
-   "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "MINISO re-entered South Korea in December 2024 (Daehak-ro, Seoul) after a first run from 2016 to 2021 that reached about 70 stores before a full exit. Korea JoongAng Daily (29 Jul 2025) and TN News (14 Jul 2025) name four stores: Daehak-ro, Hongdae, the Gangnam flagship at 429 Gangnam-daero (opened 21 Jun 2025) and Connect Hyundai Cheongju; the count is a floor because the operator, Miniso Korea, planned 10 by end-2025 and more in 2026 and no later count was found. Read 1 Dec 2026; MINISO's own Global Market page does not list South Korea.",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Eight stores on the store page of Miniso Korea, the Korean operator (read 2 Dec 2026): Daehak-ro and Hongdae in Seoul, Lotte Mall Cheongnyangni, Lotte Mall Gimpo Airport, Shinsegae Centum City in Busan, Shinsegae Daejeon, Connect Hyundai Cheongju and Starfield Village Unjeong in Paju. The Gangnam flagship that press reported opening on 21 Jun 2025 is not on the page. History: MINISO first entered Korea in 2016 and reached about 70 stores before a full exit in 2021; it re-entered in Dec 2024 at Daehak-ro.",
    "sources": [
+    "https://www.minisokorea.co.kr/s-projects-basic",
     "https://v.daum.net/v/20250729185946262",
-    "https://tnnews.co.kr/?p=238345",
-    "https://www.ceoscoredaily.com/page/view/2025021214553379550",
-    "https://www.aap.com.au/aapreleases/cision20250627ae20114",
-    "https://www.miniso.com/shop/market.html"
+    "https://tnnews.co.kr/?p=238345"
    ],
-   "locations_as_of": "2025-07",
-   "locations_floor": true
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "miniso",
@@ -5083,17 +5079,17 @@
    "chain": "haidilao",
    "market": "TW",
    "status": "present",
-   "locations": 16,
+   "locations": 17,
    "first_opened": "2015",
    "precision": "year",
-   "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "United Daily News (29 Sep 2025, read 1 Dec 2026) reports 16 Haidilao restaurants across northern, central and southern Taiwan and an entry in 2015. Haidilao Taiwan's own store page (haidilaotaiwan.com.tw, undated, read 1 Dec 2026) names 14 restaurants from Taipei to Kaohsiung and appears not to include the newest ones.",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "17 restaurants. Haidilao Taiwan's own store page (updated 29 Sep 2026, read 2 Dec 2026) lists 15: Xinyi, Q Square, Qingcheng, Ximen, Banqiao, Taoyuan Tonglin, Taoyuan TaiMall, Hsinchu, Taichung Zhongyou, Taichung Far Eastern, Taichung Guangsan SOGO, Tainan Focus, Tainan T.S. Mall, Kaohsiung Hanshin Arena and Kaohsiung Far Eastern. The owner's check on 2 Dec 2026 found two more trading, Breeze NanShan (Xinyi) and Xinzhuang Honhui, both booked through Haidilao's own reservation page. Entered Taiwan in 2015.",
    "sources": [
-    "http://travel.udn.com/travel/story/7270/9036193",
-    "https://haidilaotaiwan.com.tw/各店資訊：/"
+    "https://haidilaotaiwan.com.tw/各店資訊：/",
+    "http://travel.udn.com/travel/story/7270/9036193"
    ],
-   "locations_as_of": "2025-09"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "haidilao",
@@ -5750,18 +5746,19 @@
    "market": "KR",
    "status": "present",
    "locations": 11,
-   "first_opened": "2026-04",
-   "precision": "month",
+   "first_opened": "2026-04-30",
+   "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-11-27",
-   "note": "11 stores, all in Seoul, entered late Apr 2026. Named roster supplied by the owner 27 Nov 2026 (11 stores with addresses): Gangnam Flagship (407 Gangnam-daero, Seocho-gu), Yongsan I-Park Mall, Sinchon (21 Yonsei-ro), Seoul City Hall (93 Sejong-daero, Jung-gu), Yeoksam (211 Teheran-ro), Konkuk Univ., Shinsegae Dept. Store Gangnam (B1 Sweet Park), Jongno (79-1 Jong-ro), Lotte World (B1, 240 Olympic-ro), Seoul National Univ. Station, Lotte Mall Cheongnyangni. The roster matches the ~11 stores in CHAGEE's own 17 Nov 2026 review; Korea Herald had reported 10 by 3 Oct 2026 (10th = Seoul National Univ. Station), and the 'Rooted in Tea' design debuted at Lotte Mall Cheongnyangni (Oct 2026). Two seen operating on Google, hand-observed 27 Nov 2026: Seoul City Hall (3.1 / 46 reviews) and Gangnam Flagship (3.4 / 89 reviews). The other nine are from the roster only.",
+   "reviewed": "2026-12-02",
+   "note": "11 stores, all in Seoul, entered late Apr 2026. Named roster supplied by the owner 27 Nov 2026 (11 stores with addresses): Gangnam Flagship (407 Gangnam-daero, Seocho-gu), Yongsan I-Park Mall, Sinchon (21 Yonsei-ro), Seoul City Hall (93 Sejong-daero, Jung-gu), Yeoksam (211 Teheran-ro), Konkuk Univ., Shinsegae Dept. Store Gangnam (B1 Sweet Park), Jongno (79-1 Jong-ro), Lotte World (B1, 240 Olympic-ro), Seoul National Univ. Station, Lotte Mall Cheongnyangni. The roster matches the ~11 stores in CHAGEE's own 17 Nov 2026 review; Korea Herald had reported 10 by 3 Oct 2026 (10th = Seoul National Univ. Station), and the 'Rooted in Tea' design debuted at Lotte Mall Cheongnyangni (Oct 2026). Two seen operating on Google, hand-observed 27 Nov 2026: Seoul City Hall (3.1 / 46 reviews) and Gangnam Flagship (3.4 / 89 reviews). The other nine are from the roster only. The first three stores, Sinchon, Yongsan and Gangnam, opened on 30 Apr 2026 (The Korea Herald, 4 May 2026).",
    "sources": [
     "https://www.chinadaily.com.cn/a/202603/20/WS69bcaab5a310d6866eb3ee0d.html",
     "https://chagee.co.kr/kr/en/stores",
     "https://en.jiemian.com/article/14092305.html",
     "https://www.hanchao.com/contents/food_detail.html?id=49121",
     "Google listings (Chagee Seoul City Hall; 차지 강남플래그십점), hand-observed 27 Nov 2026",
-    "Store roster with addresses supplied by the owner, 27 Nov 2026"
+    "Store roster with addresses supplied by the owner, 27 Nov 2026",
+    "https://www.koreaherald.com/article/10730943"
    ],
    "locations_as_of": "2026-11"
   },
@@ -6277,8 +6274,8 @@
    "first_opened": "2022-09",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "POP MART's own Taiwan store finder (read 1 Dec 2026) shows eight permanent stores (Ximending flagship, Taipei Syntrend, Xinyi A11, Nanxi, Linkou Mitsui, Hsinchu Big City, Taichung Shin Kong Zhonggang, Tainan T.S. Mall) plus two entries labeled pop-up (Zhongxiao SOGO and Kaohsiung Dream Mall), which are left out. Press adds Tainan Xiaobeimen (Aug 2025) and Taoyuan Gloria Outlets (4 Sep 2025), giving a floor of 10; World Journal (8 Feb 2026) cites 14 stores and nearly 30 robot shops from the site as of Sep 2025. The first store opened in Sep 2022 at Shin Kong Mitsukoshi Xinyi A11.",
+   "reviewed": "2026-12-02",
+   "note": "At least 10 stores. POP MART's own Taiwan finder (read 1 Dec 2026) shows eight: Ximending flagship, Taipei Syntrend, Xinyi A11, Nanxi, Linkou Mitsui, Hsinchu Big City, Taichung Shin Kong Zhonggang and Tainan T.S. Mall. Press adds Tainan Xiaobeimen (Aug 2025) and Taoyuan Gloria Outlets (Sep 2025); the owner's check on 2 Dec 2026 found Gloria Outlets and a Kaohsiung Dream Mall store trading, the latter shown as a pop-up on the finder and not counted. Robot shops (Miramar, Global Mall Zhonghe, eslite Xindian and others) are left out. World Journal (8 Feb 2026) cites 14 stores as of Sep 2025. The first store opened in Sep 2022 at Shin Kong Mitsukoshi Xinyi A11.",
    "sources": [
     "https://www.popmart.com/tw/store-list",
     "https://n.yam.com/Article/20250904933399",
@@ -7326,12 +7323,13 @@
    "first_opened": "2016",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "The operator's 'all Japan stores' page (Chouryou Co., Ltd. on zlmlt.com, read 1 Dec 2026) names 13 stores: Komagome Honten, Okubo, Ikebukuro and AEON Mall Tamadaira no Mori in Tokyo; Koshigaya LakeTown Outlet and Nishi-Kawaguchi in Saitama; AEON Mall Yachiyo Midorigaoka and AEON Mall Kashiwa in Chiba; Yokohama Chinatown; Nagoya Osu; Kobe Nankinmachi and Sannomiya; and Kumamoto Shinshigai. The page is stale (three AEON stores are still marked as due to open in May and June 2026), so 13 is a floor. Press (VOIX, early 2026) dates the first Japan store to 2016 with franchising from 2019, which conflicts with the register's 2019.",
+   "reviewed": "2026-12-02",
+   "note": "The operator's 'all Japan stores' page (Chouryou Co., Ltd. on zlmlt.com, read 1 Dec 2026) names 13 stores: Komagome Honten, Okubo, Ikebukuro and AEON Mall Tamadaira no Mori in Tokyo; Koshigaya LakeTown Outlet and Nishi-Kawaguchi in Saitama; AEON Mall Yachiyo Midorigaoka and AEON Mall Kashiwa in Chiba; Yokohama Chinatown; Nagoya Osu; Kobe Nankinmachi and Sannomiya; and Kumamoto Shinshigai. The page is stale (three AEON stores are still marked as due to open in May and June 2026), so 13 is a floor. Press (VOIX, early 2026) dates the first Japan store to 2016 with franchising from 2019, which conflicts with the register's 2019. The brand's first store outside China opened in Tokyo in 2016 (Baidu Wiki, English edition, read 2 Dec 2026); overseas franchising followed in 2019.",
    "sources": [
     "https://statichtml.zlmlt.com/storeDisplay.html",
     "https://voix.jp/life/?p=74305",
-    "https://voix.jp/life/?p=75320"
+    "https://voix.jp/life/?p=75320",
+    "Baidu Wiki (English), Zhang Liang Malatang entry, 'Core Business' section (supplied by the owner, 2 Dec 2026)"
    ],
    "locations_as_of": "2026-12",
    "locations_floor": true
@@ -12720,13 +12718,14 @@
    "first_opened": "2013",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-12-01",
-   "note": "Tang Huo Kung Fu (탕화쿵푸, operator Korea Tanghua Kungfu) runs 589 stores in South Korea, the most of any malatang brand, per Herald Business (24 Jun 2026, read 1 Dec 2026); Aju and Herald both give 560 as of March 2026, and Segye (Aug 2025) gives year-end counts of 327 (2022), 423 (2023) and 494 (2024). The brand's '500+' claim is therefore sound, and the earlier register doubt should be dropped. These three press sources date the Korean entry to 2013, not 2012.",
+   "reviewed": "2026-12-02",
+   "note": "Tang Huo Kung Fu (탕화쿵푸, operator Korea Tanghua Kungfu) runs 589 stores in South Korea, the most of any malatang brand, per Herald Business (24 Jun 2026, read 1 Dec 2026); Aju and Herald both give 560 as of March 2026, and Segye (Aug 2025) gives year-end counts of 327 (2022), 423 (2023) and 494 (2024). The brand's '500+' claim is therefore sound, and the earlier register doubt should be dropped. These three press sources date the Korean entry to 2013, not 2012. The Korea Herald (4 May 2026) also dates its entry to 2013.",
    "sources": [
     "https://biz.heraldcorp.com/article/10786337",
     "https://v.daum.net/v/20260429172717812",
     "https://v.daum.net/v/20260503085815883",
-    "https://www.segye.com/newsView/20250801514150"
+    "https://www.segye.com/newsView/20250801514150",
+    "https://www.koreaherald.com/article/10730943"
    ]
   },
   {
@@ -18504,6 +18503,83 @@
     "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800411.pdf",
     "https://m.jiemian.com/article/14068227.html"
    ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "MO",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One restaurant, 張亮麻辣燙 (Flower City, Taipa), Rua de Seng Tou 120, owner-checked 2 Dec 2026: the storefront sign reads 張亮麻辣燙 ZHANGLIANG MALATANG. The brand's own worldwide store page does not list Macau. Opening date not found.",
+   "sources": []
+  },
+  {
+   "chain": "insta360",
+   "market": "MO",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One Insta360-signed store at The Venetian Macao, Level 3, kiosk K38, owner-checked 2 Dec 2026 from its photos: an open-plan unit with the Insta360 name on its displays, not a counter inside another retailer. The Venetian's own shop directory does not list it. Opening date not found.",
+   "sources": []
+  },
+  {
+   "chain": "ximivogue",
+   "market": "MN",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Two Ulaanbaatar stores, owner-checked 2 Dec 2026, one at Naiman Sharga Road 8 (Chingeltei), signed XIMI. Opening dates not found.",
+   "sources": []
+  },
+  {
+   "chain": "zhengxin",
+   "market": "MN",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "Two outlets in Mongolia, owner-checked 2 Dec 2026. Opening dates not found, and no statement from the brand or a local operator was found.",
+   "sources": []
+  },
+  {
+   "chain": "xiaogujiejie",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One restaurant, 小谷姐姐 麻辣拌・麻辣燙・鐵板香鍋 at 447 Bade Road Section 2, Songshan, Taipei, owner-checked 2 Dec 2026: signed 小谷姐姐, with the chain's store count on its wall sign. Opening date not found.",
+   "sources": []
+  },
+  {
+   "chain": "nonggengji",
+   "market": "JP",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "A restaurant in Ueno, Tokyo (Yushima 3-41-2, 2F), was planned to open in Nov 2026 but was not yet open on 2 Dec 2026 (owner-checked). Watch for the opening.",
+   "sources": []
   }
  ]
 }

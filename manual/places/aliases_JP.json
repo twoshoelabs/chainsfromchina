@@ -19,6 +19,8 @@
   "lining": {"add_reject": ["container", "住址"], "note": "Lining Container Co. and a private address."},
   "luckycup": {"queries": ["Lucky Cup coffee 幸运咖", "幸运咖"], "match": ["幸运咖", "幸運咖"], "weak": ["lucky cup", "luckycup"], "note": "'Lucky Cup' is an ordinary cafe name; the one found is a cafe in Fuji, Shizuoka."},
   "meilleurmoment": {"queries": ["Meilleur Moment", "麦檬"], "match": ["麦檬", "麥檬"], "weak": ["meilleur moment"], "note": "A French phrase; the one found is a confectioner in Mie."},
-  "cabbeen": {"queries": ["Cabbeen", "卡宾"], "match": ["cabbeen"], "weak": ["卡宾", "卡賓"], "reject": ["酒店", "hotel"], "note": "大宫卡宾 in Saitama is a sporting-goods shop; whether it has anything to do with the menswear brand is unknown."}
+  "cabbeen": {"queries": ["Cabbeen", "卡宾"], "match": ["cabbeen"], "weak": ["卡宾", "卡賓"], "reject": ["酒店", "hotel"], "note": "大宫卡宾 in Saitama is a sporting-goods shop; whether it has anything to do with the menswear brand is unknown."},
+  "wallace": {"queries": ["Wallace Chicken 华莱士", "华莱士"], "match": [], "weak": ["华莱士", "華萊士", "wallace chicken", "wallace"], "reject": ["教育", "education", "tuition"], "note": "No sign of Wallace at the Nishigahara listing (owner, 2 Dec 2026); the name only sends a listing to review here."},
+  "nonggengji": {"queries": ["Nong Geng Ji", "农耕记"], "match": [], "weak": ["nong geng ji", "nonggengji", "农耕记", "農耕記"], "note": "The Ueno restaurant was announced for Nov 2026 and not open on 2 Dec 2026 (owner); review by hand until it opens."}
  }
 }

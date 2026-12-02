@@ -16,7 +16,10 @@
   "Mongolia is searched around Ulaanbaatar, Darkhan and Erdenet only.",
   "",
   "Google's own coverage of South Korea is thinner than elsewhere (Naver and Kakao are the local",
-  "maps), so a Korean count from this script is a weaker cross-check than the others."
+  "maps), so a Korean count from this script is a weaker cross-check than the others.",
+  "",
+  "exclude: ground Google files under a counted country that is not counted there. The bridge port",
+  "island's shops carry Macau addresses but are on the Zhuhai side (owner, 2 Dec 2026)."
  ],
  "country": "EAS",
  "country_name": "East Asia",
@@ -33,6 +36,9 @@
  "split_on": "match",
  "max_calls_per_chain": 200,
  "crowd_min": 10,
+ "exclude": {
+  "hzmb_port_island_zhuhai_side": [22.205, 113.573, 22.212, 113.579]
+ },
  "probe": {
   "hongkong_macau_taiwan": {
    "rect": [

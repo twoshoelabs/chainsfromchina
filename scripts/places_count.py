@@ -870,6 +870,9 @@ class Sweep:
                 cc = comp.get("shortText", "")
         cc = cc.upper()
         in_country = 1 if cc in self.targets else 0
+        if in_country and excluded(self.grid, (p.get("location") or {}).get("latitude"),
+                                   (p.get("location") or {}).get("longitude")):
+            in_country = 0
         # A listing is filed under its own country when the grid counts that country, and under
         # the grid's id otherwise (bucket 'outside'). It is judged by its own country's rules.
         row_country = cc if in_country else self.grid["country"]
@@ -980,6 +983,23 @@ def countries_of(code):
     """`code` as the list of countries it stands for: a region grid's countries, or itself."""
     p = CONF / f"grid_{code}.json"
     return targets_of(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else [code]
+
+
+def excluded(grid, lat, lon):
+    """
+    name:      excluded
+    purpose:   Name the grid's `exclude` box a point falls in, if any.
+    returns:   the box's name, or None
+    other:     A box marks ground that Google files under a counted country but that the project
+               does not count there. First use, 2 Dec 2026: the Hong Kong-Zhuhai-Macau Bridge port
+               island, where shops listed with a Macau address are on the Zhuhai side (owner).
+    """
+    if lat is None or lon is None:
+        return None
+    for name, (s, w, n, e) in (grid.get("exclude") or {}).items():
+        if s <= lat <= n and w <= lon <= e:
+            return name
+    return None
 
 
 def grid_of_run(con, run_id):
@@ -1335,6 +1355,18 @@ def _reclassify(con, run_id, cc, u, verbose=False):
     """Re-judge one country's listings in a run by that country's current rules. Returns the number changed."""
     al = load_aliases(cc)
     changed = 0
+    # Listings inside one of the grid's `exclude` boxes leave the country: they are filed under
+    # the grid's own id as 'outside', exactly as a new run would file them.
+    grid = grid_of_run(con, run_id)
+    for h in con.execute("SELECT chain, place_id, lat, lon, name FROM hits WHERE run_id=? AND country=? AND purged=0",
+                         (run_id, cc)).fetchall():
+        box = excluded(grid, h["lat"], h["lon"])
+        if box:
+            changed += 1
+            if verbose:
+                print(f"  {cc} {h['chain']}: {h['name']}  -> outside ({box})")
+            con.execute("UPDATE hits SET country=?, in_country=0, bucket='outside' WHERE run_id=? AND chain=? AND place_id=?",
+                        (grid["country"], run_id, h["chain"], h["place_id"]))
     chains = [r["chain"] for r in con.execute("SELECT DISTINCT chain FROM counts WHERE run_id=? AND country=?", (run_id, cc))]
     for cid in chains:
         if cid not in u:
@@ -1613,6 +1645,16 @@ def cmd_selftest(args):
               (sw11.sent, con.execute("SELECT COUNT(*) FROM tiles WHERE run_id='T10' AND tile LIKE 'probe:all/%'").fetchone()[0],
                con.execute("SELECT counted FROM counts WHERE run_id='T10'").fetchone()[0]), (2, 2, 2))
         shops[:] = [s for s in shops if not s["name"].startswith("Crowd Tea")]
+        check("exclude box: a point inside is found, one outside is not",
+              (excluded({"exclude": {"port": [1.0, 2.0, 3.0, 4.0]}}, 2.0, 3.0),
+               excluded({"exclude": {"port": [1.0, 2.0, 3.0, 4.0]}}, 5.0, 3.0)), ("port", None))
+        shops.append({"id": "X001", "name": "MIXUE Port", "lat": 3.105, "lon": 101.605, "cc": "MY", "status": "OPERATIONAL"})
+        boxed = dict(region, country="RX2", exclude={"port": [3.10, 101.60, 3.11, 101.61]})
+        con.execute("INSERT INTO runs VALUES ('T12','RX2','2026-01-06T00:00:00',NULL,'running','[]','','')")
+        Sweep(con, "T12", boxed, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet).chain("mixue", R("mixue"))
+        check("exclude box: a listing inside it is not counted for the country",
+              con.execute("SELECT bucket FROM hits WHERE run_id='T12' AND place_id='X001'").fetchone()[0], "outside")
+        shops[:] = [s for s in shops if s["id"] != "X001"]
         check("monthly cap is enforced before a call", _cap_blocks(con, grid, fake, R("mixue")), True)
         blanked = purge(con, today=dt.date.today() + dt.timedelta(days=DETAIL_DAYS + 1))
         left = con.execute("SELECT COUNT(*) FROM hits WHERE name IS NOT NULL OR lat IS NOT NULL").fetchone()[0]

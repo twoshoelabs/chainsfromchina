@@ -20,6 +20,8 @@
   "escritorio"
  ],
  "chains": {
-  "yaoyao": {"add_match": ["姚姚酸菜鱼"], "note": "The register spells the name in traditional characters; the Macau shop is signed in simplified."}
+  "yaoyao": {"add_match": ["姚姚酸菜鱼"], "note": "The register spells the name in traditional characters; the Macau shop is signed in simplified."},
+  "chajiu": {"queries": ["Jo's Cha", "茶救星球"], "match": [], "weak": ["jo s cha", "茶救星球"], "note": "The Macau listings are out of date (owner, 2 Dec 2026); the name only sends a listing to review here."},
+  "yaoyao": {"queries": ["Yao Yao Sauerkraut Fish", "姚姚酸菜魚"], "match": [], "weak": ["yaoyao", "yao yao", "姚姚酸菜鱼", "姚姚酸菜魚"], "note": "Not in NOVA Mall's directory, where the listing places it (owner, 2 Dec 2026); the name only sends a listing to review here."}
  }
 }
