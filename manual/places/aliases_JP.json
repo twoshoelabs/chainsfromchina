@@ -16,5 +16,9 @@
   "サービスセンター"
  ],
  "chains": {
+  "lining": {"add_reject": ["container", "住址"], "note": "Lining Container Co. and a private address."},
+  "luckycup": {"queries": ["Lucky Cup coffee 幸运咖", "幸运咖"], "match": ["幸运咖", "幸運咖"], "weak": ["lucky cup", "luckycup"], "note": "'Lucky Cup' is an ordinary cafe name; the one found is a cafe in Fuji, Shizuoka."},
+  "meilleurmoment": {"queries": ["Meilleur Moment", "麦檬"], "match": ["麦檬", "麥檬"], "weak": ["meilleur moment"], "note": "A French phrase; the one found is a confectioner in Mie."},
+  "cabbeen": {"queries": ["Cabbeen", "卡宾"], "match": ["cabbeen"], "weak": ["卡宾", "卡賓"], "reject": ["酒店", "hotel"], "note": "大宫卡宾 in Saitama is a sporting-goods shop; whether it has anything to do with the menswear brand is unknown."}
  }
 }

@@ -19,5 +19,15 @@
   "門市部辦公室"
  ],
  "chains": {
+  "juewei": {"add_reject": ["yuan jue wei"], "note": "Yuan Jue Wei Braised Chicken Rice is a Taiwanese chain."},
+  "lining": {"add_reject": ["nail", "美甲", "会馆", "會館"], "note": "A nail salon and a badminton hall. Shops signed 李寧羽球專賣店 are single-brand badminton stores and still count; read the list."},
+  "popmart": {"add_reject": ["扭蛋", "一番赏", "一番賞", "批发", "批發", "玩具城", "玩具屋", "玩具店", "娃娃屋", "娃娃机", "娃娃機"], "note": "Toy and claw-machine shops in Taiwan put POP MART in a long list of what they sell."},
+  "quanjude": {"queries": ["Quanjude", "全聚德"], "match": [], "weak": ["quanjude", "全聚德"], "note": "Every 全聚德 found in Taiwan was a namesake (an altar-furniture shop, a buffet, a duck stall), so the name only sends a listing to review here."},
+  "littlesheep": {"add_reject": ["碗小肥羊"], "note": "一碗小肥羊 is a Taiwanese hot-pot chain."},
+  "hotmaxx": {"add_reject": ["好好特卖", "好好特賣"], "note": "好好特賣廣場 is a different shop."},
+  "moge": {"add_reject": ["星愿茶堂", "星願茶堂"], "note": "星愿茶堂 contains 愿茶 by accident."},
+  "derucci": {"add_reject": ["慕思尔", "慕思爾", "莱慕思", "萊慕思", "艾慕思"], "note": "An underwear brand and two unrelated companies."},
+  "peijie": {"add_reject": ["badminton"], "note": "Peijie Badminton Hall."},
+  "haidilao": {"add_reject": ["娃娃屋", "桌游", "桌遊", "饮吧", "飲吧"], "note": "A claw-machine shop called 海底捞月, a board-game room, and the drinks counter inside a restaurant."}
  }
 }

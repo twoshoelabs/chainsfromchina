@@ -12,5 +12,7 @@
   "засвар"
  ],
  "chains": {
+  "heytea": {"queries": ["Heytea", "喜茶"], "match": ["喜茶"], "weak": ["heytea", "hey tea"], "reject": ["royal tea", "皇茶"], "note": "'Heytea house bubble tea cafe' in Ulaanbaatar is not named the way HEYTEA names its stores, and HEYTEA lists no Mongolia store; the Latin name only sends a listing to review here."},
+  "xiaomi": {"queries": ["Xiaomi Store", "小米之家"], "match": [], "weak": ["xiaomi", "小米", "mi store"], "note": "No Xiaomi store at Shangri-La Mall or Mi Mall (owner, 2 Dec 2026); the name only sends a listing to review."}
  }
 }

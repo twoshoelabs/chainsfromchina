@@ -54,7 +54,7 @@ USAGE
   places_count.py chains  [--csv FILE]                     the chain universe, with Chinese names
   places_count.py aliases --country MY [--chains a,b]      the names each chain is searched and matched by
   places_count.py plan    --country MY --chains a,b|--set test|register|all
-  places_count.py run     --country MY --chains a,b|--set ... [--max-requests N] [--resume RUN [--redo a,b]]
+  places_count.py run     --country MY --chains a,b|--set ... [--max-requests N] [--resume RUN [--redo a,b] [--extend a,b|crowded]]
   places_count.py report  --country MY [--run RUN] [--csv FILE]
   places_count.py list    --country MY --chain X [--run RUN] [--area klang_valley] [--csv FILE]
   places_count.py reclassify --country MY [--run RUN]      re-apply edited name rules, no network
@@ -714,6 +714,10 @@ class Sweep:
         # "max_calls_per_chain" bounds what one chain can cost.
         self.split_on = ("match",) if grid.get("split_on") == "match" else ("match", "review")
         self.chain_cap = grid.get("max_calls_per_chain")
+        # "crowd_min": a starting rectangle that takes in a country the grid does not count
+        # (China, for East Asia) is cut into its named parts once this many of a chain's results
+        # there lie outside the counted countries. 0 or absent: never.
+        self.crowd_min = grid.get("crowd_min", 0)
         self.chain_start = 0
         self.by_country = {}
         self.known = set()
@@ -772,6 +776,15 @@ class Sweep:
                    A probe area may name `parts`: smaller rectangles to fall back to when the
                    area comes back full, in place of quartering it. A region grid uses this to
                    ask once for a whole sea of islands and only then pay for the pieces.
+                   A starting rectangle with parts is also cut up when it is CROWDED: the grid
+                   sets `crowd_min` and at least that many of the chain's results there lie
+                   outside the counted countries. Google answers a region-sized search with the
+                   listings it ranks highest, not with all of them, so a brand's home-country
+                   branches can take the whole answer and leave the counted countries out,
+                   without the answer ever reaching 60. The crowd is counted for the chain, not
+                   the search name, from the listings already on file, so a finished run can be
+                   widened later with `run --resume RUN --extend ...` at the cost of the parts
+                   alone.
                    A page token cannot be kept and reused, so a rectangle interrupted between
                    pages has no row in `tiles` and is searched again from page 0 on resume.
         """
@@ -779,6 +792,12 @@ class Sweep:
                                (self.run_id, chain, query, tile)).fetchone()
         if row is not None:
             total, do_split = row["total"], bool(row["split"])
+            if not do_split and self._crowded(chain, tile, depth, parts):
+                # A finished rectangle that today's rule would have cut up (see --extend).
+                do_split = True
+                self.con.execute("UPDATE tiles SET split=1 WHERE run_id=? AND chain=? AND query=? AND tile=?",
+                                 (self.run_id, chain, query, tile))
+                self.con.commit()
         else:
             total, token, fresh_tail, fresh_any = 0, None, False, False
             last_page = RESULT_CAP // PAGE_SIZE - 1
@@ -800,6 +819,8 @@ class Sweep:
             # Stores in Mexico among dozens of US phone shops, none of them on the last page,
             # and stopped there.
             do_split = total >= RESULT_CAP and (fresh_tail or (depth == 0 and fresh_any))
+            if not do_split and self._crowded(chain, tile, depth, parts):
+                do_split = True
             self.con.execute("INSERT OR REPLACE INTO tiles VALUES (?,?,?,?,?,?)",
                              (self.run_id, chain, query, tile, total, 1 if do_split else 0))
             self.con.commit()
@@ -819,6 +840,24 @@ class Sweep:
                 return
             for k, sub in (parts or split4(rect)).items():
                 self._tile(chain, rules, query, f"{tile}/{k}", phase, sub, depth + 1, stats)
+
+    def _crowded(self, chain, tile, depth, parts):
+        """
+        name:      Sweep._crowded
+        purpose:   Say whether a starting rectangle's answer for this chain was taken up by
+                   listings outside the counted countries, so that its named parts must be asked.
+        returns:   bool; always False without `crowd_min` in the grid, below the starting
+                   rectangles, or for an area with no named parts.
+        other:     Counted over every search name of the chain so far (a listing is filed under
+                   the rectangle and name that first returned it), so a second name sees the
+                   first one's crowd too. First East Asia run, 1 Dec 2026: 小肥羊 across Japan and
+                   Korea returned only branches in China, and none of Japan's restaurants.
+        """
+        if not self.crowd_min or depth != 0 or not parts:
+            return False
+        n = self.con.execute("SELECT COUNT(*) FROM hits WHERE run_id=? AND chain=? AND first_tile=? AND bucket='outside'",
+                             (self.run_id, chain, tile)).fetchone()[0]
+        return n >= self.crowd_min
 
     def _record(self, chain, rules, p, query, tile, phase):
         pid = p.get("id")
@@ -1111,6 +1150,20 @@ def cmd_run(args):
             if cid not in ids:
                 ids.append(cid)
                 con.execute("UPDATE runs SET chains=? WHERE run_id=?", (json.dumps(ids), run_id))
+        extend = [c.strip() for c in (args.extend or "").split(",") if c.strip()]
+        if extend == ["crowded"]:
+            # Every chain with a starting rectangle that the crowd rule would now cut up.
+            cm = grid.get("crowd_min", 0)
+            extend = [r["chain"] for r in con.execute(
+                "SELECT h.chain FROM hits h JOIN tiles t ON t.run_id=h.run_id AND t.chain=h.chain AND t.tile=h.first_tile "
+                "WHERE h.run_id=? AND h.bucket='outside' AND t.tile NOT LIKE '%/%' "
+                "GROUP BY h.chain, h.first_tile HAVING COUNT(DISTINCT h.place_id)>=? AND MAX(t.split)=0 "
+                "ORDER BY h.chain", (run_id, cm))] if cm else []
+            extend = uniq(extend)
+        for cid in extend:
+            # Walk the chain again. What it already searched is replayed from the ledger for
+            # free; only rectangles that today's rules add are sent. Its listings are kept.
+            con.execute("DELETE FROM counts WHERE run_id=? AND chain=?", (run_id, cid))
         con.commit()
         done = {r["chain"] for r in con.execute("SELECT chain FROM counts WHERE run_id=?", (run_id,))}
         todo = [c for c in ids if c not in done]
@@ -1533,6 +1586,33 @@ def cmd_selftest(args):
         sw9 = Sweep(con, "T9", only_match, fake, 10 ** 6, 10 ** 9, pause=0, log=quiet)
         sw9.chain("mixue", weak_only)
         check("split_on match: a rectangle of review-only listings is not quartered", sw9.sent <= 6, True)
+        # Crowding: Singapore is not counted here and holds 70 shops; the starting rectangle is
+        # never full for a second chain with few shops, yet its parts must still be asked.
+        for i, (la, lo, cc) in enumerate([(1.30 + k * 0.002, 103.80 + k * 0.002, "SG") for k in range(12)]
+                                         + [(3.1, 101.6, "MY"), (5.4, 100.3, "MY")]):
+            shops.append({"id": f"Q{i:03d}", "name": f"Crowd Tea {i}", "lat": la, "lon": lo, "cc": cc, "status": "OPERATIONAL"})
+        crowd_rules = dict(R("mixue"), queries=["Crowd Tea"], match=["crowd tea"], weak=[], reject=[])
+        only = [s for s in shops if s["name"].startswith("Crowd Tea")]
+        def fake_crowd(body, _all=shops):
+            keep, shops[:] = list(shops), only
+            try:
+                return fake(body)
+            finally:
+                shops[:] = keep
+        my_only = dict(region, country="RX", countries=["MY"])
+        con.execute("INSERT INTO runs VALUES ('T10','RX','2026-01-05T00:00:00',NULL,'running','[]','','')")
+        sw10 = Sweep(con, "T10", my_only, fake_crowd, 10 ** 6, 10 ** 9, pause=0, log=quiet)
+        sw10.chain("crowdtea", crowd_rules)
+        check("crowding: without crowd_min a short answer is taken as it is",
+              (sw10.sent, con.execute("SELECT counted FROM counts WHERE run_id='T10'").fetchone()[0]), (1, 2))
+        # The same finished run, walked again under a grid that now has crowd_min: only the parts are paid for.
+        con.execute("DELETE FROM counts WHERE run_id='T10'")
+        sw11 = Sweep(con, "T10", dict(my_only, crowd_min=10), fake_crowd, 10 ** 6, 10 ** 9, pause=0, log=quiet)
+        sw11.chain("crowdtea", crowd_rules)
+        check("crowding: a crowded starting rectangle is extended to its parts, and only they are paid for",
+              (sw11.sent, con.execute("SELECT COUNT(*) FROM tiles WHERE run_id='T10' AND tile LIKE 'probe:all/%'").fetchone()[0],
+               con.execute("SELECT counted FROM counts WHERE run_id='T10'").fetchone()[0]), (2, 2, 2))
+        shops[:] = [s for s in shops if not s["name"].startswith("Crowd Tea")]
         check("monthly cap is enforced before a call", _cap_blocks(con, grid, fake, R("mixue")), True)
         blanked = purge(con, today=dt.date.today() + dt.timedelta(days=DETAIL_DAYS + 1))
         left = con.execute("SELECT COUNT(*) FROM hits WHERE name IS NOT NULL OR lat IS NOT NULL").fetchone()[0]
@@ -1580,6 +1660,8 @@ def main():
                    help="hard stop on calls in the calendar month, all runs together (default 4500, under the free 5,000)")
     p.add_argument("--resume", help="run id to continue, or 'last'")
     p.add_argument("--redo", help="with --resume: chain ids to search again from scratch (after a name-rule fix)")
+    p.add_argument("--extend", help="with --resume: chain ids (or the word 'crowded') to walk again, keeping "
+                                    "what was found and paying only for rectangles today's rules add")
     p.add_argument("--city-pass", action="store_true",
                    help="also search each city area for chains with 5+ outlets; an audit of the probe, "
                         "roughly doubles the calls (the first run found it added 0.3%%)")

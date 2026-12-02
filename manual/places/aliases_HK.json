@@ -18,8 +18,18 @@
   "limited",
   "ltd",
   "office",
-  "godown"
+  "godown",
+  "分銷",
+  "分销"
  ],
  "chains": {
+  "juewei": {"add_match": ["juewei", "绝味"], "note": "Hong Kong's shops are signed '絕味 Juewei' or plain 'Juewei', most of them inside MTR stations. The vape shop and law firm that make the bare name weak elsewhere did not turn up here."},
+  "yujianxiaomian": {"add_match": ["遇见小面", "遇見小麵"], "note": "Signed 遇見小麵 with the branch in brackets; the English listings read 'Xiao Noodles'."},
+  "nonggengji": {"add_match": ["nongenji"], "note": "The English signs read 'Nongenji Hunan Cuisine'."},
+  "fishinrice": {"add_match": ["淘米渔", "淘米漁"], "note": "Trades in Hong Kong as 淘米漁 · 米湯脆鯇魚火鍋."},
+  "xiaomi": {"add_match": ["xiaomi authorized store"], "note": "The English twin of 小米之家…授權店, which already counts."},
+  "moco": {"add_reject": ["peter"], "note": "'MO & Co., Peter' is a firm, not the fashion brand."},
+  "xtep": {"add_reject": ["特步国际", "特步國際"], "note": "特步国际 is the listed company's office."},
+  "lining": {"add_reject": ["building"], "note": "'Hong Kong Li-Ning Building' is the building; the store inside is listed on its own as 李寧大廈店."}
  }
 }

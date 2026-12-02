@@ -12,8 +12,11 @@
   "창고",
   "공장",
   "서비스센터",
-  "수리"
+  "수리",
+  "총판"
  ],
  "chains": {
+  "tanghuokungfu": {"add_match": ["탕화쿵푸"], "note": "The Korean sign."},
+  "lining": {"queries": ["Li-Ning", "李宁"], "match": [], "weak": ["li ning", "李宁", "李寧"], "note": "Sold through badminton dealers whose shops do not carry the brand's name on the door (owner, 2 Dec 2026); the name only sends a listing to review."}
  }
 }

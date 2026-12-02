@@ -2861,6 +2861,59 @@
    "franchise_available_us": 0,
    "fdd_available": 0,
    "franchise_note": "No US presence or franchise offer known."
+  },
+  "darryring": {
+   "name": "Darry Ring",
+   "name_intl": "Darry Ring",
+   "name_zh": "DR钻戒",
+   "aliases": [
+    "DR",
+    "Darry Ring",
+    "DR Diamond",
+    "DR鑽戒",
+    "DR钻戒",
+    "迪阿股份",
+    "迪阿",
+    "Darry"
+   ],
+   "format": "jewelry",
+   "global": "Shenzhen diamond-ring jeweler, founded 2010 (迪阿股份, listed in Shenzhen, 301177). Known for its 'one true love' rule, under which a customer may buy one ring in a lifetime. Single-brand boutiques across China, and abroad its own store page lists Paris, Singapore and Hong Kong.",
+   "franchise_available_us": 0,
+   "fdd_available": 0
+  },
+  "shanchenglameizi": {
+   "name": "Shancheng Lameizi",
+   "name_intl": "Shancheng Lameizi",
+   "name_zh": "山城辣妹子",
+   "aliases": [
+    "山城辣妹子",
+    "山城辣妹子火鍋",
+    "Shancheng Lameizi Hotpot",
+    "Shan Cheng La Mei Zi"
+   ],
+   "format": "hotpot",
+   "global": "Chongqing hotpot brand known for beef-tallow broths and hand-cut beef and tripe. Its US outlets are run by one Southern California group; a Tokyo restaurant in Ueno presents itself as the brand's first in Japan.",
+   "franchise_available_us": 0,
+   "fdd_available": 0
+  },
+  "sport361": {
+   "name": "361°",
+   "name_intl": "361 Degrees",
+   "name_zh": "361度",
+   "aliases": [
+    "361",
+    "361 Degrees",
+    "361 Degree",
+    "361度",
+    "361 Sport"
+   ],
+   "format": "apparel",
+   "global": "Jinjiang, Fujian sportswear brand (361 Degrees International, Hong Kong-listed, 1361). One of China's large athletic brands, sold abroad mostly through distributors, with its own first store abroad in Kuala Lumpur (Jan 2025) and a large-format store in Cambodia.",
+   "tickers": [
+    "HKEX:1361"
+   ],
+   "franchise_available_us": 0,
+   "fdd_available": 0
   }
  },
  "entries": [
@@ -3142,18 +3195,13 @@
    "market": "HK",
    "status": "present",
    "locations": 5,
-   "first_opened": "2023-12-19",
-   "precision": "day",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "5 open HK stores, OpenRice-verified Oct 2026 (RESOLVED — supersedes the earlier Google count of 8): Jordan (National Court, 240-252 Nathan Rd), Causeway Bay (Causeway Bay Plaza 1, 489 Hennessy Rd), Tai Po (Fortune Plaza, 4 On Chee Rd), Siu Sai Wan/Chai Wan (Island Resort Mall, 28 Siu Sai Wan Rd) and Mong Kok (Prospect Bldg, 491-493A Nathan Rd). This matches stheadline's '執淨5間' (Aug 2026). The earlier Google-based 8 OVERCOUNTED — its extra TST/Sha Tin/Yuen Long listings were stale (Google 'open' lags closures; cf. Jo's Cha). Confirmed permanently closed: TST (Alpha House, 27 Nathan Rd — OpenRice marks it Closed), the first store at Bank Centre (636 Nathan Rd), CTMA Centre (Sai Yeung Choi St S), and Mong Kok 兆萬中心 (lease given up). The CNA 'cut to 3' figure is the outlier (OpenRice + stheadline both say 5). China-origin (蜜雪冰城, Zhengzhou).",
+   "first_opened": "2023-12",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Southern Metropolis Daily found five stores open in Mixue's own app on 22 Oct 2026 (Jordan, Yau Ma Tei, Science Museum, Goldfish Street in Mong Kok, Causeway Bay); five more were shown as paused for orders and are not counted. The first store, in Mong Kok's Bank Centre, opened in Dec 2023 and closed on 7 Oct 2026.",
    "sources": [
-    "https://www.dealstreetasia.com/stories/chinese-bubble-tea-chain-mixue-to-open-its-first-hk-store-370050",
-    "https://thebeat.asia/hong-kong/delish/happenings/get-ready-to-line-up-as-mixue-ice-cream-tea-debuts-in-hong-kong",
-    "https://www.cna.com.tw/news/acn/202610080372.aspx",
-    "Google Business listings (8 open Mixue HK stores + 1 permanently closed), hand-verified Oct 2026",
-    "https://www.stheadline.com/society/3601578/",
-    "OpenRice (蜜雪冰城 HK — 5 open: Jordan/CWB/Tai Po/Siu Sai Wan/Mong Kok; TST Alpha House Closed)"
+    "https://news.10jqka.com.cn/20261023/c681040169.shtml"
    ],
    "locations_as_of": "2026-10"
   },
@@ -3178,36 +3226,43 @@
    "chain": "luckin",
    "market": "HK",
    "status": "present",
-   "locations": 35,
-   "locations_as_of": "2026-10",
+   "locations": 51,
+   "locations_as_of": "2026-12",
    "first_opened": "2024-12-28",
    "precision": "day",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "~35 open HK stores, OpenRice-verified Oct 2026 — spanning HK Island (Sheung Wan, Wan Chai x2, Sai Wan Ho, North Point/Fortress Hill, Sai Ying Pun, Chai Wan x2, Central MTR), Kowloon (TST/Mira Place, Mong Kok, Sham Shui Po, Tai Kok Tsui, Hung Hom, Diamond Hill, Kwun Tong, Kowloon Bay, Ho Man Tin, Kowloon Tong), the NT (Sha Tin, Ma On Shan, Tai Po, Tsuen Wan x2, Kwai Fong, Tuen Mun x2, Sheung Shui, Fanling, Tseung Kwan O x6) and HKIA T2. This CROSS-VERIFIES the earlier Google count of 36 — the two sources agree within 1 (a Citywalk duplicate listing merged), so Luckin — unlike Mixue — had NO material Google overcounting (its listings are current because it's expanding). One closure: K11 Art Mall TST (OpenRice marks it Closed). A floor. China-origin coffee (瑞幸, Xiamen/Beijing).",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least 51 open Hong Kong stores: OpenRice's full search list read 1 Dec 2026 shows 53 open entries, 51 after merging two duplicate entries (Whampoa and Sai Wan Ho); two more marked 'under renovation' (Tuen Mun and New Town Plaza Phase 3) are not counted. Luckin announced in spring 2026 that it had passed 50 Hong Kong stores (SCMP and Longbridge, seen as search-result text only; pages not opened), and OpenRice lags new openings, so the true figure is higher. No dated company figure after that was found.",
    "sources": [
-    "https://investor.luckincoffee.com/",
-    "Google listings (瑞幸咖啡 Luckin, ≥36 HK outlets, hand-counted Oct 2026)",
-    "OpenRice (瑞幸 Luckin HK — ~35 open + K11 Art Mall TST Closed, Oct 2026)"
-   ]
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E7%91%9E%E5%B9%B8",
+    "https://longbridge.com/en/news/280945799",
+    "https://www.scmp.com/business/china-business/article/3348412/chinese-coffee-brands-need-more-low-prices-compete-global-players-analysts",
+    "https://www.theangle.com.hk/tc/dines",
+    "https://www.citywalk.com.hk/en/Dining"
+   ],
+   "locations_floor": true
   },
   {
    "chain": "heytea",
    "market": "HK",
    "status": "present",
-   "locations": 3,
+   "locations": 13,
    "first_opened": "2018-12",
    "precision": "month",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "The second retreat-and-return in this register, after CHAGEE in Singapore. HEYTEA opened at New Town Plaza, Sha Tin in December 2018, quietly withdrew from Hong Kong in 2020, and is listed again today at Infinitus Plaza on its own site. The date of re-entry is not established. Recording only 'present' would erase the whole story. As of Oct 2026 the return is firmly operating: at least 3 open HK stores, hand-counted from Google listings (floor; paste may be partial) — Times Square (Causeway Bay), K11 Art Mall (TST), Mong Kok (Soy Street). This confirms re-entry is well underway even though the exact re-entry date remains unestablished.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least 13 open Hong Kong stores on 1 Dec 2026: OpenRice lists 12 (Infinitus Plaza Sheung Wan, K11 Art Mall, K11 Musea, MOKO, Mong Kok Plaza on Soy St, New Town Mall Mong Kok, Lockhart Rd Causeway Bay, Citylink Sha Tin, The Wai, Citywalk Tsuen Wan, V City Tuen Mun, apm Kwun Tong as Gelato Lab+), and Times Square's own directory lists 'HeyTea Go' at B216. HEYTEA itself said it had 11 Hong Kong stores on 13 Jan 2026 (Wen Wei Po); Infinitus Plaza opened in late Mar 2026, so it is not the re-entry store. On 23 Oct 2026 Southern Metropolis Daily reported 12 stores, on the company's figures, with two more about to open. The re-entry date after the 2020 withdrawal is still not established.",
    "sources": [
-    "https://insideretail.asia/2019/01/03/heytea-hong-kong-debuts-at-shatin-new-town-plaza/",
-    "https://insideretail.asia/2020/05/04/chinese-tea-chain-heytea-quietly-backs-out-of-hong-kong/",
-    "https://www.heytea.com/stores",
-    "Google listings (喜茶 HEYTEA, 3+ open HK stores, hand-counted Oct 2026)"
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E5%96%9C%E8%8C%B6",
+    "https://timessquare.com.hk/shop-dine/dine/",
+    "https://hk.k11.com/taste/",
+    "https://www.citywalk.com.hk/en/Dining",
+    "https://www.wenweipo.com/a/202601/14/AP6967379be4b069b7ebf83be2.html",
+    "https://jetsostation.com/heytea-new-open-20260406/",
+    "https://news.10jqka.com.cn/20261023/c681040169.shtml"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "cotti",
@@ -3279,17 +3334,19 @@
    "chain": "mixue",
    "market": "JP",
    "status": "present",
-   "locations": 4,
+   "locations": 7,
    "first_opened": "2022",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-21",
-   "note": "Present but sharply contracting: only 4 stores remained across Japan as of June 2026 (per Nikkei via Chinese trade press), far below the ~1,000-store 2028 target. Entered Japan end-2022. Kobe store reopened after a renovation. China-origin (Zhengzhou).",
+   "reviewed": "2026-12-01",
+   "note": "Seven open stores can be named from MIXUE Japan's official channels and local press (read 1 Dec 2026): Ikebukuro, Shin-Okubo, Shin-Okubo Kankoku Hiroba (opened 14 Nov 2026), Shin-Koiwa (7 Nov 2026), Yokohama Chinatown, Kobe Motomachi and AEON Mall Himeji Rivercity (10 Oct 2026). An eighth, Osaka Tenjinbashi 5-chome, is in pre-opening with its grand opening set for 5 Dec 2026 and is billed by the operator as its first Osaka store, so the shop trading as MIXUE in Nipponbashi, Osaka, is left out as unconfirmed. The operator's own store-list post of 18 Nov 2026 could not be opened and the Himeji and Kankoku Hiroba dates rest on search-result text (local press and the operator's social posts), so 7 is a floor; the first-opening date was not re-checked.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea",
-    "https://www.huxiu.com/article/4874291.html"
+    "https://x.com/mixuejapan",
+    "https://jp.mixue.com/",
+    "https://shinkoiwa-magazine.com/mixue-shinkoiwa/"
    ],
-   "locations_as_of": "2026-11"
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "mixue",
@@ -3414,15 +3471,17 @@
    "chain": "cotti",
    "market": "JP",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-21",
-   "note": "Tokyo named among Asian locations.",
+   "locations": 14,
+   "first_opened": "2023-08",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Cotti Coffee Japan's own store list (cotticoffee.co.jp, read 1 Dec 2026; undated, copyright 2026) names 14 stores: seven in Tokyo (Akasaka Ekimae, Mejiro Ekimae, Jimbocho 1-chome, Awajicho Ekimae, Nishi-Ikebukuro, Kyobashi, Waseda Toyama Campus), four in Osaka (Tenjinbashi 3-chome, Shinsaibashi, Namba, Soemon), two in Yamanashi (Valor Kofu Showa, MEGA Don Quijote Isawa) and one in Kobe (Motomachi). The first Japan store opened in late August 2023 at Hongo 3-chome, Tokyo (36Kr Japan); it is not on the current list.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cotti_Coffee"
-   ]
+    "https://www.cotticoffee.co.jp/#/shop/index",
+    "https://36kr.jp/252178/"
+   ],
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "cotti",
@@ -3515,15 +3574,21 @@
    "chain": "miniso",
    "market": "KR",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 4,
+   "first_opened": "2016",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-09-21",
-   "note": "Seoul flagship announced by the company.",
+   "reviewed": "2026-12-01",
+   "note": "MINISO re-entered South Korea in December 2024 (Daehak-ro, Seoul) after a first run from 2016 to 2021 that reached about 70 stores before a full exit. Korea JoongAng Daily (29 Jul 2025) and TN News (14 Jul 2025) name four stores: Daehak-ro, Hongdae, the Gangnam flagship at 429 Gangnam-daero (opened 21 Jun 2025) and Connect Hyundai Cheongju; the count is a floor because the operator, Miniso Korea, planned 10 by end-2025 and more in 2026 and no later count was found. Read 1 Dec 2026; MINISO's own Global Market page does not list South Korea.",
    "sources": [
-    "https://www.miniso.com/brand/news_162.html"
-   ]
+    "https://v.daum.net/v/20250729185946262",
+    "https://tnnews.co.kr/?p=238345",
+    "https://www.ceoscoredaily.com/page/view/2025021214553379550",
+    "https://www.aap.com.au/aapreleases/cision20250627ae20114",
+    "https://www.miniso.com/shop/market.html"
+   ],
+   "locations_as_of": "2025-07",
+   "locations_floor": true
   },
   {
    "chain": "miniso",
@@ -3588,44 +3653,53 @@
   {
    "chain": "miniso",
    "market": "JP",
-   "status": "present",
+   "status": "exited",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Presence asserted in secondary sources only. Note that MINISO was long marketed with Japanese-styled branding despite being founded in Guangzhou, so claims about its Japan presence are easy to get wrong.",
-   "sources": []
+   "first_opened": "2014",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "MINISO exited Japan: Japanese Wikipedia (read 1 Dec 2026) states that all Japan stores had closed by the end of December 2021 and that the Japan company, Meiso Yuhin Sangyo K.K., was liquidated on 5 Jun 2024; Fashionsnap listed five remaining stores in October 2020 and notes the first store, Ikebukuro (2014), had closed. A new company, MINISO LAND JAPAN K.K., now runs a Japan site and held a LISA x MINISO pop-up at Omotesando Hills from 11 Sep to 5 Oct 2026, but lists no permanent store, so nothing counts today.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%89%B5%E5%84%AA%E5%93%81",
+    "https://www.fashionsnap.com/article/2014-09-22/miniso-japan",
+    "https://miniso-jp.com/",
+    "https://miniso-jp.com/events",
+    "https://x.com/MINISOLANDJP"
+   ]
   },
   {
    "chain": "popmart",
    "market": "JP",
    "status": "present",
-   "locations": 32,
-   "locations_as_of": "2026-01",
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Count from a commerce aggregator, not from Pop Mart. Company disclosure is regional only — 630 stores across 20 countries at end-2025 — so every per-country figure below is low confidence until an IR breakdown is found.",
+   "locations": 15,
+   "locations_as_of": "2026-12",
+   "first_opened": "2022-07-16",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "POP MART Japan's own store list (popmart.com/jp/store-list, read 1 Dec 2026) shows 15 stores: Harajuku, Shibuya PARCO, MAGNET by SHIBUYA109, Ikebukuro PARCO, DiverCity Tokyo, Narita Airport Terminal 2, AEON LakeTown mori, Nagoya Matsuzakaya, LUCUA SOUTH (Osaka), Shinsaibashi PARCO, Osaka Namba, Hiroshima PARCO, Fukuoka PARCO, Naha Kokusai-dori and Urasoe PARCO CITY. The same list carries 41 Roboshops, which are left out. The first store, Harajuku, opened 16 Jul 2022 (Fashionsnap, 36Kr Japan).",
    "sources": [
-    "https://smartbuy.alibaba.com/popmart/where's-pop-mart",
-    "https://www.chinadaily.com.cn/a/202604/09/WS69d70204a310d6866eb42647.html"
+    "https://www.popmart.com/jp/store-list",
+    "https://www.fashionsnap.com/article/2022-07-15/popmart-harajuku/",
+    "https://36kr.jp/194270/"
    ]
   },
   {
    "chain": "popmart",
    "market": "KR",
    "status": "present",
-   "locations": 18,
-   "locations_as_of": "2026-01",
+   "locations": 14,
+   "locations_as_of": "2026-12",
    "first_opened": null,
    "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Aggregator count; see JP note.",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "POP MART Korea's own store list (popmart.com/kr/store-list, read 1 Dec 2026) shows 14 entries of type 'Store': Hongdae flagship, Myeongdong premium theme shop, Gangnam Station, COEX, Anguk, The Hyundai Seoul, I'Park Mall Yongsan, Hirono Gwangjang Market (opened Jun 2026), Starfield Goyang, Suwon and Anseong, Lotte Daejeon, Shinsegae Centum City and Samjung Tower in Busan. Roboshops, B2B points and pop-ups are separate types on that list and are not counted. Replaces the aggregator figure of 18.",
    "sources": [
-    "https://smartbuy.alibaba.com/popmart/where's-pop-mart"
+    "https://www.popmart.com/kr/store-list",
+    "https://www.koreatimes.co.kr/amp/business/companies/20260605/pop-mart-opens-koreas-1st-regular-hirono-store-in-seouls-gwangjang-market",
+    "https://www.asiae.co.kr/en/article/2025081309051484239"
    ]
   },
   {
@@ -4065,21 +4139,6 @@
   },
   {
    "chain": "juewei",
-   "market": "JP",
-   "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-09-21",
-   "note": "Named in a list of markets entered or targeted; not separately confirmed.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Juewei_Duck_Neck",
-    "https://www.juewei.com.sg/"
-   ]
-  },
-  {
-   "chain": "juewei",
    "market": "CA",
    "status": "present",
    "locations": 4,
@@ -4127,15 +4186,20 @@
    "chain": "chabaidao",
    "market": "KR",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 47,
+   "first_opened": "2024-01",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-09-21",
-   "note": "South Korea was deliberately ChaPanda's FIRST overseas market, chosen over Southeast Asia as the harder test. Reported as 7 of its 13 overseas stores, in a report whose date this register has not established — so the breakdown stays in this note and not in the count field.",
+   "reviewed": "2026-12-01",
+   "note": "ChaPanda (차백도) had 47 stores in South Korea per Herald Business, 24 Sep 2026 (read 1 Dec 2026), which also reports a target of 50 by year-end and franchise recruiting through its own site. The trend is consistent across Korean press: 11 in March 2026, 20+ in early May 2026, and 32 of 72 overseas stores at 30 June 2026 (company half-year figure as relayed by Seoul Shinmun, 9 Oct 2026). Entered Korea in January 2024 per Herald Business (3 May 2026); no brand-run Korean store list was found, so the count is press-based.",
    "sources": [
-    "https://eu.36kr.com/en/p/3101137890561798"
-   ]
+    "https://mbiz.heraldcorp.com/article/10883360",
+    "https://www.twig24.com/news/2026/10/08/20261008500224",
+    "https://v.daum.net/v/20260503085815883",
+    "https://news.bizwatch.co.kr/article/consumer/2026/03/10/0039",
+    "https://v.daum.net/v/20260429172717812"
+   ],
+   "locations_as_of": "2026-09"
   },
   {
    "chain": "chabaidao",
@@ -4358,39 +4422,34 @@
    "chain": "xiabu",
    "market": "HK",
    "status": "present",
-   "locations": 2,
+   "locations": 3,
    "first_opened": null,
    "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "Two open HK stores, hand-verified Oct 2026 (Google): Tsim Sha Tsui (Xiabu·TeameTea) and Mong Kok. China-origin hotpot chain (呷哺呷哺, Beijing).",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Three open Hong Kong restaurants on OpenRice, read 1 Dec 2026: The ONE (Tsim Sha Tsui, UG220-221), Gala Place (Mong Kok, B03) and Tsuen Wan Plaza (Shop 315). Tsuen Wan Plaza's own directory lists 'Xiabu Xiabu & Teametea' at Shop 315. The Tsuen Wan store is the addition since the Oct 2026 count.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Xiabu_Xiabu",
-    "Google listings (呷哺呷哺 Xiabu Xiabu, 2 open HK stores Oct 2026)"
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E5%91%B7%E5%93%BA%E5%91%B7%E5%93%BA",
+    "https://www.tsuenwanplaza.com.hk/dining/"
    ],
-   "locations_as_of": "2026-10"
-  },
-  {
-   "chain": "xiabu",
-   "market": "MO",
-   "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Among the ~21 Xiabu-brand outlets outside China counted Jun 2024."
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "xiabu",
    "market": "TW",
-   "status": "present",
+   "status": "exited",
    "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Among the ~21 outlets outside China (Jun 2024); Taiwan-style individual hotpot. Founder He Guangqi is Taiwan-born, but Xiabu is a Beijing-founded, HKEX-listed Chinese company."
+   "first_opened": "2023-03",
+   "precision": "month",
+   "confidence": "low",
+   "reviewed": "2026-12-01",
+   "note": "Xiabu Xiabu opened its first Taiwan restaurant at Shin Kong Mitsukoshi Nanxi, Taipei, at the end of March 2023 (Marie Claire Taiwan, 29 Mar 2023) and a second in Xinyi that a 2024 blog already marks closed. The brand's Taiwan Instagram said on 9 Aug 2026 that the restaurant would stay open only until mid-October 2026, final day to be announced, and on 1 Dec 2026 its booking page offered no slots through Feb 2027. The exit is inferred from those two readings and the final closing day was not confirmed.",
+   "sources": [
+    "https://www.marieclaire.com.tw/lifestyle/taste/71884",
+    "https://www.instagram.com/p/Db2UJ1WksnL/",
+    "https://inline.app/booking/-NLfQS-L7KH1nsfot8nI:inline-live-3?language=zh-tw",
+    "https://truemii.chinatimes.com/content/20230407004536-265001"
+   ]
   },
   {
    "chain": "xiabu",
@@ -4418,15 +4477,16 @@
    "chain": "coucou",
    "market": "HK",
    "status": "present",
-   "locations": 4,
+   "locations": 11,
    "first_opened": "2019",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "Four open HK outlets, hand-verified Oct 2026 (Google): MOKO (Mong Kok), Gala Place (Mong Kok), Taikoo Shing (CouCou Reserve) and Tsim Sha Tsui. China-origin hotpot+tea brand (湊湊, Xiabu Xiabu group, Beijing).",
-   "locations_as_of": "2026-10",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Eleven open Hong Kong outlets on OpenRice, read 1 Dec 2026: MOKO and Gala Place (Mong Kok), K11 Art Mall and K11 Musea (Tsim Sha Tsui), Taikoo Shing, AIRSIDE (Kai Tak), The Wai (Tai Wai), Nina Mall 2 (Tsuen Wan), Yuen Long (YOHO, Long Lok Rd), Monterey Place (Tseung Kwan O) and Emperor Watch & Jewellery Centre (Causeway Bay, signed 湊湊‧茶米茶). Three trade as the premium 湊湊甄選 format; all carry the Coucou name. K11 Art Mall's own directory also lists Coucou at B124.",
+   "locations_as_of": "2026-12",
    "sources": [
-    "Google listings (湊湊 COUCOU, 4 open HK outlets Oct 2026)"
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E6%B9%8A%E6%B9%8A",
+    "https://hk.k11.com/taste/"
    ]
   },
   {
@@ -4680,17 +4740,17 @@
    "chain": "muwu",
    "market": "HK",
    "status": "present",
-   "locations": 2,
+   "locations": 5,
    "first_opened": "2024-04-15",
    "precision": "day",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "Two open HK stores, hand-verified Oct 2026 (Google): Mong Kok and Shek Tong Tsui. China-origin skewer-BBQ (木屋烧烤, Shenzhen).",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Five open Hong Kong restaurants on OpenRice, read 1 Dec 2026: Chong Hing Square (Mong Kok), Shek Tong Tsui (402-404 Des Voeux Rd West), Chinachem Leighton Plaza (Causeway Bay), Tseung Kwan O Centre (B1) and The Haddon (Hung Hom). A sixth entry at Kai Tak (12 Muk Chui St) carries OpenRice's 'may have suspended business' flag and is not counted. Sing Tao reported Causeway Bay as the third branch in Oct 2025 (search-result text).",
    "sources": [
-    "https://www.info.gov.hk/gia/general/202404/09/P2024040900246.htm",
-    "Google listings (木屋烧烤 Moowoo Shaokao, 2 open HK stores Oct 2026)"
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E6%9C%A8%E5%B1%8B%E7%87%92%E7%83%A4",
+    "https://www.stheadline.com/realtime-property/3508638"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "steelpipe",
@@ -4920,13 +4980,13 @@
    "market": "MO",
    "status": "present",
    "locations": null,
-   "first_opened": "2024",
-   "precision": "year",
+   "first_opened": "2024-01-16",
+   "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Nowwa's first store outside China, opened 2024.",
+   "reviewed": "2026-12-01",
+   "note": "Winshang reported on 10 May 2024 that Nowwa's first Macau store opened on 16 January 2024 at 86-A Rua de Joao de Araujo and that a second, flagship store opened on 8 May 2024 at Shop 1033, Level 1 of the Treasure Island Resorts World shopping center. No source read on 1 Dec 2026 gives a current count, so the count stays empty (two as of May 2024).",
    "sources": [
-    "https://asiafoodbeverages.com/chinas-coffee-startup-plans-expansion-in-southeast-asia/"
+    "https://m.winshang.com/news723714.html"
    ]
   },
   {
@@ -5023,15 +5083,17 @@
    "chain": "haidilao",
    "market": "TW",
    "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "locations": 16,
+   "first_opened": "2015",
+   "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Run by the Haidilao parent group, not Super Hi International — which is why Taiwan was absent from Super Hi's overseas store list. Multiple restaurants operating in Taiwan.",
+   "reviewed": "2026-12-01",
+   "note": "United Daily News (29 Sep 2025, read 1 Dec 2026) reports 16 Haidilao restaurants across northern, central and southern Taiwan and an entry in 2015. Haidilao Taiwan's own store page (haidilaotaiwan.com.tw, undated, read 1 Dec 2026) names 14 restaurants from Taipei to Kaohsiung and appears not to include the newest ones.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Haidilao"
-   ]
+    "http://travel.udn.com/travel/story/7270/9036193",
+    "https://haidilaotaiwan.com.tw/各店資訊：/"
+   ],
+   "locations_as_of": "2025-09"
   },
   {
    "chain": "haidilao",
@@ -5128,17 +5190,18 @@
    "chain": "xiaogujiejie",
    "market": "JP",
    "status": "present",
-   "locations": 4,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-11-21",
-   "note": "At least four Japan outlets (Tabelog, Nov 2026): Kawasaki honten (Kawasaki-ku, Sunago 1-1-19) — the brand's first directly operated Japan store — plus Tokyo (Ueno/Okachimachi, Ueno 6-3-13), Osaka (Nipponbashi/Dotonbori, Dotonbori 1-chome-higashi 7-24) and Nagoya (Meieki, by Nagoya Station). Several more Tabelog listings suggest the true total is higher.",
+   "locations": 7,
+   "first_opened": "2025",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least seven Japan outlets are backed by a release, Tabelog pages or local press seen on 1 Dec 2026: Kawasaki Honten (opened 26 Sep 2026, the first directly operated store, run with Shokusai Unnan K.K.), Ueno/Okachimachi, Osaka Nipponbashi, Osaka Morinomiya, Nagoya Meieki, Matsuyama (18 Aug 2026) and Shunan (29 Aug 2026). Only the PR TIMES release was opened; the other six rest on search-result text from Tabelog and local news sites (Tabelog blocked direct reading). Shops seen only in videos, delivery pages or blogs (Osaka Tenjinbashi, Nagoya Sakae, Ashikaga, Hiroshima) are left out, so 7 is a floor. The earliest dated source is a December 2025 article on the Nagoya Meieki shop, so the first opening was in 2025 or earlier.",
    "sources": [
-    "https://hebei.ifeng.com/c/8vvPL7yMucG",
-    "https://www.foodtalks.cn/company/xiao_gu_jie_jie"
+    "https://prtimes.jp/main/html/rd/p/000000004.000178962.html",
+    "https://machiraku.net/xiaogujiejie-malatang-matsuyama"
    ],
-   "locations_as_of": "2026-11"
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "xiaogujiejie",
@@ -5233,19 +5296,20 @@
   {
    "chain": "banu",
    "market": "HK",
-   "status": "announced",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
+   "status": "present",
+   "locations": 1,
+   "first_opened": "2026-11",
+   "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-10-17",
-   "note": "First market outside China: entering Hysan Place, Causeway Bay, Hong Kong in mid-November 2026 (not yet open). Founder Du Zhongbing (杜中兵) states a plan for 15–20 Hong Kong stores, built up gradually, with a HK-exclusive 邵鮮湯 broth. Announced, not yet operating.",
+   "reviewed": "2026-12-01",
+   "note": "Open: Hysan Place's own dining directory (Lee Gardens site, read 1 Dec 2026) lists Banu Hotpot at Shops 1401-1402, 14/F, with a phone number and daily hours, and OpenRice shows the same address as open on the same day. HK01 (13 Nov 2026) gave 22 Nov 2026 as the planned opening day; no post-opening report was read, so the date is held at month precision. First store outside China; one outlet counted.",
    "sources": [
-    "https://www.rli.uk.com/banu-launches-first-hong-kong-store/",
-    "https://insideretail.asia/2026/07/24/hotpot-brand-banu-opens-first-hong-kong-store/",
-    "https://www.hk01.com/財經快訊/60400522/巴奴火鍋下月進駐希慎廣場-擬全港開15至20間-研限定湯底吸客",
-    "https://www.taiwannews.com.tw/zh/news/6458207"
-   ]
+    "https://www.leegardens.com.hk/dining/HP/9203/New%20document%20(9)?lang=zh-HK",
+    "https://www.leegardens.com.hk/dining.aspx?lang=zh-HK",
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E5%B7%B4%E5%A5%B4",
+    "https://www.hk01.com/熱爆話題/60410085/巴奴火鍋銅鑼灣首店月中開幕-必去限定食材展-大派高品質内蒙羔羊"
+   ],
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "laoxiangji",
@@ -5449,21 +5513,6 @@
    ]
   },
   {
-   "chain": "crvanguard",
-   "market": "HK",
-   "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Long-established in Hong Kong (China Resources' home retail market); a leading HK supermarket operator, running the VanGO and U Select sub-brands.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/China_Resources_Vanguard",
-    "https://www.facebook.com/crvanguard/"
-   ]
-  },
-  {
    "chain": "qiandama",
    "market": "HK",
    "status": "present",
@@ -5543,13 +5592,14 @@
    "market": "MO",
    "status": "present",
    "locations": null,
-   "first_opened": "2024-07",
-   "precision": "month",
+   "first_opened": "2024-07-12",
+   "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "First Macau store at Senado Square, opened around July 2024.",
+   "reviewed": "2026-12-01",
+   "note": "Macao News and Winshang both report that MIXUE's first Macau store opened on 12 July 2024 at the Kai Fu commercial center by St Dominic's Square, near the Ruins of St Paul's. No brand store list or current press giving a Macau count was found on 1 Dec 2026, so the count stays empty.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea"
+    "https://macaonews.org/food-drink/macau-mixue-tea-store-location-macao",
+    "https://m.winshang.com/news725727.html"
    ]
   },
   {
@@ -5681,15 +5731,19 @@
    "chain": "chagee",
    "market": "MO",
    "status": "present",
-   "locations": null,
-   "first_opened": "2026-05",
-   "precision": "month",
+   "locations": 1,
+   "first_opened": "2026-05-08",
+   "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Macau's first Chagee at The Venetian (~May 2026); run with Hong Kong as a combined HK & Macau operation.",
+   "reviewed": "2026-12-01",
+   "note": "One store, The Venetian Macao (Shop 875, Level 3), in the resort's own directory on 1 Dec 2026; Southern Metropolis Daily (23 Oct 2026) also gives one store in Macau. It formally opened on 8 May 2026 after a trial from 20 Feb.",
    "sources": [
-    "https://macaubusiness.com/"
-   ]
+    "https://www.venetianmacao.com/restaurants/chagee.html",
+    "https://www.prnewswire.com/apac/zh/news-releases/-318-302766620.html",
+    "https://www.worldjournal.com/wj/story/121347/9735018",
+    "https://news.10jqka.com.cn/20261023/c681040169.shtml"
+   ],
+   "locations_as_of": "2026-10"
   },
   {
    "chain": "chagee",
@@ -5997,29 +6051,36 @@
    "chain": "miniso",
    "market": "TW",
    "status": "present",
-   "locations": null,
+   "locations": 6,
    "first_opened": "2016",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Dozens of stores (Taipei, Taichung, Tainan); local site miniso.com.tw.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "MINISO's Taiwan site (miniso.com.tw, operator 加州椰子國際股份有限公司, read 1 Dec 2026) carries opening banners for six stores, all opened in 2026: Tainan T.S. Mall (19 Mar), Tainan Shin Kong Xiaoximen (1 May), Taipei Shin Kong Nanxi (25 Jun), Taichung Park Lane (3 Jul), Kaohsiung Dream Mall (15 Jul) and Chiayi (23 Jul). Pop-ups at Gloria Outlets (Sep 2026) and Hanshin Intercontinental (Oct to Nov 2026) are left out; the register's 'dozens of stores' describes the earlier network and no longer holds, and the 2016 first-opening date was not rechecked.",
    "sources": [
-    "https://www.miniso.com.tw/"
-   ]
+    "https://www.miniso.com.tw/",
+    "https://www.nownews.com/news/6850288"
+   ],
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "miniso",
    "market": "MO",
    "status": "present",
-   "locations": null,
+   "locations": 1,
    "first_opened": "2016",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Multiple stores, including a MINISO LAND format store.",
+   "reviewed": "2026-12-01",
+   "note": "The Venetian Macao's shop directory, read 1 Dec 2026, lists 'MINISO LAND & TOP TOY' at Shop 878, Level 3; the company's release says Macau's first MINISO LAND opened there on 18 July 2026 and calls it the brand's largest store in Macau, which implies others. MINISO publishes no Macau store list and the street shops could not be confirmed from a citable source, so one is only a floor; the 2016 entry year is carried over from the register, not re-checked.",
    "sources": [
-    "https://www.miniso.com/"
-   ]
+    "https://www.venetianmacao.com/shopping/shoppes/lifestyle-children-gift-specialty-store/miniso-land.html",
+    "https://www.prnewswire.com/apac/zh/news-releases/miniso-landip-302835104.html",
+    "https://insideretail.asia/2026/07/23/miniso-opens-first-miniso-land-in-macau/"
+   ],
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "miniso",
@@ -6212,29 +6273,42 @@
    "chain": "popmart",
    "market": "TW",
    "status": "present",
-   "locations": null,
-   "first_opened": "2022",
-   "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Stores within POP MART's Hong Kong / Macau / Taiwan cluster.",
+   "locations": 10,
+   "first_opened": "2022-09",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "POP MART's own Taiwan store finder (read 1 Dec 2026) shows eight permanent stores (Ximending flagship, Taipei Syntrend, Xinyi A11, Nanxi, Linkou Mitsui, Hsinchu Big City, Taichung Shin Kong Zhonggang, Tainan T.S. Mall) plus two entries labeled pop-up (Zhongxiao SOGO and Kaohsiung Dream Mall), which are left out. Press adds Tainan Xiaobeimen (Aug 2025) and Taoyuan Gloria Outlets (4 Sep 2025), giving a floor of 10; World Journal (8 Feb 2026) cites 14 stores and nearly 30 robot shops from the site as of Sep 2025. The first store opened in Sep 2022 at Shin Kong Mitsukoshi Xinyi A11.",
    "sources": [
-    "https://www.popmart.com/"
-   ]
+    "https://www.popmart.com/tw/store-list",
+    "https://n.yam.com/Article/20250904933399",
+    "https://www.worldjournal.com/wj/amp/story/121343/9317886",
+    "https://www.nownews.com/news/5989872",
+    "https://n.yam.com/Article/20220908930219"
+   ],
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "popmart",
    "market": "MO",
    "status": "present",
-   "locations": null,
+   "locations": 7,
    "first_opened": "2020",
    "precision": "year",
-   "confidence": "medium",
-   "reviewed": "2026-09-29",
-   "note": "Stores at the Venetian/Londoner, within the HK/Macau/Taiwan cluster.",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "POP MART's own Macau store list, read 1 Dec 2026, shows seven entries: The Londoner, Galaxy, Treasure Island, Studio City, Lisboeta, Rua de S. Domingos and The Venetian. The Lisboeta entry is left out because Lisboeta's own directory calls it a 'POP MART POP-UP STORE', and The Parisian's directory lists a Pop Mart at Shop 352, Level 3 that the brand list omits, giving seven permanent stores. The 2020 entry year is carried over from the register.",
    "sources": [
-    "https://www.popmart.com/"
-   ]
+    "https://www.popmart.com/mo/store-list",
+    "https://www.lisboetamacau.com/en/shop/",
+    "https://www.parisianmacao.com/shopping/directory/lifestyle-children-gift-specialty-store.html",
+    "https://www.londonermacao.com/shopping/directory/lifestyle-children-gift-specialty-store.html",
+    "https://www.venetianmacao.com/shopping/shoppes/lifestyle-children-gift-specialty-store/pop-mart.html",
+    "https://www.galaxymacau.com/shopping/store-directory/pop-mart/",
+    "https://www.studiocity-macau.com/en/shops/pop-mart"
+   ],
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "popmart",
@@ -6373,11 +6447,10 @@
    "first_opened": null,
    "precision": null,
    "confidence": "medium",
-   "reviewed": "2026-09-30",
-   "note": "Franchise fresh-food chain; 72 stores across Hong Kong and Macau as of 30 Sep 2025 (branded QDAMA / 錢大媽).",
+   "reviewed": "2026-12-02",
+   "note": "Qdama's listing application to the Hong Kong exchange (draft dated 21 Aug 2026) says its store network covers Hong Kong and Macau, and it has a Macau subsidiary. It gives 77 stores for the two together at 30 Jun 2026 and does not split out Macau, so no count is recorded.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Qiandama",
-    "https://www.facebook.com/qdamahk19/"
+    "https://www1.hkexnews.hk/app/sehk/2026/108804/documents/sehk26082101861.pdf"
    ]
   },
   {
@@ -7060,17 +7133,19 @@
    "chain": "hotmaxx",
    "market": "HK",
    "status": "present",
-   "locations": 1,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "One HK store, hand-verified Oct 2026 (Google): Olympian City Phase 3 (奧海城三期 UG95), Tai Kok Tsui (opened 30 Sep 2024). Few HK listings. China-origin discount/convenience chain (好特卖). A floor.",
+   "locations": 14,
+   "first_opened": "2024-09-30",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Fourteen Hong Kong stores as of 14 Sep 2026, per a retail-watch post that day reporting the Jordan store closed. This fits the press trail: hk01 counted 15 on 24 Jan 2026 (Tsuen Wan Luen Wo Hub opened 23 Jan), the Kwai Fong store closed in mid-February 2026, and a third-party branch list dated 15 Nov 2025 names 16 branches including the two since closed. No brand store list for Hong Kong was found, and nothing after September 2026 was checked. First store: Olympian City, 30 Sep 2024.",
    "sources": [
-    "https://www.stheadline.com/food/3387847/",
-    "Google listing (HotMaxx 好特卖, Olympian City — open Oct 2026)"
+    "https://www.threads.com/@hkmalls/post/DdSngUwD2ZS",
+    "https://www.hk01.com/社會新聞/60315894/hotmaxx好特賣-葵芳分店租約期滿2月中旬結業-街坊感可惜",
+    "https://www.zakumo.com/p/hotmaxx.html",
+    "https://www.stheadline.com/food/3387847/"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-09"
   },
   {
    "chain": "hotmaxx",
@@ -7247,30 +7322,34 @@
    "chain": "zhangliang",
    "market": "JP",
    "status": "present",
-   "locations": null,
-   "first_opened": "2019",
+   "locations": 13,
+   "first_opened": "2016",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-10-02",
-   "note": "Japan was the chain's first overseas market (2019). Several locations — Tokyo (Nishi-Ikebukuro), Kobe (Nankinmachi) and Koshigaya Lake Town in Saitama — with its 10th Japanese site reported signed in 2026.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "The operator's 'all Japan stores' page (Chouryou Co., Ltd. on zlmlt.com, read 1 Dec 2026) names 13 stores: Komagome Honten, Okubo, Ikebukuro and AEON Mall Tamadaira no Mori in Tokyo; Koshigaya LakeTown Outlet and Nishi-Kawaguchi in Saitama; AEON Mall Yachiyo Midorigaoka and AEON Mall Kashiwa in Chiba; Yokohama Chinatown; Nagoya Osu; Kobe Nankinmachi and Sannomiya; and Kumamoto Shinshigai. The page is stale (three AEON stores are still marked as due to open in May and June 2026), so 13 is a floor. Press (VOIX, early 2026) dates the first Japan store to 2016 with franchising from 2019, which conflicts with the register's 2019.",
    "sources": [
-    "https://www.mala-tabetai.com/en/shops/zhangliang-malatang-koshigaya-laketown",
-    "https://eu.36kr.com/en/p/3259572934177287"
-   ]
+    "https://statichtml.zlmlt.com/storeDisplay.html",
+    "https://voix.jp/life/?p=74305",
+    "https://voix.jp/life/?p=75320"
+   ],
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "zhangliang",
    "market": "KR",
    "status": "present",
-   "locations": null,
+   "locations": 2,
    "first_opened": null,
    "precision": null,
    "confidence": "medium",
-   "reviewed": "2026-10-02",
-   "note": "Reported operating in South Korea (Seoul) as part of the chain's East Asian expansion; no specific store address or count pinned in this pass.",
+   "reviewed": "2026-12-01",
+   "note": "Two stores, in Suwon and Daerim (Seoul), on the brand's own worldwide store page, read 1 Dec 2026. The page is undated.",
    "sources": [
-    "https://eu.36kr.com/en/p/3259572934177287"
-   ]
+    "https://zlmlt.com/global_stores.html"
+   ],
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "zhangliang",
@@ -9071,16 +9150,17 @@
   {
    "chain": "jnby",
    "market": "JP",
-   "status": "present",
+   "status": "exited",
    "locations": null,
    "first_opened": "2006",
    "precision": "year",
-   "confidence": "medium",
-   "reviewed": "2026-11-21",
-   "note": "Japan presence since 2006; a standalone store operates at JNBY Kyoto LaQue (Shijo-dori, Shimogyo-ku) and JNBY JAPAN runs active retail and online. Full Japan store count not independently pinned.",
+   "confidence": "low",
+   "reviewed": "2026-12-01",
+   "note": "No JNBY store in Japan could be confirmed on 1 Dec 2026. The Kyoto store the register relies on (LAQUE Shijo Karasuma 2F, which the mall announced as newly opened on 1 Apr 2025) is no longer in LAQUE's own shop guide or floor guide, and JNBY's own Global Stores page (the register's source now redirects to it) lists Germany, Indonesia, Lithuania, Georgia and Taiwan but no Japan store. No closing notice or date was found, so 'exited' is an inference that needs an owner check.",
    "sources": [
-    "https://jnbyplus.com/pages/global-stores",
-    "https://www.instagram.com/jnby_japan/"
+    "https://laque.jp/store/",
+    "https://laque.jp/floor_guide/",
+    "https://jnby.com/pages/global-stores"
    ]
   },
   {
@@ -9287,17 +9367,19 @@
    "chain": "icicle",
    "market": "JP",
    "status": "present",
-   "locations": 2,
+   "locations": 1,
    "first_opened": "2021-09-01",
    "precision": "day",
-   "confidence": "high",
-   "reviewed": "2026-11-21",
-   "note": "Two department-store boutiques: Osaka (Hankyu Umeda honten, 6F) — the brand's first Japan store, opened 1 Sep 2021 — and Tokyo (Isetan Shinjuku, 4F). ICICLE announced plans to reach five Japan stores.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Only the Tokyo boutique is confirmed today: World Co.'s store page lists ICICLE at Isetan Shinjuku, main building 4F (read 1 Dec 2026). The first Japan store, Hankyu Umeda 6F in Osaka (opened 1 Sep 2021), appears to have gone: Hankyu Umeda's own 6F floor guide now shows the floor remade as HANKYU LUXURY with no ICICLE, and ICICLE does not appear in the store's brand search where it would sort. No closing date was found.",
    "sources": [
-    "https://luxe.co/post/167568",
-    "https://luxe.co/post/233233"
+    "https://store.world.co.jp/real-store/1000007981",
+    "https://www.hankyu-dept.co.jp/honten/floor/floor6f.html",
+    "https://service.hankyu-dept.co.jp/honten/brand/",
+    "https://www.fashionsnap.com/article/2021-08-19/icicle-japan/"
    ],
-   "locations_as_of": "2026-11"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "cabbeen",
@@ -11080,18 +11162,6 @@
    "sources": []
   },
   {
-   "chain": "teapulse",
-   "market": "KR",
-   "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "note": "悸动烧仙草's own overseas news lists South Korea among its markets (expansion begun 2019); a specific outlet was not independently pinned.",
-   "reviewed": "2026-10-06",
-   "sources": []
-  },
-  {
    "chain": "makkee",
    "market": "AU",
    "status": "present",
@@ -11125,17 +11195,18 @@
    "chain": "commune",
    "market": "HK",
    "status": "present",
-   "locations": 1,
+   "locations": 2,
    "first_opened": "2026-07-24",
    "precision": "day",
-   "confidence": "high",
-   "reviewed": "2026-10-07",
-   "note": "First store outside its home market — COMMUNE MAISON flagship at Shop G11-G15, G/F, Lee Garden 3, 1 Sunning Rd, Causeway Bay; grand opening 24 Jul 2026.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two Hong Kong outlets as of 1 Dec 2026: the COMMUNE MAISON flagship at Lee Garden Three, Causeway Bay (opened 24 Jul 2026) and COMMUNE RESERVE at Shop 5, 1/F, Brim 28 (Bayview Centre), 28 Harbour Road, Wan Chai, which the After 9 guide says opened on 10 November (year not printed; 2026 by context). OpenRice, read 1 Dec 2026, lists the Wan Chai outlet as trading and shows two branches for the brand. A 'COMMUNE' entry inside JOYCE Beauty at Harbour City was left out: nothing ties it to this bar-restaurant chain.",
    "sources": [
-    "https://www.instagram.com/commune_hongkong/",
-    "https://macaubusiness.com/頭部餐酒吧品牌commune幻師首度進駐香港，全時段運營落地國際都會-37/"
+    "https://www.openrice.com/zh/hongkong/r-commune-reserve-wan-chai-western-pizza-r1153834",
+    "https://www.after9hk.com/tc/r/commune-reserve/",
+    "https://www.instagram.com/commune_hongkong/"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "chabaidao",
@@ -11559,16 +11630,17 @@
    "chain": "chenpengpeng",
    "market": "HK",
    "status": "present",
-   "locations": 1,
-   "locations_as_of": "2026-10",
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "One HK store — New Town Plaza Phase 1, Shop 703A (L7), Sha Tin (branded 'Teochew Bistro' / 陳鵬鵬潮汕菜), hand-verified open Oct 2026. Shenzhen Chaoshan-cuisine chain known for 潮汕卤鹅 braised goose (reportedly priced ~2x the China level in HK); chef targets HK-based China expats (港漂).",
+   "locations": 5,
+   "locations_as_of": "2026-12",
+   "first_opened": "2024-03-18",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Five open Hong Kong restaurants on OpenRice, read 1 Dec 2026: New Town Plaza Phase 1 (Sha Tin, Shop 703A), PopCorn 1 (Tseung Kwan O), Metro City Phase 3 (Po Lam), Telford Plaza 2 (Kowloon Bay) and Hysan Place (Causeway Bay, Shop 1201, trading as 陳鵬鵬潮館; also in Hysan Place's own directory). The first store, New Town Plaza, opened 18 Mar 2024 per HK01. None marked closed.",
    "sources": [
-    "https://www.hk01.com/社會新聞/1001148/陳鵬鵬潮汕菜攻港-招牌鹵鵝貴內地一倍-大廚冀家鄉味道吸港漂客",
-    "Google/OpenRice (陳鵬鵬潮汕菜 / Teochew Bistro, New Town Plaza, open Oct 2026)"
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E9%99%B3%E9%B5%AC%E9%B5%AC",
+    "https://www.leegardens.com.hk/dining.aspx?lang=zh-HK",
+    "https://www.hk01.com/社會新聞/1001148/陳鵬鵬潮汕菜攻港-招牌鹵鵝貴內地一倍-大廚冀家鄉味道吸港漂客"
    ]
   },
   {
@@ -11722,17 +11794,18 @@
   {
    "chain": "lmm",
    "market": "HK",
-   "status": "exited",
-   "locations": null,
+   "status": "present",
+   "locations": 4,
    "first_opened": "2023",
    "precision": "year",
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "Entered HK in 2023 (e.g. Mong Kok, Shop 6 G/F 44-46 Dundas St). Perfume-lemon hand-smashed tea at HK$30+/cup, airport-styled interiors. Exited HK in 2024 — Mong Kok Hang Lung Bldg store closed on lease expiry June 2024, Tin Hau (栢景台) store closed early Aug 2024. China-origin; exact origin city unconfirmed (founder 郭震業). Part of the HK retreat. Operator-observed: the Mong Kok Dundas St (44-46, Shop 6) store shows permanently closed on Google (Oct 2026), confirming the exit.",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Not exited: OpenRice lists four open LMM shops on 1 Dec 2026 — Tai Po Mega Mall Zone A (Shop 018C), Hung Hom Shopping Mall (Shop 21A), 25-39 Hong Ning Rd in Kwun Tong, and 92-98 Fuk Wing St in Sham Shui Po. The 2024 closures in Mong Kok and Tin Hau stand, but the brand kept or reopened neighborhood shops. A floor from OpenRice branch pages; no press on the newer shops was found, and a possible shop in Kwai Chung was not confirmed.",
    "sources": [
-    "https://www.stheadline.com/food/3623726/",
-    "stheadline / ourchinastory (檸濛濛 LMM HK stores closed 2024)"
-   ]
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E6%AA%B8%E6%BF%9B%E6%BF%9B"
+   ],
+   "locations_as_of": "2026-12",
+   "locations_floor": true
   },
   {
    "chain": "chajiu",
@@ -11936,15 +12009,15 @@
    "chain": "nayuki",
    "market": "HK",
    "status": "present",
-   "locations": 1,
+   "locations": 2,
    "locations_as_of": "2026-10",
-   "first_opened": null,
-   "precision": null,
-   "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "One open HK store, OpenRice-verified Oct 2026: K11 Art Mall, TST (Shop G34-G35, 18 Hanoi Rd). A 2nd store at Peak Galleria (The Peak) is marked CLOSED on OpenRice (not counted). China-origin premium tea+bakery chain (奈雪的茶 Naixue, Shenzhen; HKEX-listed 2021).",
+   "first_opened": "2019-11",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "The company told Southern Metropolis Daily (23 Oct 2026) that it has two Hong Kong stores, at K11 and Nina Mall in Tsuen Wan, and that two more are coming. The first store, at Peak Galleria, opened in Nov 2019 and closed in July 2024.",
    "sources": [
-    "OpenRice (NAIXUE 奈雪的茶 HK — K11 TST open; Peak Galleria Closed)"
+    "https://news.10jqka.com.cn/20261023/c681040169.shtml"
    ]
   },
   {
@@ -12318,21 +12391,6 @@
   },
   {
    "chain": "rbtea",
-   "market": "MO",
-   "status": "present",
-   "locations": null,
-   "locations_as_of": "2026-10",
-   "first_opened": null,
-   "precision": null,
-   "confidence": "medium",
-   "reviewed": "2026-10-19",
-   "note": "Macau listed among the brand's overseas markets.",
-   "sources": [
-    "R&B Tea overseas-market reporting (whatnow.com)"
-   ]
-  },
-  {
-   "chain": "rbtea",
    "market": "MY",
    "status": "present",
    "locations": null,
@@ -12653,16 +12711,18 @@
    "chain": "tanghuokungfu",
    "market": "KR",
    "status": "present",
-   "locations": null,
-   "locations_as_of": null,
-   "first_opened": "2012",
+   "locations": 589,
+   "locations_as_of": "2026-06",
+   "first_opened": "2013",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-13",
-   "note": "South Korea is Tang Huo Kung Fu’s first and largest overseas market (first store Seoul 2012). Observable reality: Google Maps shows ~18-20 operating 탕화쿽푸 units — Seoul-heavy (Seodaemun, Jung, Dongjak, Eunpyeong, Mapo/공덕/연남/홍대, Yongsan, Yeongdeungpo, Dongdaemun) plus Suwon & Yongin (Gyeonggi), Busan and Gwangju. Franchise branch numbers run to at least ~#28 (용산28호점, 홍대7호점), so there are likely more than Maps surfaces — but the brand’s claimed “500+” Korea stores is UNVERIFIED and looks heavily inflated. Note: 한국탕화쿽푸 (Gangnam) is the Korea HQ office (not a store); 중경마라탕 is a different brand, excluded.",
+   "reviewed": "2026-12-01",
+   "note": "Tang Huo Kung Fu (탕화쿵푸, operator Korea Tanghua Kungfu) runs 589 stores in South Korea, the most of any malatang brand, per Herald Business (24 Jun 2026, read 1 Dec 2026); Aju and Herald both give 560 as of March 2026, and Segye (Aug 2025) gives year-end counts of 327 (2022), 423 (2023) and 494 (2024). The brand's '500+' claim is therefore sound, and the earlier register doubt should be dropped. These three press sources date the Korean entry to 2013, not 2012.",
    "sources": [
-    "https://www.google.com/maps (탕화쿽푸 마라탕 — ~18-20 Korea units; branch numbers to ~#28)",
-    "https://baike.baidu.com/item/汤火功夫 (brand ‘500+’ claim)"
+    "https://biz.heraldcorp.com/article/10786337",
+    "https://v.daum.net/v/20260429172717812",
+    "https://v.daum.net/v/20260503085815883",
+    "https://www.segye.com/newsView/20250801514150"
    ]
   },
   {
@@ -13060,14 +13120,16 @@
    "chain": "dji",
    "market": "KR",
    "status": "present",
-   "locations": null,
-   "locations_as_of": null,
+   "locations": 24,
+   "locations_as_of": "2026-12",
    "first_opened": "2016-03",
    "precision": "month",
-   "confidence": "low",
-   "reviewed": "2026-11-14",
-   "note": "DJI Korea flagship, Hongdae, Seoul (opened Mar 2016). 2016-era sourcing; current status not re-confirmed.",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "DJI's own retail-store finder for South Korea (read 1 Dec 2026) lists 26 entries; 24 are counted: DJI Authorized Experience Stores and DJI Authorised Stores, 23 of them inside department stores and malls (Shinsegae, Lotte, Hyundai, Galleria, Starfield) in Seoul, Gyeonggi, Incheon, Busan, Daegu, Daejeon, Gwangju, Ulsan and Cheonan, plus a street store in Gangnam Sinsa. Left out: one entry DJI itself labels 'DJI Popup Store' (The Hyundai Seoul) and one Hasselblad Authorized Concept Store (Sinsa). The 2016 Hongdae flagship is no longer on DJI's list. DJI's separate authorized-dealer list has 10 dealer-named sellers (Himart, Coupang, camera and RC shops), none counted.",
    "sources": [
+    "https://www.dji.com/kr/where-to-buy/retail-stores",
+    "https://www.dji.com/kr/where-to-buy/online-retails",
     "https://www.dji.com/newsroom/news/dji-expands-into-korea-market-with-launch-of-flagship-store-in-hongdae"
    ]
   },
@@ -13600,14 +13662,16 @@
    "chain": "toptoy",
    "market": "JP",
    "status": "present",
-   "locations": null,
-   "locations_as_of": "2026-04",
-   "first_opened": "2025-08",
-   "precision": "month",
+   "locations": 23,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-08-30",
+   "precision": "day",
    "confidence": "high",
-   "reviewed": "2026-11-14",
-   "note": "First Japan store: TOPTOY Sunshine City Tokyo, Ikebukuro (ALPA 2F), grand opening 30 Aug 2025.",
+   "reviewed": "2026-12-01",
+   "note": "The Japan operator's own store list (TOP TOY K.K., toptoy-japan.com, read 1 Dec 2026) names 23 stores: seven in Tokyo (Ikebukuro Sunshine City, Shinjuku Marui Annex, Shibuya Modi, Laforet Harajuku, Kitasenju Marui, Machida Modi, LaLaport Tachikawa Tachihi), five AEON Malls (Makuhari Shintoshin, Takasaki, Nagoya Dome-mae, Okazaki, Okayama), LaLaport Nagoya Minato AQULS, Kanazawa Forus, six in Osaka (Daimaru Umeda, Namba Marui, Abeno Q's Mall, Tennoji Mio, Shinsaibashi PARCO, HEP FIVE), Kobe Marui, Hiroshima PARCO and Fukuoka PARCO. Two entries labeled POP UP STORE (Nagoya PARCO and LaLaport EXPOCITY) are left out. The first store, Sunshine City, had its grand opening on 30 Aug 2025 after a pre-opening on 27 Aug.",
    "sources": [
+    "https://toptoy-japan.com/company/",
+    "https://gotoptoy.com/ja/pages/toptoy-japan-store-locations",
     "https://gotoptoy.com/blogs/news/toptoy-to-open-first-retail-store-in-japan-at-sunshine-city-tokyo"
    ]
   },
@@ -14387,21 +14451,6 @@
    ]
   },
   {
-   "chain": "xishi",
-   "market": "KR",
-   "status": "present",
-   "locations": null,
-   "first_opened": null,
-   "precision": null,
-   "confidence": "low",
-   "reviewed": "2026-11-23",
-   "note": "South Korea named as an existing overseas market in brand/press coverage; no Korean store count, address, or firm opening date published.",
-   "sources": [
-    "https://nomsmagazine.com/chinese-dessert-chain-opens-burnaby-xishi/",
-    "https://baike.baidu.com/en/item/XISHI/71075"
-   ]
-  },
-  {
    "chain": "baospastry",
    "market": "MY",
    "status": "announced",
@@ -14532,15 +14581,19 @@
   {
    "chain": "taning",
    "market": "HK",
-   "status": "present",
+   "status": "exited",
    "locations": null,
-   "first_opened": "2024",
-   "precision": "year",
+   "first_opened": "2024-07",
+   "precision": "month",
    "confidence": "low",
-   "reviewed": "2026-11-25",
-   "note": "Tai Po store. Per the brand's own global-stores page; not independently verified, no store count recorded.",
+   "reviewed": "2026-12-01",
+   "note": "TANING's one Hong Kong shop, 撻檸手打檸檬茶 at Shop 134, G/F, Zone B, Tai Po Mega Mall, opened in July 2024 (the mall announced it; the brand's own global page says 'Tai Po, 2024'). On 1 Dec 2026 OpenRice marks the shop closed (已結業) and the mall's own dining and shopping directories no longer list it; the closing date was not found. No other Hong Kong shop was found.",
    "sources": [
-    "https://www.taning.net/global.html"
+    "https://www.taning.net/global.html",
+    "https://jp.openrice.com/zh/hongkong/r-%E6%92%BB%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E5%A4%A7%E5%9F%94-%E6%B8%AF%E5%BC%8F-%E6%9E%9C%E6%B1%81-r876369/menus",
+    "https://taipomegamall.shkp.com/dining/",
+    "https://taipomegamall.shkp.com/shopping/",
+    "https://www.jetsotoday.com/taipomegamall-taning-20240714/"
    ]
   },
   {
@@ -14604,16 +14657,19 @@
    "chain": "fengxiaozhang",
    "market": "TW",
    "status": "present",
-   "locations": null,
+   "locations": 1,
    "first_opened": "2026-01-03",
    "precision": "day",
    "confidence": "medium",
-   "reviewed": "2026-11-28",
-   "note": "Taipei East District, 157-1 Yanji St, Da'an. Brought in by a local agent (捷鵬控股, founders 劉至軒 and 洪敬博); trial operation from 19 Dec 2025, official opening 3 Jan 2026 as announced in Dec 2025 press. Further stores planned if the first succeeds. No current store count recorded.",
+   "reviewed": "2026-12-01",
+   "note": "Still one documented restaurant: 馮校長老火鍋 at 157-1 Yanji St, Da'an, Taipei, which opened officially on 3 Jan 2026 (BEAUTY321, 22 Dec 2025, read 1 Dec 2026; Flavor News opening report of 3 Jan 2026 seen as search-result text). No second store and no closure report was found; in Taiwan the name is written in traditional characters (馮校長老火鍋), which is the name to search.",
    "sources": [
-    "https://www.ctee.com.tw/news/20251219700453-430901",
-    "https://www.chinatimes.com/cn/newspapers/20251227000345-260209"
-   ]
+    "https://www.beauty321.com/post/70742",
+    "https://www.flavornews.com.tw/review/1983",
+    "https://www.ctee.com.tw/news/20251219700453-430901"
+   ],
+   "locations_as_of": "2026-01",
+   "locations_floor": true
   },
   {
    "chain": "bingxue",
@@ -17350,6 +17406,1099 @@
    "sources": [
     "https://www.dji.com/where-to-buy/retail-stores",
     "https://www.djistoremexico.com/dji-store-los-cabos/"
+   ]
+  },
+  {
+   "chain": "darryring",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One store, Shop 2117, Level 2, ELEMENTS, West Kowloon, on the brand's own store page (read 2 Dec 2026) and in the mall's directory. Owner-checked 2 Dec 2026: the storefront sign reads DARRY RING. The brand's Hong Kong page says its earlier Tsim Sha Tsui store moved here, so this is not a second store.",
+   "sources": [
+    "https://us.darryring.com/about/find-store",
+    "https://www.elementshk.com/eng/elements/shopInfo/darry-ring",
+    "https://hk.darryring.com/"
+   ]
+  },
+  {
+   "chain": "darryring",
+   "market": "FR",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2018",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-12-02",
+   "note": "One boutique, Carrousel du Louvre, 99 Rue de Rivoli, Paris, on the brand's own store page (read 2 Dec 2026). The brand's French site says it opened in 2018.",
+   "sources": [
+    "https://us.darryring.com/about/find-store",
+    "https://fr.darryring.com/blogs/news-and-missions/darry-ring-boutique-in-paris"
+   ]
+  },
+  {
+   "chain": "darryring",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "One boutique, Capitol Singapore, 15 Stamford Road (#01-69/70/71), on the brand's own store page (read 2 Dec 2026). An undated help page on the same site still says a Singapore store was being planned; the store page is taken as the later of the two.",
+   "sources": [
+    "https://us.darryring.com/about/find-store"
+   ]
+  },
+  {
+   "chain": "shanchenglameizi",
+   "market": "JP",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-02",
+   "note": "One restaurant, UENO3153 3F, Taito, Tokyo. Its own page (read 1 Dec 2026) calls it the brand's first in Japan and says the hotpot is popular in China and the US. Owner-checked 2 Dec 2026 as trading. Opening date not found.",
+   "sources": [
+    "https://shancheng-lameizi.foodre.jp/"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "HK",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least three DeRUCCI-named stores, each confirmed in the mall's own tenant directory on 1 Dec 2026: Shop M2-414, Kai Tak Mall 2 (Kai Tak Sports Park); Shop 1B, L5, MegaBox, Kowloon Bay; and Shop 545, Tsuen Wan Plaza. A possible fourth store at HomeSquare, Sha Tin could not be checked because the mall site blocked access, so the figure is a floor. An undated DeRUCCI page on price.com.hk lists seven addresses (including Happy Valley, The ONE and YOHO Mall) and was not used for the count because it looks stale.",
+   "sources": [
+    "https://www.kaitaksportspark.com.hk/tc/shop/108",
+    "https://www.megabox.com.hk/shop_detail.php?mid=4&smc=S&scid=2&sid=191&lang=tchi",
+    "https://www.tsuenwanplaza.com.hk/tc/shops/%e6%85%95%e6%80%9d-derucci/",
+    "https://shop.price.com.hk/derucci/contact_us"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-12-20",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "One brand store: the Dreame Hong Kong flagship at Shop B143, Mira Place, 132 Nathan Road, Tsim Sha Tsui, opened 20 Dec 2025 and described by unwire.hk as the brand's first Hong Kong flagship. Dreame's Hong Kong site, read 1 Dec 2026, shows this as its only own-name store; Fortress and other offline resellers listed there are dealer-named and not counted.",
+   "sources": [
+    "https://www.dreametech.com.hk/pages/dreame-%E9%A6%99%E6%B8%AF%E6%97%97%E8%89%A6%E5%BA%97",
+    "https://unwire.hk/2025/12/30/dreame-hk-flagship-store-tsim-sha-tsui-mira-place/life-tech/"
+   ]
+  },
+  {
+   "chain": "epyaying",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2023-07",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "One boutique: Shop 2216, Level 2, Gateway Arcade, Harbour City, Tsim Sha Tsui, listed as EP YAYING in the mall's tenant directory on 1 Dec 2026. Press dated 24 Jul 2023 announced it as the brand's first Hong Kong boutique; that date rests on search-result text that was not opened.",
+   "sources": [
+    "https://www.harbourcity.com.hk/en/shop/ep-yaying/",
+    "https://fashion.ifeng.com/c/8RgUmLRTwbp",
+    "https://www.epyaying.com/c6/p6?lang=cn"
+   ]
+  },
+  {
+   "chain": "huangjihuang",
+   "market": "HK",
+   "status": "exited",
+   "locations": null,
+   "first_opened": "2017",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Simmer Huang (黃記煌三汁燜鍋) ran one restaurant at 1/F, Golden Glory Mansion, 16 Carnarvon Road, Tsim Sha Tsui: a Hong Kong lifestyle site wrote on 5 Nov 2017 that the 600-branch China chain had 'recently' moved into Tsim Sha Tsui. OpenRice (read 1 Dec 2026) marks it closed (已結業); the closing date is not given, though the 2017 article was already flagged closed when last edited on 9 Oct 2020. No current Hong Kong outlet was found.",
+   "sources": [
+    "https://www.getreadyhk.com/lifestyle/restaurants/item/1203-simmer-huang-chinese-food-tsim-sha-tsui",
+    "https://jp.openrice.com/zh/hongkong/r-%E9%BB%83%E8%A8%98%E7%85%8C%E4%B8%89%E6%B1%81%E7%87%9C%E9%8D%8B-%E5%B0%96%E6%B2%99%E5%92%80-%E4%BA%AC%E8%8F%9C-%E5%AE%98%E5%BA%9C%E8%8F%9C-%E9%9B%9E%E7%85%B2-r536872/menus"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "HK",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": "2022-12",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Two HUAWEI Experience Stores on Huawei's Hong Kong site, read 1 Dec 2026: Shop 607, L6, New Town Plaza Phase 1, Sha Tin (billed by Huawei as its first Hong Kong experience store, December 2022) and Shop G92, Telford Plaza 1, Kowloon Bay. The Mong Kok customer service centre and the Tsim Sha Tsui corporate office are not stores; dealer-named resellers are not counted.",
+   "sources": [
+    "https://consumer.huawei.com/hk/experienceshop/",
+    "https://www.telford-plaza.com/tch/shops/huawei",
+    "https://www.newtownplaza.com.hk/zh-hant/%E8%B3%BC%E7%89%A9/huawei/"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "HK",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-06",
+   "first_opened": "2025-10-25",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Three brand stores per dated Hong Kong press: the flagship at Shop G4, Park Lane Shopper's Boulevard, Nathan Road, Tsim Sha Tsui (opened 25 Oct 2025, the brand's first Hong Kong store); Shop 32-1, G/F, JP Plaza, 22-36 Paterson Street, Causeway Bay (opened 25 Dec 2025); and B1, Langham Place, Mong Kok (opened 13 Jun 2026). Insta360's own store list was not found, so the count is from press and was last supported in June 2026.",
+   "sources": [
+    "https://www.dotdotnews.com/a/202510/25/AP68fc9b84e4b0b4fa5c12e06b.html",
+    "https://www.pcmarket.com.hk/insta360-cwb-flagship-store-grand-opening/",
+    "https://ezone.hk/article/20099724/",
+    "https://www.dcfever.com/news/readnews.php?id=40296"
+   ]
+  },
+  {
+   "chain": "jnby",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least one store: JNBY+ at Shop 217, 2/F, K11 MUSEA, Tsim Sha Tsui, in the mall's own directory on 1 Dec 2026. A possible second store, JIANGNANBUYI+ at Shops 104A and 105, 1/F, K11 Art Mall, appears on OpenRice in search-result text only and could not be confirmed in the K11 Art Mall directory, so it is left out and the figure is a floor. The JNBY Design Limited entry at Lippo Sun Plaza is an office.",
+   "sources": [
+    "https://www.k11musea.com/zh-hk/shop/jnby/",
+    "https://www.openrice.com/zh/hongkong/r-jiangnanbuyi-%E5%B0%96%E6%B2%99%E5%92%80-r951234"
+   ]
+  },
+  {
+   "chain": "laofengxiang",
+   "market": "HK",
+   "status": "present",
+   "locations": 12,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2015-05",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least 12 Lao Feng Xiang Jewellery (老鳳祥銀樓) shops, from the retailer's entry in the Hong Kong Intellectual Property Department's No Fakes Pledge member list, read 1 Dec 2026 (undated): Causeway Bay 2, Mong Kok 3, Tsim Sha Tsui 1, Yuen Long 2, and 1 each in Tuen Mun, Tseung Kwan O, Ma On Shan and Tsuen Wan. These are the Shanghai company's own Hong Kong arm: hk01 reported the group set up a Hong Kong subsidiary in 2012 and opened its first shop in Tsim Sha Tsui in May 2015, and the 2025 annual report records a sixth Mong Kok branch opening in June 2025 and 18 overseas shops in total, not split by market. A possible further Tsim Sha Tsui shop is not on the government list, so 12 is a floor.",
+   "sources": [
+    "https://www.nofakes.gov.hk/tc/result/details/index.php?s=670",
+    "https://www.hk01.com/財經快訊/139/9個月開3舖-百年名店老鳳祥攻港記",
+    "https://static.cninfo.com.cn/finalpage/2026-04-24/1225164758.PDF",
+    "https://www.facebook.com/laofengxianghk/"
+   ]
+  },
+  {
+   "chain": "littlesheep",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Centaline's leasing release and HK01 (both 22 Jan 2025, read 1 Dec 2026) say the Little Sheep group took a shop at Florient Rise, Cheung Sha Wan, as its second Hong Kong branch and first conveyor-belt hotpot shop, after a Mong Kok flagship. OpenRice shows the Cheung Sha Wan shop open. The Mong Kok address (573 Nathan Road) is signed 小羊村 / Little Sheep Village (owner-checked 2 Dec 2026), so it is not counted.",
+   "sources": [
+    "https://oir.centanet.com/news/press-release/%E9%95%B7%E6%B2%99%E7%81%A3%E7%9D%BF%E5%B3%B0%E5%95%86%E5%A0%B4%E6%88%90%E9%A4%90%E9%A3%B2%E7%B6%B2%E7%B4%85%E6%9C%9D%E8%81%96%E5%9C%B0%E5%B0%8F%E8%82%A5%E7%BE%8A%E9%9B%86%E5%9C%98%E9%A6%96%E9%96%93%E8%BF%B4%E8%BD%89%E7%81%AB%E9%8D%8B%E5%BA%97%E9%80%B2%E9%A7%90%E9%95%B7%E6%B2%99%E7%81%A3%E7%9D%BF%E5%B3%B0%E5%9C%B0%E8%88%96%E6%9C%88%E7%A7%9F%E7%B4%8410%E8%90%AC%E5%85%83/7346/",
+    "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/1096607/%E5%85%A7%E5%9C%B0%E7%81%AB%E9%8D%8B%E5%B0%8F%E8%82%A5%E7%BE%8A%E6%93%B4%E5%85%85-%E6%9C%88%E7%A7%9F10%E8%90%AC%E9%80%B2%E9%A7%90%E9%95%B7%E6%B2%99%E7%81%A3%E7%9D%BF%E5%B3%B0%E5%95%86%E5%A0%B4%E5%9C%B0%E8%88%96",
+    "https://jp.openrice.com/zh/hongkong/r-%E5%B0%8F%E8%82%A5%E7%BE%8A-%E8%BF%B4%E8%BD%89%E7%81%AB%E9%8D%8B-%E9%95%B7%E6%B2%99%E7%81%A3-%E8%92%99%E5%8F%A4%E8%8F%9C-%E7%81%AB%E9%8D%8B-r900518/menus"
+   ]
+  },
+  {
+   "chain": "mengziyuan",
+   "market": "HK",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2025-10",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Hong Kong Commercial Daily (11 Nov 2025, read 1 Dec 2026) reports that the Dongguan chain entered Hong Kong in Oct 2025 with a first shop on Portland Street, Yau Ma Tei. OpenRice, read the same day, lists three open shops under the name 蒙自源雞湯米線 (Yau Ma Tei, Jordan, Wong Tai Sin); two other possible shops were not confirmed, so three is a floor.",
+   "sources": [
+    "https://www.hkcd.com.hk/hkcdweb/content_p/2025/11/11/content_192570.html"
+   ]
+  },
+  {
+   "chain": "moco",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least one store: MO&Co. at Shop 2402, Level 2, Gateway Arcade, Harbour City, Tsim Sha Tsui, in the mall's own shop directory on 1 Dec 2026. Other Hong Kong malls were not checked and no brand store list was found, so the figure is a floor.",
+   "sources": [
+    "https://www.harbourcity.com.hk/en/shop/?search=MO%26Co"
+   ]
+  },
+  {
+   "chain": "mstand",
+   "market": "HK",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Announced, not yet open: The ANGLE mall in Kwun Tong lists M Stand at Shop G-02 marked 'coming soon' in its own dining directory, read 1 Dec 2026. World Coffee Portal (8 Oct 2026) reported an upcoming Hong Kong debut for the Shanghai coffee chain. No opening date found.",
+   "sources": [
+    "https://www.theangle.com.hk/tc/dines",
+    "https://www.worldcoffeeportal.com/news/chinas-m-stand-enters-second-international-market/"
+   ]
+  },
+  {
+   "chain": "shuyi",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2024",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "One open Hong Kong shop on OpenRice, read 1 Dec 2026: Shop MKK 3, Mong Kok East MTR station. Sing Tao (8 Apr 2024) and Winshang reported this as the Sichuan chain's first Hong Kong store, opened around the start of April 2024 (search-result text; the article page could not be opened). A possible shop in Fo Tan has no OpenRice entry and is not counted.",
+   "sources": [
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E6%9B%B8%E4%BA%A6%E7%87%92%E4%BB%99%E8%8D%89",
+    "https://www.stheadline.com/food/3333210/內地平價茶飲書亦燒仙草攻港招牌奶茶賣13成蜜雪冰城勁敵-同區開舖人氣反而差一截",
+    "https://m.winshang.com/news720846.html"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "HK",
+   "status": "present",
+   "locations": 105,
+   "locations_as_of": "2026-12",
+   "first_opened": "1993",
+   "precision": "year",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "105 Beijing Tong Ren Tang stores in Hong Kong on the store-network page of Beijing Tong Ren Tang Chinese Medicine (HKEX 3613), read 1 Dec 2026: 14 on Hong Kong Island, 42 in Kowloon and 49 in the New Territories. The list covers both the listed company's own stores and those the page marks as held directly by the parent group; clinics and offices are not on it. The group's history page says its first Hong Kong store opened in 1993; the listed company's own first store was Tuen Mun on 1 Aug 2009. The 2026 interim report gives no store count.",
+   "sources": [
+    "https://cm.tongrentang.com/menu_302.html",
+    "https://www.tongrentang.com/menu58/newsDetail/429.html",
+    "https://cm.tongrentang.com/linksList/283/1.html",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801870.pdf"
+   ]
+  },
+  {
+   "chain": "toys52",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-06",
+   "first_opened": "2026-05",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "One brand store: Shop 7E101A, Level 7, Departures East Hall (restricted area), Terminal 1, Hong Kong International Airport, announced as officially open in a company release dated 2 Jun 2026. A China-based tech site dated 29 May 2026 reported first-day crowds, which puts the opening in late May; that article was seen in search results and not opened. A 52TOYS pop-up at Hysan Place reported in October 2026 is not counted.",
+   "sources": [
+    "https://www.jcnnewswire.com/pressrelease/107477/2/52TOYS-Secures-Strategic-Position-in-Hong-Kong-Macau-Core-Hub-with-Grand-Opening-of-Hong-Kong-Intern",
+    "https://m.tech.china.com/hea/articles/20260529/202605291881430.html"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "HK",
+   "status": "present",
+   "locations": 9,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2024-06",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "At least nine VIVAIA stores, each found in the mall's own tenant directory on 1 Dec 2026: Langham Place (B1 03), Harbour City (Gateway Arcade 2115), Times Square (B213A), K11 Art Mall (B222), Hysan Place (324-325), New Town Plaza (535), The Wai (235), Telford Plaza (G78A) and Citygate Outlets (311). Possible stores at YOHO Mall and the two SOGO department stores could not be confirmed from the malls' sites, and VIVAIA's own Hong Kong store page would not load, so nine is a floor. First permanent store: Langham Place, June 2024, per Hong Kong press; the Harbour City flagship followed in June 2025.",
+   "sources": [
+    "https://www.langhamplace.com.hk/dining/540",
+    "https://www.harbourcity.com.hk/en/shop/vivaia/",
+    "https://timessquare.com.hk/?p=53699",
+    "https://hk.k11.com/shop/vivaia-2/",
+    "https://www.leegardens.com.hk/leegardensarea/shopping.aspx?lang=en-US&mall=HP",
+    "https://www.newtownplaza.com.hk/shopping/vivaia/",
+    "https://www.thewaimall.com/tch/shops/vivaia",
+    "https://www.telford-plaza.com/tch/shops/vivaia",
+    "https://www.citygateoutlets.com.hk/zh-hk/brands/vivaia-200591/",
+    "https://acirclemagazine.com/2024/07/03/vivaia/"
+   ]
+  },
+  {
+   "chain": "xiaolongkan",
+   "market": "HK",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "One Hong Kong restaurant: Lee Theatre Plaza's own directory (Lee Gardens site, read 1 Dec 2026) lists 小龍坎火鍋 at 17A, filed under the brand's English name Shoo Long Kan, and OpenRice shows it open at the same address. An OpenRice review describes it as the Chengdu brand's first Hong Kong store (search-result text). Opening date not found.",
+   "sources": [
+    "https://www.leegardens.com.hk/dining/LTP/8437/Shoo%20Long%20Kan?lang=zh-HK",
+    "https://www.leegardens.com.hk/dining.aspx?lang=zh-HK",
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E5%B0%8F%E9%BE%8D%E5%9D%8E"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "HK",
+   "status": "present",
+   "locations": 42,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "42 Mi Home (小米之家) stores on Xiaomi's Hong Kong store locator, read 1 Dec 2026: 3 direct stores (Yee Wo Street in Causeway Bay, Chong Hing Square in Mong Kok, YOHO Mall II in Yuen Long) and 39 authorized stores. All 42 carry the 小米之家 name in the locator, so all are counted; service centers, a TV dealer and other resellers are left out. A Mi Home was trading upstairs at Hollywood Plaza, Mong Kok by December 2015, and the first street-level store opened at Chong Hing Square on 4 May 2018; the date of the very first store was not found.",
+   "sources": [
+    "https://www.mi.com/hk/store/xiaomi-store/",
+    "https://unwire.hk/2018/05/04/mongkok-xiaomi-shop-open/shop_guide/",
+    "https://smhn.info/201512-xiaomi-home-hk"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "HK",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "The brand's own global-stores page (zlmlt.com, read 1 Dec 2026) lists one Hong Kong store, at Shops 1-3, G/F, 26 East Point Rd, Causeway Bay. OpenRice on the same day shows that store and a second open one at 68 Connaught Rd Central (華懋廣場2期, 1/F, Shops 1-2), both named 張亮麻辣燙; two are counted, the second on OpenRice alone. Opening dates not found.",
+   "sources": [
+    "https://www.zlmlt.com/global_stores.html",
+    "https://www.openrice.com/zh/hongkong/restaurants?what=%E5%BC%B5%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%87%99"
+   ]
+  },
+  {
+   "chain": "zhengxin",
+   "market": "HK",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-08",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Zhengxin Chicken Steak opened its first Hong Kong shop in early August 2025 at Shop 2, Empire Prestige Causeway Bay arcade, 278-288 King's Road, North Point: Sing Tao Headline (7 Aug 2025, read 1 Dec 2026) describes it as the China chain with more than 20,000 shops. The Hong Kong operator's Instagram account (@zxchickensteakhk) lists two shops as of 24 Nov 2026, North Point and Shop A107B, Shek Lei Shopping Centre, Kwai Chung; both are counted.",
+   "sources": [
+    "https://www.stheadline.com/food/3488236/%E5%85%A7%E5%9C%B0%E9%80%A3%E9%8E%96%E7%82%B8%E9%9B%9E%E5%BA%97%E6%AD%A3%E6%96%B0%E9%9B%9E%E6%8E%92%E6%94%BB%E6%B8%AF%E4%B8%BB%E6%89%93%E5%B9%B3%E5%83%B9%E9%9B%9E%E6%8E%9215%E6%BC%A2%E5%A0%A1-%E5%85%A8%E7%90%83%E9%80%BE2%E8%90%AC%E5%88%86%E5%BA%97-%E6%88%96%E6%88%90KFCJollibee%E6%9C%80%E5%A4%A7%E5%B0%8D%E6%89%8B",
+    "https://hk.news.yahoo.com/%E5%8C%97%E8%A7%92%E7%BE%8E%E9%A3%9F-%E9%80%A3%E9%8E%96%E7%82%B8%E9%9B%9E-%E6%AD%A3%E6%96%B0%E9%9B%9E%E6%8E%92-%E9%A6%99%E6%B8%AF-%E5%85%A8%E7%90%83--%E6%96%B0%E5%BC%B5%E5%84%AA%E6%83%A0-225504056.html",
+    "https://www.instagram.com/zxchickensteakhk"
+   ]
+  },
+  {
+   "chain": "chabaidao",
+   "market": "MO",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2025-05",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Grand Lisboa Palace's own shop directory, read 1 Dec 2026, lists ChaPanda at Shop T205, Level 2, describing the Chengdu brand founded in 2008. A Sina Finance report of 13 May 2025 says the first Macau store had just opened on Rua do Cunha in Taipa; that first store was not re-verified today, so the count is a floor of one.",
+   "sources": [
+    "https://www.grandlisboapalace.com/en/shops/chapanda",
+    "https://www.itiger.com/news/2535710531"
+   ]
+  },
+  {
+   "chain": "heytea",
+   "market": "MO",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2020-12",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Three mall and resort directories read 1 Dec 2026 each list a HEYTEA: The Venetian Macao (Shop 809, Level 3), Galaxy Macau (G025, Promenade East) and NOVA Mall in Taipa (G/F, G24). Winshang reported on 8 Jan 2024 that HEYTEA entered Macau in December 2020 and that a fourth shop at 16 Travessa dos Anjos was in preparation; that peninsula shop could not be confirmed from a citable source, so three is a floor.",
+   "sources": [
+    "https://www.venetianmacao.com/restaurants/heytea.html",
+    "https://www.galaxymacau.com/dining/restaurants/heytea/",
+    "https://www.nova.mo/www/nova/dinings?locale=zh-TW",
+    "https://m.winshang.com/news720363.html"
+   ]
+  },
+  {
+   "chain": "moco",
+   "market": "MO",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two directories read 1 Dec 2026 list MO&Co.: Grand Lisboa Palace (Shop C015, Level 1) and the New Yaohan department store on Avenida Doutor Mario Soares (1/F, Ladies' Fashion). The brand's own store list was not checked, so two is a floor; no opening date was found.",
+   "sources": [
+    "https://www.grandlisboapalace.com/en/shops/moco",
+    "https://www.newyaohan.com/store-information/1"
+   ]
+  },
+  {
+   "chain": "nayuki",
+   "market": "MO",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Studio City Macau's dining directory, read 1 Dec 2026, lists NaiXue at Shop 1195, Level 1. Winshang reported on 8 Jan 2024 that the first Macau store was then under hoarding at Studio City with no opening date set, so the opening falls in or after 2024 but no dated source was found.",
+   "sources": [
+    "https://www.studiocity-macau.com/en/dining/naixue",
+    "https://m.winshang.com/news720363.html"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "MO",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "OPPEIN's own showroom finder, read 1 Dec 2026, lists two 'OPPEIN Macao Showroom' entries: one at Sun Star Plaza, 75-113 Avenida do Hipodromo, and one at 42-A Rua de Francisco Xavier Pereira. Both are showrooms rather than conventional shops; no opening date is given.",
+   "sources": [
+    "https://www.oppeinhome.com/find-our-showroom"
+   ]
+  },
+  {
+   "chain": "taier",
+   "market": "MO",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Three resort and mall directories read 1 Dec 2026 each list a Tai Er: The Venetian Macao (Shop 729, Level 3), The Londoner Macao (Shop 1048B, Level 1) and NOVA Mall in Taipa (G/F, G36-G38). A fourth outlet at the Treasure Island Resorts World mall could not be confirmed from a citable source, so three is a floor; no opening date was found.",
+   "sources": [
+    "https://www.venetianmacao.com/restaurants/tai-er.html",
+    "https://www.londonermacao.com/macau-restaurants/tai-er.html",
+    "https://www.nova.mo/www/nova/dinings?locale=zh-TW"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "MO",
+   "status": "present",
+   "locations": 6,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "The store-network page of Beijing Tong Ren Tang Chinese Medicine (HKEX 3613), read 1 Dec 2026, lists six Macau stores: Avenida de Almeida Ribeiro, Red Market (Avenida do Almirante Lacerda), Rua de S. Paulo, Taipa (Avenida Dr. Sun Yat Sen), Rua de Xangai and Rua de Xiamen. Company offices are not counted; no opening date is given.",
+   "sources": [
+    "https://cm.tongrentang.com/menu_303.html"
+   ]
+  },
+  {
+   "chain": "toptoy",
+   "market": "MO",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Sands resort directories read 1 Dec 2026 list TOPTOY at Shop 2221, Level 2 of The Londoner Macao, and a combined 'MINISO LAND & TOP TOY' at Shop 878, Level 3 of The Venetian Macao. The Venetian's earlier stand-alone TOP TOY page (Shop 880/882) now returns an error, so the Venetian outlet is counted as the co-branded shop; no opening date was found.",
+   "sources": [
+    "https://www.londonermacao.com/shopping/directory/lifestyle-children-gift-specialty-store/top-toy.html",
+    "https://www.venetianmacao.com/shopping/shoppes/lifestyle-children-gift-specialty-store/miniso-land.html"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "MO",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "The New Yaohan department store's own shop list, read 1 Dec 2026, names VIVAIA on 4/F under Fashion Accessories at its main store on Avenida Doutor Mario Soares. It is a brand-named counter inside the department store; no opening date was found.",
+   "sources": [
+    "https://www.newyaohan.com/store-information/1"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "MO",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two stores: NOVA Mall, Taipa (G09-G10), which the mall lists as Mi Store Macau, and the Mei Lin (美蓮) store run by the distributor iOne, where an owner-checked photo (seen 2 Dec 2026, about a year old) shows Xiaomi's Mi logo at the entrance. A third iOne store on Avenida Marginal do Patane was not seen, so two is a floor.",
+   "sources": [
+    "https://www.nova.mo/www/nova/shop/nmgmsmg-g-g09-g10?locale=en",
+    "https://www.mimacau.com/pages/%E5%BA%97%E9%8B%AA%E5%9C%B0%E5%9D%80"
+   ]
+  },
+  {
+   "chain": "coucou",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2024-06",
+   "locations_floor": true,
+   "first_opened": "2024-06-25",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Coucou (湊湊火鍋•茶憩) opened its first Taiwan restaurant on 25 Jun 2024 at Far Eastern Garden City in the Taipei Dome, run by the Xiabu Xiabu group, per NOWnews (27 Jun 2024, read 1 Dec 2026). The chairman then spoke of a second northern store by year-end and a 15-store target, but no later opening was found, so one named restaurant is given as a floor.",
+   "sources": [
+    "https://www.nownews.com/news/6458488",
+    "https://n.yam.com/Article/20240625160071"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "DeRUCCI trades in Taiwan through 台灣慕思開發股份有限公司 (DeRucci Corporation Taiwan Co., Ltd.), whose site deruccibedding.com (read 1 Dec 2026) presents the Wugong flagship store at 103 Wugong Rd, Wugu, New Taipei. One named flagship is counted as a floor; a second address in Neihu on the same site was not confirmed as a store, and Taiwan was not checked against DeRUCCI's global store list.",
+   "sources": [
+    "https://www.deruccibedding.com/",
+    "https://www.deruccibedding.com/news/details.php?id=27640&group_id=2546",
+    "https://www.findcompany.com.tw/台灣慕思開發股份有限公司"
+   ]
+  },
+  {
+   "chain": "dji",
+   "market": "TW",
+   "status": "present",
+   "locations": 9,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "DJI's own retail-store finder for Taiwan (read 1 Dec 2026) lists 10 authorized retail stores. Nine are named DJI大疆授權體驗店 and sit in malls and department stores (Taipei Syntrend and Zhongxiao SOGO, Banqiao Mega City, Taoyuan TaiMall, Hsinchu Big City, Taichung Hanshin Intercontinental, Tainan Xiaoximen and T.S. Mall, Kaohsiung Dream Mall) and are counted; the tenth, SIS 薪創數位 新竹NOVA, trades under the dealer's name and is left out.",
+   "sources": [
+    "https://www.dji.com/tw/where-to-buy/retail-stores?country=TW"
+   ]
+  },
+  {
+   "chain": "huawei",
+   "market": "TW",
+   "status": "exited",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Huawei brand stores have left Taiwan: T客邦 (23 Aug 2023, read 1 Dec 2026) reports 14 brand and specialty stores at the peak, the Taipei Syntrend store closing in June 2023 and the last one, Kaohsiung Dream Mall, closing on 21 Aug 2023. Products are still sold through electronics chains such as Tsann Kuen and Sunfar, which do not count.",
+   "sources": [
+    "https://www.techbang.com/posts/109027-huawei",
+    "https://tw.news.yahoo.com/華為品牌店成歷史-14間店-全關閉退出台灣-010008791.html"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "TW",
+   "status": "present",
+   "locations": 8,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Taiwan distributor Esentra (先創國際) lists six Insta360 brand authorized stores on its own page (read 1 Dec 2026): Taipei Syntrend, Xindian Yulon City (eslite), Taoyuan Metro Walk, Hsinchu Big City, Taichung Top City and Tainan T.S. Mall. Insta360's own retail-store list for Taiwan (read 1 Dec 2026) adds two more Insta360-named stores in Kaohsiung (NOVA Fengshan and Hanshin Arena), giving a floor of eight; that list is otherwise made up of dealer shops.",
+   "sources": [
+    "https://www.esentra.com.tw/insta360-ars/",
+    "https://www.insta360.com/support/buy-map?id=163"
+   ]
+  },
+  {
+   "chain": "jnby",
+   "market": "TW",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "The Taiwan site jnby.com.tw, run by 臻誠國際有限公司 of Banqiao, New Taipei (read 1 Dec 2026, undated store page), lists three JNBY department-store counters: Zhongxiao SOGO in Taipei, Chungyo in Taichung and Far Eastern in Kaohsiung. Three is a floor because the page may not show every counter or outlet shop; the opening year was not found.",
+   "sources": [
+    "https://www.jnby.com.tw/店鋪資訊",
+    "https://www.jnby.com.tw/"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "TW",
+   "status": "present",
+   "locations": 3,
+   "locations_as_of": "2024-11",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Li-Ning badminton is distributed in Taiwan by general agent 寧聚國際有限公司, whose dealer page (liningtw.com, dated 1 Nov 2024, read 1 Dec 2026) lists 26 outlets. Only the three that trade under the Li-Ning name are counted (李寧羽球專賣店 Songshan in Taipei, Xizhi in New Taipei and Xiangshang in Taichung); these are badminton specialty stores, not full Li-Ning sportswear stores.",
+   "sources": [
+    "https://www.liningtw.com/blogs/news/28180",
+    "https://www.liningtw.com/"
+   ]
+  },
+  {
+   "chain": "moreyogurt",
+   "market": "TW",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-11",
+   "locations_floor": true,
+   "first_opened": "2025-10-10",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "More Yogurt (茉酸奶) has two Kaohsiung shops: E SKY MALL (義享時尚廣場 B2), announced by the mall as a new 茉酸奶 MoreYogurt counter on 1 Oct 2025 and opened 10 Oct 2025, and Ziqiang (222 Ziqiang 3rd Rd, Qianjin), which soft-opened 20 to 22 Oct 2026. These facts come from the mall's and the brand's Taiwan Facebook and Instagram posts as shown in search results on 1 Dec 2026; the posts themselves were not opened.",
+   "sources": [
+    "https://www.facebook.com/p/MoreYogurt台灣-61580981010614/",
+    "https://www.instagram.com/p/DPm6RLzj-pe/",
+    "https://www.instagram.com/p/DejcZeSqcXo/"
+   ]
+  },
+  {
+   "chain": "oppein",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "OPPEIN has one showroom in Taiwan: the OPPEIN 歐派家居 台中展廳 (OPPEIN Casa in Taichung) at 4F, 18-1 Shizheng N 2nd Rd, Xitun, run by 恆境家居, which describes itself as OPPEIN's Taichung general agent (oppein.tw, read 1 Dec 2026). No other Taiwan showroom is named and the opening date is not given.",
+   "sources": [
+    "https://www.oppein.tw/"
+   ]
+  },
+  {
+   "chain": "tongrentang",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Beijing Tong Ren Tang Chinese Medicine's own store list (cm.tongrentang.com, read 1 Dec 2026) shows one Taiwan outlet, the Taipei City store at 3F-9, 25 Minsheng E Rd Sec 1, Zhongshan District, marked as directly held. The Kaohsiung 北京同仁堂 belongs to 北京同仁堂生物科技股份有限公司, a locally funded Taiwan company registered in 2012 with a factory in Mituo, and the 同仁堂 in Nantou and Taichung are unrelated namesakes; none are counted.",
+   "sources": [
+    "https://cm.tongrentang.com/linksList/344/1.html",
+    "https://www.twincn.com/item.aspx?no=53581688",
+    "https://www.104.com.tw/company/1a2x6bn3zl"
+   ]
+  },
+  {
+   "chain": "toptoy",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-08",
+   "locations_floor": true,
+   "first_opened": "2026-07",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "TOP TOY, MINISO's art-toy chain, opened its first Taiwan store in Ximending, Taipei in late July 2026 as a Sooya-themed store, per CTWANT (27 Jul 2026, read 1 Dec 2026), with opening gifts from 23 Jul. TOP TOY's Instagram announced a second Taipei store as coming soon on 14 Aug 2026 (search-result text); its opening was not confirmed, so one store is given as a floor.",
+   "sources": [
+    "https://www.ctwant.com/article/490956/",
+    "https://www.instagram.com/p/DcAnqfeFVaS/",
+    "https://www.instagram.com/reel/Da488vnASTb/"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "TW",
+   "status": "present",
+   "locations": 9,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-04-18",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "VIVAIA's Taiwan site (vivaia.tw store finder, read 1 Dec 2026) states nine stores: Breeze Center, Zhongxiao SOGO, Shin Kong Xinyi A8, Taipei 101 and Taipei Dome in Taipei, Hsinchu Big City, Taichung Hanshin, Tainan Shin Kong Ximen and Kaohsiung Hanshin Arena. The first, at Breeze Center, opened on 18 Apr 2025 (China Daily News, 17 Apr 2025).",
+   "sources": [
+    "https://vivaia.tw/find-stores",
+    "https://www.cdns.com.tw/articles/1202162"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "TW",
+   "status": "present",
+   "locations": 55,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2015-08-07",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Xiaomi Taiwan's own list of Mi Home stores (mi.com/tw, read 1 Dec 2026) names 57 小米之家: 9 without the authorized suffix, taken as directly run, and 48 marked 授權店. Two pairs share a phone number and look like relocations (Fengshan in Kaohsiung, Zhongzheng and eslite in Tainan), so 55 is given as a floor; seven 小米 shop-in-shop counters (店中店) inside Shin Kong Mitsukoshi and Chungyo department stores are listed separately and not counted. The first Mi Home, Taipei Xingtian Temple, opened on 7 Aug 2015 (TechNews via LINE Today, 15 Oct 2018).",
+   "sources": [
+    "https://www.mi.com/tw/support/guidance/wheretobuy/",
+    "https://today.line.me/tw/v3/article/VnBlwJ"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "TW",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2025-07",
+   "locations_floor": true,
+   "first_opened": "2024",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Zhang Liang Malatang has one Taipei shop, 張亮麻辣燙 台北忠孝店 at 9, Alley 19, Lane 216, Zhongxiao E Rd Sec 4, Da'an. BEAUTY321 (19 Jul 2025, read 1 Dec 2026) describes it as a malatang chain that came to Taiwan from China, and the shop's own Facebook says the 6,000-store chain has finally arrived in Taipei (search-result text); its Instagram opening posts date from mid-2024. No brand-side store list naming Taiwan was found. The brand's own worldwide page heads Taiwan with four stores but gives only this address, so one is a floor.",
+   "sources": [
+    "https://www.beauty321.com/post/68620",
+    "https://ifoodie.tw/post/67ab55c6eb74c44225fa3ca8",
+    "https://www.facebook.com/61557603028206/",
+    "https://zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "insta360",
+   "market": "JP",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2026-07-25",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Insta360's own Japan blog (read 1 Dec 2026) announces Insta360 Asakusa Honten, its first permanent brand store in Japan, at 2-35-11 Asakusa, Taito-ku, Tokyo: pre-opening 25 Jul 2026, grand opening 8 Aug 2026. Impress Watch covered the opening. Dealer shelves in electronics retailers are not counted and were not tallied.",
+   "sources": [
+    "https://www.insta360.com/blog-jp/brand-store-asakusa",
+    "https://dc.watch.impress.co.jp/docs/news/2127528.html",
+    "https://prtimes.jp/main/html/rd/p/000000167.000052813.html"
+   ]
+  },
+  {
+   "chain": "tanghuokungfu",
+   "market": "JP",
+   "status": "present",
+   "locations": 10,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Ten Japan stores are named on the Tokyo franchisee's site (read 1 Dec 2026): Takadanobaba, Hatanodai and Shin-Okubo in Tokyo, Shinsaibashi, Nipponbashi and Ario Otori in Osaka, Nagoya Honten, Nagoya Osu, AEON Mall Nagakute and Morela Gifu; the site also mentions Fukuoka and Hiroshima without naming stores, so 10 is a floor. Shin-Okubo opened 30 Oct 2026 (PR TIMES release by operator K-Z LLC); Morela Gifu's shop guide, seen as search-result text only, describes the brand as founded in Heilongjiang in 2008. The first Japan opening date was not found.",
+   "sources": [
+    "https://www.toukakoufu-tokyo.com/blank",
+    "https://www.toukakoufu-tokyo.com/",
+    "https://resemom.jp/release/prtimes/20261118/230328.html"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "JP",
+   "status": "present",
+   "locations": 4,
+   "locations_as_of": "2026-12",
+   "first_opened": "2024-04-17",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "VIVAIA Japan's own store list (vivaia.jp, read 1 Dec 2026) shows four permanent directly operated stores: Harakado (Tokyu Plaza Harajuku), Shinjuku Marui Main Building, Grand Green Osaka and Futako Tamagawa (inside Futako Tamagawa Tsutaya Electrics). Five department-store shoe floors listed as regular stockists (Sendai Mitsukoshi, Isetan Tachikawa, JR Kyoto Isetan, Takamatsu Mitsukoshi, Saga Tamaya) are left out. The first permanent store, Harakado, opened 17 Apr 2024; the date rests on search-result text from the brand's own page and Nikkei Cross Trend, which were not opened.",
+   "sources": [
+    "https://vivaia.jp/pages/vivaia-store",
+    "https://vivaia.jp/pages/harakado-bee-happy"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "JP",
+   "status": "present",
+   "locations": 10,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-03-22",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Xiaomi Japan's own store list (mi.com/jp, read 1 Dec 2026; the list graphic is dated 28 Jul 2026) names 10 Xiaomi Stores: AEON Mall Urawa Misono, AEON Mall Kawaguchi, AEON LakeTown kaze, AEON Mall Makuhari Shintoshin and Kameido Clock in Kanto; AEON Mall Tsurumi Ryokuchi, AEON Mall Itami, AEON Mall Sakai Teppocho and LaLaport Koshien in Kansai; and AEON Mall Nagoya Noritake Garden (opened 18 Jul 2026, reported as the 10th). The page's headline figure of 11 includes the Xiaomi Service Center in Akihabara, which is left out. The first store, Urawa Misono, opened 22 Mar 2025.",
+   "sources": [
+    "https://www.mi.com/jp/event/xiaomi-store/",
+    "https://smhn.info/202607-xiaomi-nagoya-tokai-store-japan-10th-july18-opening",
+    "https://toyokeizai.net/articles/-/938990"
+   ]
+  },
+  {
+   "chain": "vivaia",
+   "market": "KR",
+   "status": "present",
+   "locations": 11,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "VIVAIA Korea's own offline-store page (vivaia.kr, read 1 Dec 2026) lists 11 stores: the Dosan street store in Sinsa-dong, Seoul, and 10 shops in department stores and malls (Shinsegae Centum City, Daegu, Gangnam and Cheonan-Asan; Lotte Main, Jamsil and Cheongnyangni; Galleria Gwanggyo; Hyundai Pangyo; Starfield Suwon). No opening date for the first Korean store was found.",
+   "sources": [
+    "https://www.vivaia.kr/pages/vivaia-offline-store"
+   ]
+  },
+  {
+   "chain": "xiaomi",
+   "market": "KR",
+   "status": "present",
+   "locations": 7,
+   "locations_as_of": "2026-12",
+   "first_opened": "2025-06-28",
+   "precision": "day",
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Xiaomi Korea's own store finder (mi.com/kr, read 1 Dec 2026) lists 7 stores: 4 'Xiaomi Store' (IFC Mall Yeouido, NC East Pole Guui, One Grove Magok, Hyundai Department Store Jungdong in Bucheon) and 3 'Xiaomi Authorized Store' (Lotte Mall Suji, Lotte Department Store Guri, Starfield Village Unjeong in Paju). The first, IFC Mall Yeouido, opened 28 Jun 2025 (Digital Daily, 25 Jun 2025). Service centers and dealer shops are not on this list and are not counted.",
+   "sources": [
+    "https://www.mi.com/kr/store/xiaomi-store/",
+    "https://www.ddaily.co.kr/page/view/2025062515565379619"
+   ]
+  },
+  {
+   "chain": "anta",
+   "market": "MN",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Shangri-La Centre, Ulaanbaatar, lists ANTA under Sports in its own brand directory (read 2 Dec 2026). The storefront was not seen and no local operator or opening date was found, so one is a floor.",
+   "sources": [
+    "https://www.shangrilacentreub.mn/en/brands/sports"
+   ]
+  },
+  {
+   "chain": "balabala",
+   "market": "MN",
+   "status": "present",
+   "locations": 4,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "Balabala's own Mongolia page (balabala.com/pages/mn, read 1 Dec 2026) lists 4 stores, all in Ulaanbaatar: Hunnu Mall, Encanto Tower (Bayanzurkh district), Ulaanbaatar Department Store (Peace Avenue 57) and a store in the E2TA 41 building (Bayanzurkh, 25th khoroo). The page is undated and names no local operator; no opening date was found.",
+   "sources": [
+    "https://balabala.com/pages/mn"
+   ]
+  },
+  {
+   "chain": "derucci",
+   "market": "MN",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "high",
+   "reviewed": "2026-12-01",
+   "note": "DeRUCCI's own global store locator (global.derucci.com/shop, read 1 Dec 2026) lists one store in Mongolia, 'DeRUCCI Mongolia' in Bayanzurkh district (11th khoroo), Ulaanbaatar. No opening date or local operator name was found.",
+   "sources": [
+    "https://global.derucci.com/shop"
+   ]
+  },
+  {
+   "chain": "dreame",
+   "market": "MN",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Shangri-La Centre, Ulaanbaatar, lists Dreame under Technology in its own brand directory (read 2 Dec 2026). The storefront was not seen and no opening date was found, so one is a floor.",
+   "sources": [
+    "https://www.shangrilacentreub.mn/en/brands/technology"
+   ]
+  },
+  {
+   "chain": "lining",
+   "market": "MN",
+   "status": "present",
+   "locations": 5,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2008",
+   "precision": "year",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Leader Sporting Group, which states it has been Li-Ning's sole authorized distributor in Mongolia since 2008, names five current store sites on its own site (leadersport.mn, read 1 Dec 2026): State Department Store (2022), Hunnu Mall (2019), Gerlug Vista (2023) and King Tower in Ulaanbaatar, and AMU Mall in Darkhan (2025). Its timeline also records Metro Mall (2008) and Shangri-La Mall (2017) branches that the current list does not repeat, so 5 is a floor.",
+   "sources": [
+    "https://leadersport.mn/about?lang=en",
+    "https://leadersport.mn/?lang=en"
+   ]
+  },
+  {
+   "chain": "miniso",
+   "market": "MN",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": "2016-08-19",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two Ulaanbaatar mall directories, read 1 Dec 2026, list a Miniso store: Hunnu Mall and Shangri-La Centre; other possible stores were not confirmed, so two is a floor. MINISO's own brand timeline dates its first Mongolia store to 19 Aug 2016.",
+   "sources": [
+    "http://miniso.com/brand/",
+    "https://hunnumall.mn/shop",
+    "https://www.shangrilacentreub.mn/en/brands",
+    "https://www.instagram.com/minisomongoliaofficial/"
+   ]
+  },
+  {
+   "chain": "mixue",
+   "market": "MN",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-09",
+   "locations_floor": true,
+   "first_opened": "2026-09-13",
+   "precision": "day",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "MIXUE opened its first store in Mongolia on 13 Sep 2026: a stand-alone unit of about 160 sq m on Peace Avenue in central Ulaanbaatar, near the National University of Mongolia (China News Service, 24 Sep 2026; The Standard, 10 Oct 2026; both read 1 Dec 2026). Both reports relay company store data and say the brand now covers 18 countries; only this one store is documented, so the count is a floor.",
+   "sources": [
+    "https://www.chinanews.com.cn/cj/2026/09-24/10702768.shtml",
+    "https://www.thestandard.com.hk/news/article/345078/Mixue-to-relocate-its-first-Hong-Kong-store-in-Mong-Kok-as-lease-expires"
+   ]
+  },
+  {
+   "chain": "sport361",
+   "market": "MN",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "locations_floor": true,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two Ulaanbaatar mall directories, read 2 Dec 2026, list the brand: Hunnu Mall (as 361° Mongolia) and Shangri-La Centre. The storefronts were not seen, so two is a floor.",
+   "sources": [
+    "https://hunnumall.mn/shop",
+    "https://www.shangrilacentreub.mn/en/brands/sports"
+   ]
+  },
+  {
+   "chain": "zhangliang",
+   "market": "MN",
+   "status": "present",
+   "locations": 2,
+   "locations_as_of": "2026-12",
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "Two Ulaanbaatar stores (Bayanzurkh district and Sukhbaatar Square) on the brand's own worldwide store page, read 1 Dec 2026. The page is undated.",
+   "sources": [
+    "https://zlmlt.com/global_stores.html"
+   ]
+  },
+  {
+   "chain": "sport361",
+   "market": "MY",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2025-12",
+   "locations_floor": true,
+   "first_opened": "2025-01",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "361 Degrees' 2025 annual report says its first directly run store abroad opened in Kuala Lumpur in Jan 2025 and was trading. No full Malaysia count was found, so one is a floor.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040800800.pdf"
+   ]
+  },
+  {
+   "chain": "sport361",
+   "market": "KH",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-06",
+   "locations_floor": true,
+   "first_opened": "2025-12",
+   "precision": "month",
+   "confidence": "medium",
+   "reviewed": "2026-12-01",
+   "note": "361 Degrees' 2025 annual report and 2026 interim report name a Super Premium Store in Cambodia, its first outside China; Jiemian dates it to Dec 2025. No full Cambodia count was found, so one is a floor.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040800800.pdf",
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800411.pdf",
+    "https://m.jiemian.com/article/14068227.html"
    ]
   }
  ]

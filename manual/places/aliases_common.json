@@ -76,7 +76,7 @@
   "luckin": {"queries": ["Luckin Coffee", "瑞幸咖啡"], "match": ["luckin", "瑞幸"]},
   "cotti": {"queries": ["Cotti Coffee", "库迪咖啡"], "match": ["cotti coffee", "cotti", "库迪", "庫迪"]},
   "luckycup": {"queries": ["Lucky Cup coffee", "幸运咖"], "match": ["lucky cup", "luckycup", "幸运咖", "幸運咖"], "note": "Mixue's coffee brand. 'Lucky Cup' is an ordinary English phrase, so read the matches on the first run."},
-  "heytea": {"queries": ["Heytea", "喜茶"], "match": ["heytea", "hey tea", "喜茶"], "reject": ["royal tea", "皇茶"], "note": "皇茶 / Royal Tea is HEYTEA's abandoned name, now used by unrelated copycats."},
+  "heytea": {"queries": ["Heytea", "喜茶"], "match": ["heytea", "hey tea", "喜茶"], "reject": ["royal tea", "皇茶", "东喜茶", "兜喜茶", "四喜茶", "say hey tea", "heeretea", "dootea"], "note": "皇茶 / Royal Tea is HEYTEA's abandoned name, now used by unrelated copycats. East Asia run: 东喜茶 (HEERETEA), 四喜茶療 (Say Hey Tea) and 兜喜茶 (DooTea) are other shops whose names contain 喜茶."},
   "nayuki": {"queries": ["Nayuki", "奈雪的茶"], "match": ["奈雪", "nayuki tea", "naixue", "naisnow"], "weak": ["nayuki"], "note": "Regional run: 'Nayuki' alone is also dim sum stalls and a flower studio in Indonesia, so the bare Latin name only goes to review."},
   "chabaidao": {"queries": ["ChaPanda", "茶百道"], "match": ["chapanda", "cha panda", "chabaidao", "茶百道"], "reject": ["pandacha", "panda cha"], "note": "PandaCha is an unrelated brand."},
   "aunteajenny": {"queries": ["Auntea Jenny", "沪上阿姨"], "match": ["auntea jenny", "沪上阿姨", "滬上阿姨"], "weak": ["shanghai auntie"]},
@@ -95,7 +95,7 @@
   "teapulse": {"queries": ["Teapulse", "悸动烧仙草"], "match": ["teapulse", "悸动烧仙草", "悸動燒仙草"]},
   "lmm": {"queries": ["LMM lemon tea 柠濛濛", "柠濛濛"], "match": ["柠濛濛", "檸濛濛", "lmm hand crashed lemon tea"], "weak": ["lmm"]},
   "miniso": {"queries": ["Miniso", "名创优品"], "match": ["miniso", "名创优品", "名創優品"]},
-  "popmart": {"queries": ["Pop Mart", "泡泡玛特"], "match": ["pop mart", "popmart", "泡泡玛特", "泡泡瑪特"], "reject": ["robo shop", "roboshop", "robo store", "vending"], "note": "Roboshops (vending kiosks) are kept out of the outlet count, same rule as the US census."},
+  "popmart": {"queries": ["Pop Mart", "泡泡玛特"], "match": ["pop mart", "popmart", "泡泡玛特", "泡泡瑪特"], "reject": ["robo shop", "roboshop", "robo store", "vending", "贩卖机", "販賣機", "机器人商店", "機器人商店"], "note": "Roboshops (vending kiosks) are kept out of the outlet count, same rule as the US census. Taiwan lists them as 泡泡瑪特機器人商店 and 泡泡玛特贩卖机."},
   "toptoy": {"queries": ["Top Toy", "TOPTOY"], "match": ["top toy", "toptoy"]},
   "kkv": {"queries": ["KKV"], "match": ["kkv"]},
   "x11": {"queries": ["X11 toys"], "match": ["x11"]},
@@ -167,7 +167,7 @@
   "dreame": {"queries": ["Dreame store", "追觅"], "match": ["dreame", "追觅"], "reject": ["repair", "xiaomi"], "note": "Appliance dealers put Dreame in their listing name. Expect resellers in the matches; count brand stores only."},
   "xiaomi": {"queries": ["Xiaomi Store", "小米之家"], "match": ["xiaomi store", "xiaomi exclusive", "mi store", "mi home", "小米之家"], "weak": ["xiaomi", "小米"], "note": "Phone shops everywhere carry the Xiaomi name. Only brand-store wording counts; the rest goes to review."},
   "huawei": {"queries": ["Huawei Experience Store", "华为体验店"], "match": ["huawei experience store", "huawei store", "huawei flagship", "华为体验店", "華為體驗店"], "weak": ["huawei", "华为"]},
-  "dji": {"queries": ["DJI Store"], "match": ["dji store", "dji experience store", "dji flagship", "dji authorized retail store"], "reject": ["service center", "service centre", "repair"], "weak": ["dji", "大疆"]},
+  "dji": {"queries": ["DJI Store"], "match": ["dji store", "dji experience store", "dji flagship", "dji authorized retail store", "dji authorized experience store", "dji authorised experience store", "dji hasselblad concept store", "dji hasselblad authorized concept store"], "reject": ["service center", "service centre", "repair"], "weak": ["dji", "大疆"], "note": "A camera or drone dealer with DJI in its name goes to review. 'Authorized Experience Store' and the DJI | Hasselblad concept stores are DJI's own store formats, signed for the brand alone (most sit in department stores in Korea), so they count; a plain 'DJI Authorized Store' is a dealer and does not."},
   "olight": {"queries": ["Olight store"], "match": ["olight store", "olight"]},
   "tongrentang": {"queries": ["Beijing Tong Ren Tang", "北京同仁堂"], "match": ["tong ren tang", "同仁堂"]},
   "laofengxiang": {"queries": ["Lao Feng Xiang", "老凤祥"], "match": ["lao feng xiang", "laofengxiang", "老凤祥", "老鳳祥"]},
@@ -196,7 +196,7 @@
   "hibake": {"queries": ["HiBAKE 派悦坊", "派悦坊"], "match": ["派悦坊", "派悅坊"], "weak": ["hibake", "hi bake"], "note": "Hi Bake is an ordinary bakery name; only the Chinese name counts."},
   "icicle": {"queries": ["ICICLE 之禾"], "match": ["之禾"], "weak": ["icicle"], "note": "Icicle is an ordinary word (an ice maker, a food company); only the Chinese name counts."},
   "nanhotpot": {"queries": ["楠火锅", "Nan Hotpot 楠火锅"], "match": ["楠火锅", "楠火鍋"], "weak": ["nan hotpot", "nan hot pot"], "reject": ["jiang nan", "jiangnan", "江南"], "note": "Regional run: 'Jiang Nan Hotpot' is an unrelated Philippine chain."},
-  "insta360": {"queries": ["Insta360 Store"], "match": ["insta360 store", "insta360 authorised store", "insta360 authorized store", "insta360 concept store", "insta360 brandshop", "insta360 shop", "影石"], "weak": ["insta360"], "reject": ["sewa", "rental", "repair", "service center", "service centre"], "note": "Camera dealers list Insta360 beside DJI and GoPro in their names; only store wording counts, and a listing named 'Insta360 - <mall>' with nothing else goes to review to be read."},
+  "insta360": {"queries": ["Insta360 Store"], "match": ["insta360 store", "insta360 authorised store", "insta360 authorized store", "insta360 concept store", "insta360 brandshop", "insta360 shop", "影石", "insta360 flagship"], "weak": ["insta360"], "reject": ["sewa", "rental", "repair", "service center", "service centre"], "note": "Camera dealers list Insta360 beside DJI and GoPro in their names; only store wording counts, and a listing named 'Insta360 - <mall>' with nothing else goes to review to be read."},
   "sanfu": {"queries": ["SANFU 三福", "Sanfu"], "match": ["三福时尚", "三福百货", "sanfu mall"], "weak": ["sanfu", "三福"], "reject": ["plastic", "farm", "textile", "automotive", "lou", "huoguo", "temple", "宫", "卤"], "note": "三福 and San Fu are common names for temples, restaurants and factories; a mall store reads 'SANFU <mall>' and is sent to review to be read."}
  }
 }
