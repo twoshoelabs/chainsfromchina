@@ -5643,16 +5643,18 @@
    "chain": "mixue",
    "market": "TH",
    "status": "present",
-   "locations": null,
+   "locations": 700,
    "first_opened": "2022-09",
    "precision": "month",
    "confidence": "medium",
-   "reviewed": "2026-11-30",
-   "note": "Core Southeast Asian market with a localized menu. MIXUE Group's releases of Jul and Nov 2026 speak of nearly 700 stores in Thailand, a round company figure that is not recorded as a count. First store Bangkok, Sep 2022.",
+   "reviewed": "2026-12-02",
+   "note": "Core Southeast Asian market with a localized menu. Count = MIXUE's own round figure: its releases of Jul and Nov 2026 say \"nearly 700\" stores in Thailand (recorded as 700 on the owner's instruction, 2 Dec 2026; no exact count is published). First store Bangkok, Sep 2022. First Thai flagship, MIXUE ICON BANGSAEN (Chonburi), franchisee-built, opened Dec 2026.",
    "sources": [
     "https://en.wikipedia.org/wiki/Mixue_Ice_Cream_%26_Tea",
-    "https://www.webull.com/news/15937939765904384"
-   ]
+    "https://www.webull.com/news/15937939765904384",
+    "https://www.plataformamedia.com/en/2026/11/17/from-the-china-thailand-business-forum-mixue-grows-together-with-thailand/"
+   ],
+   "locations_as_of": "2026-11"
   },
   {
    "chain": "mixue",
