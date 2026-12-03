@@ -155,6 +155,13 @@ def main(argv=None):
         print(mall_openings.export(out), "-> mall_openings.json")
         from . import news
         print(news.export(out), "-> news.json")        # public + published items only
+        # Pro: the US Expansion Index goes to the private pro/ checkout, never to `out`.
+        from . import expansion
+        if expansion.OUT_PATH.parent.is_dir():
+            doc = expansion.build(con)
+            expansion.write(doc)
+            print(f"expansion index ({doc['months'][-1]['period']}: "
+                  f"{doc['months'][-1]['overall']['index']}) -> pro/expansion_index.json")
         return 0
 
     if cmd == "demographics":
@@ -203,6 +210,14 @@ def main(argv=None):
         from . import db, openings
         con = db.connect()
         openings.report(con)
+        return 0
+
+    if cmd == "expansion":                       # expansion [--write]: US Expansion Index (Pro)
+        from . import db, expansion
+        doc = expansion.build(db.connect())
+        expansion.report(doc)
+        if "--write" in argv:
+            print(f"\nwritten -> {expansion.write(doc)}")
         return 0
 
     if cmd == "mall-openings":

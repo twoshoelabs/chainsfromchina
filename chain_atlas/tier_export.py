@@ -342,7 +342,21 @@ def _aggregates(tier: str, tables: dict) -> dict:
         agg["outlets_opened_90d"] = sum(1 for e in recent if e.get("kind") == "outlet_opened")
         agg["outlets_closed_90d"] = sum(1 for e in recent if e.get("kind") == "outlet_closed")
         agg["events_total"] = len(tables["events"])
+        agg["expansion_index"] = _expansion_summary()
     return agg
+
+
+def _expansion_summary() -> dict | None:
+    """The US Expansion Index (pro+): latest month and quarter, overall and by category. Read from
+    pro/expansion_index.json (written by `python -m chain_atlas expansion --write`); None if not built."""
+    doc = dossier._load("pro/expansion_index.json")
+    if not doc or not doc.get("months"):
+        return None
+    keep = lambda p: {k: p[k] for k in ("period", "start_date", "end_date", "partial", "overall", "by_category",
+                                         "movers")}
+    return {"generated": doc.get("generated"), "method": doc.get("method"), "coverage": doc.get("coverage"),
+            "pipeline_now": doc.get("pipeline_now"),
+            "months": [keep(p) for p in doc["months"]], "quarters": [keep(p) for p in doc["quarters"]]}
 
 
 _TIER_NOTE = {
