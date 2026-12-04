@@ -1102,7 +1102,10 @@
      "verified_by": "The Florida Mall directory tags HEYTEA 'Coming Soon' (18 Oct 2026) — not yet open, held out of count",
      "lat": 28.45011,
      "lon": -81.400723,
-     "coord_src": "The Florida Mall centroid"
+     "coord_src": "The Florida Mall centroid",
+     "note": "3 Dec 2026: Google listing 'HEYTEA (The Florida Mall)' (5.0 from 2 reviews, 8001 S Orange Blossom Trl) shows 'Permanently closed' in the owner's hand screenshot of 3 Dec 2026. Never seen trading; two reviews are too thin to show it ever opened. Keep held out; do not log as a closure of an operating store.",
+     "evidence_ref": "evidence/closure-checks-2026-12/heytea-florida-mall_google_2026-12-03.png",
+     "evidence_sha256": "dab267c45d41a834e8d41c12ae16f1b85071a41714ada3589eacf24054616401"
     },
     {
      "name": "Brea",
@@ -1864,11 +1867,13 @@
      "name": "HEYTEA (The Florida Mall, Orlando FL) — COMING SOON",
      "address": "8001 S Orange Blossom Trail, Orlando, FL 32809",
      "confidence": "uncertain",
-     "note": "Listed COMING SOON on The Florida Mall (Simon) directory, 13 Nov 2026 — not yet open. Would be HEYTEA first FL store. Flip to confirmed when it opens.",
+     "note": "Listed COMING SOON on The Florida Mall (Simon) directory, 13 Nov 2026 — not yet open. Would be HEYTEA first FL store. Flip to confirmed when it opens. 3 Dec 2026: Google listing 'HEYTEA (The Florida Mall)' (5.0 from 2 reviews, 8001 S Orange Blossom Trl) shows 'Permanently closed' in the owner's hand screenshot of 3 Dec 2026. Never seen trading; two reviews are too thin to show it ever opened. Keep held out; do not log as a closure of an operating store.",
      "verified_by": "The Florida Mall directory (Simon), Coming Soon (13 Nov 2026)",
      "lat": 28.45011,
      "lon": -81.400723,
-     "coord_src": "US Census geocoder"
+     "coord_src": "US Census geocoder",
+     "evidence_ref": "evidence/closure-checks-2026-12/heytea-florida-mall_google_2026-12-03.png",
+     "evidence_sha256": "dab267c45d41a834e8d41c12ae16f1b85071a41714ada3589eacf24054616401"
     },
     {
      "name": "HEYTEA (Westfield Century City) — COMING SOON, opens 1 Dec 2026",
