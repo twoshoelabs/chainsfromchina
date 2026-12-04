@@ -3587,7 +3587,8 @@
      "lat": 33.69266,
      "lon": -117.888336,
      "coord_src": "South Coast Plaza centroid",
-     "evidence_status": "pending"
+     "evidence_ref": "evidence/open-store-checks-2026-12/chagee-south-coast-plaza_google_2026-12-04.png",
+     "evidence_sha256": "e81a5fceff5adfa8ef3e6623970810311d0092856a2e22b90c5d6c3e599a6295"
     }
    ]
   },
