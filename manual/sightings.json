@@ -3575,7 +3575,7 @@
   {
    "chain": "chagee",
    "supplied_on": "2026-10-18",
-   "reviewed": "2026-10-18",
+   "reviewed": "2026-12-04",
    "source": "Mall tenant directories (manual) — fills gaps the CHAGEE adapter (chagee.us) misses",
    "scope": "Hand-added CHAGEE outlets found in mall directories but absent from the adapter feed.",
    "locations": [
@@ -3583,10 +3583,11 @@
      "name": "CHAGEE (South Coast Plaza)",
      "address": "3333 Bristol St, Costa Mesa, CA 92626",
      "confidence": "confirmed",
-     "verified_by": "South Coast Plaza official directory lists Chagee, Level 2 Bloomingdale's Wing (18 Oct 2026)",
+     "verified_by": "Google listing 'CHAGEE Modern Teahouse', 3333 Bristol St BL2 (3.8 / 40 reviews, hours listed, interior photo), owner hand screenshot 4 Dec 2026; first found in the South Coast Plaza official directory, Level 2 Bloomingdale's Wing (18 Oct 2026). Not on CHAGEE's own US store list (chagee.us/stores, 3 Dec 2026).",
      "lat": 33.69266,
      "lon": -117.888336,
-     "coord_src": "South Coast Plaza centroid"
+     "coord_src": "South Coast Plaza centroid",
+     "evidence_status": "pending"
     }
    ]
   },
