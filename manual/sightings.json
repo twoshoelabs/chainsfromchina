@@ -3676,9 +3676,9 @@
   {
    "chain": "rbtea",
    "supplied_on": "2026-10-19",
-   "reviewed": "2026-11-24",
+   "reviewed": "2026-12-04",
    "source": "R&B Tea USA official store locator (rbteausa.com/locations) — 40 operating US stores read 19 Oct 2026 + Google Maps national sweep for non-locator outlets (19 Oct 2026)",
-   "scope": "US = 36 operating stores (CA 22, TX 12, MI 1, SC 1). Brand's own live locator is the main source (HIGH-confidence floor), checked against listings. Twelve further rows are held out of the count as unconfirmed or not yet open, including the Arizona and North Carolina stores. Removed as closed on 24 Nov 2026: Otay Ranch (Chula Vista), Fremont, and Gardena (now Brew47). The locator's long 'Coming Soon' list (SF Ocean, UTA/UTD/UNT campus kiosks, Glendale/Tempe AZ, multiple Houston-area 'not decided yet', North McKinney, Spring TX, etc.) is NOT counted — held as coming-soon.",
+   "scope": "US = 37 operating stores (CA 23, TX 12, MI 1, SC 1). Palm Springs added 4 Dec 2026 (new store, owner Google screenshot). Brand's own live locator is the main source (HIGH-confidence floor), checked against listings. Twelve further rows are held out of the count as unconfirmed or not yet open, including the Arizona and North Carolina stores. Removed as closed on 24 Nov 2026: Otay Ranch (Chula Vista), Fremont, and Gardena (now Brew47). The locator's long 'Coming Soon' list (SF Ocean, UTA/UTD/UNT campus kiosks, Glendale/Tempe AZ, multiple Houston-area 'not decided yet', North McKinney, Spring TX, etc.) is NOT counted — held as coming-soon.",
    "locations": [
     {
      "name": "Terra Nova",
@@ -4075,6 +4075,18 @@
      "lat": 34.0444224,
      "lon": -117.8494411,
      "coord_src": "Google Maps place coordinates"
+    },
+    {
+     "name": "R&B Tea Palm Springs",
+     "address": "1717 E Vista Chino B1, Palm Springs, CA 92262",
+     "confidence": "confirmed",
+     "verified_by": "Owner's screenshot of the Google Maps listing \"R&B Tea Palm Springs\", 4 Dec 2026: bubble tea store, 4.9 from 7 reviews (one mentions its soft opening), hours posted (opens 11 AM), R&B storefront photo. New store; not on the brand locator as read 19 Oct 2026.",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-12/rbtea-palm-springs_google_2026-12-04.png",
+     "evidence_sha256": "cbe51dcd1ed176fb9552386ea9bca6e1adb52dd9d1329d1280ac7dfc67a89d53",
+     "lat": 33.844799,
+     "lon": -116.52795,
+     "coord_src": "Census geocoder (1717 E Vista Chino, Palm Springs, CA 92262)"
     },
     {
      "name": "R&B Tea Midtown-Houston",
