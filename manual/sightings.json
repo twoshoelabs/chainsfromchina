@@ -1219,9 +1219,9 @@
   {
    "chain": "meizhoudongpo",
    "supplied_on": "2026-09-29",
-   "reviewed": "2026-09-29",
+   "reviewed": "2026-12-04",
    "source": "Project research 29 Sep 2026: web search of press, the chain's own or per-store US sites, and recent review activity to confirm each shop is currently open. Addresses are the identified open outlets, not a roster assembled from a map aggregator.",
-   "scope": "Two California restaurants identified as open in 2026 (Century City, Irvine); three former LA-area outlets are closed and excluded. Not a complete roster.",
+   "scope": "Two California restaurants identified as open in 2026 (Century City, Irvine); three former LA-area outlets (Universal CityWalk, Arcadia, Baldwin Park) are closed and excluded. The Arcadia space at Westfield Santa Anita later became Xibei's flagship, itself closed 29 Nov 2026. The brand's US site meizhou.us.com resolves again (4 Dec 2026) and names Irvine and Century City only. Not a complete roster.",
    "locations": [
     {
      "name": "Century City",
@@ -1233,7 +1233,9 @@
      "name": "Irvine",
      "address": "15363 Culver Dr, Irvine, CA 92604",
      "confidence": "confirmed",
-     "verified_by": "web-verified, Irvine Company Retail directory tenant + Yelp active Sep 2026 (29 Sep 2026)"
+     "verified_by": "Google listing open (4.0 / 797 reviews, hours listed, Culver Plaza), owner hand screenshot 4 Dec 2026; earlier web-verified via Irvine Company Retail directory + Yelp (29 Sep 2026)",
+     "evidence_ref": "evidence/open-store-checks-2026-12/meizhoudongpo-irvine_google_2026-12-04.png",
+     "evidence_sha256": "7df90607fa1f3e4eccae127acdb1e3d9be4a53e8e13f2329b2439048ef49d19f"
     }
    ]
   },
@@ -1255,16 +1257,10 @@
   {
    "chain": "xibei",
    "supplied_on": "2026-09-29",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-04",
    "source": "Project research 29 Sep 2026: web search of press, the chain's own or per-store US sites, and recent review activity to confirm each shop is currently open. Addresses are the identified open outlets, not a roster assembled from a map aggregator.",
-   "scope": "Three Southern California outlets identified as open under the US sub-labels run by one operator: the Arcadia flagship and the Santa Ana and Westwood 'Eatery' stores. The Silver Lake dumpling shop (3300 Sunset Blvd, Los Angeles) has closed and is no longer counted. Not a complete roster.",
+   "scope": "Two Southern California outlets identified as open, both under the 'Xibei Eatery' fast-casual label: Santa Ana and Westwood. The Silver Lake dumpling shop (3300 Sunset Blvd, Los Angeles) has closed, and the Arcadia flagship (400 S Baldwin Ave, Westfield Santa Anita) stopped trading on 29 Nov 2026, which Xibei confirmed to Jiemian News (reported 2 Dec 2026); neither is counted. Not a complete roster.",
    "locations": [
-    {
-     "name": "Arcadia",
-     "address": "400 S Baldwin Ave Ste 2045, Arcadia, CA 91007",
-     "confidence": "confirmed",
-     "verified_by": "web-verified, own ordering site + Yelp active Sep 2026 (29 Sep 2026)"
-    },
     {
      "name": "Santa Ana (Xibei Eatery)",
      "address": "2775 N Main St, Santa Ana, CA 92705",

@@ -41,6 +41,28 @@
    "tier": "public",
    "status": "published",
    "chains": [
+    "xibei"
+   ],
+   "date": "2026-12-02",
+   "lang": "zh",
+   "publisher": "Jiupai News, on 21jingji.com",
+   "title": "西贝回应美国门店关闭：先稳住国内业务，打磨产品、做好门店服务",
+   "title_en": "Xibei on closing its US store: steadying the business at home first",
+   "url": "https://www.21jingji.com/article/20261202/herald/a54177140c50399a674f43edb2fcadf9.html",
+   "topic": "operations",
+   "us_relevant": true,
+   "summary": "Xibei has closed its Arcadia, California flagship, a company-operated restaurant that opened in August 2025 in a former Meizhou Dongpo space next to Haidilao. It stopped trading on 29 November 2026. Xibei confirmed the closure to Jiemian News and said its priority for now is to stabilize its business in China.",
+   "summary_zh": "西贝位于美国加州亚凯迪亚的门店已于2026年11月29日起停止营业。该店为西贝直营，2025年8月开业，原址曾是眉州东坡，与海底捞相邻。西贝向界面新闻确认闭店，并表示现阶段重心是先稳住国内业务。",
+   "note": "Sent by the owner 2026-12-04 for posting. Closure applied to the census the same day (sightings + closings).",
+   "added": "2026-12-04",
+   "source_id": "src_31abd1d749c2",
+   "id": "news_22f5d16d41f7"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
+   "chains": [
     "luckin"
    ],
    "date": "2026-11-30",

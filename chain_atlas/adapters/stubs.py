@@ -588,9 +588,10 @@ class MeizhouDongpoAdapter(Adapter):
     flagship opened in 2013. Chinese origin, so in scope.
 
     Two US outlets confirmed open in 2026 (Century City and Irvine, both CA); three former LA-area
-    locations (Universal CityWalk, Arcadia, Baldwin Park) are closed. The former US site
-    meizhou.us.com no longer resolves, so there is no first-party locator to read; tracked via
-    sightings.
+    locations (Universal CityWalk, Arcadia, Baldwin Park) are closed; the Arcadia space (Westfield
+    Santa Anita) later housed Xibei's flagship, which closed 29 Nov 2026. The US site
+    meizhou.us.com resolves again (4 Dec 2026) and names Irvine and Century City only; it is a
+    brochure site, not a machine-readable locator, so tracked via sightings.
     """
     chain_id, name, name_zh = "meizhoudongpo", "Meizhou Dongpo", "眉州东坡"
     name_us = "Meizhou Dongpo"
@@ -599,8 +600,8 @@ class MeizhouDongpoAdapter(Adapter):
     ENABLED = False
     BLOCKED_REASON = ("Sichuan-cuisine chain (眉州东坡, founded Beijing 1996); in the US"
                       " since 2013 with two open CA outlets (Century City, Irvine) after three LA-area"
-                      " closures, and its US site meizhou.us.com no longer resolves. Tracked via"
-                      " sightings (29 Sep 2026)")
+                      " closures; its US site meizhou.us.com lists those two. Tracked via"
+                      " sightings (4 Dec 2026)")
     RECHECK = ["https://meizhou.us.com/"]
 
 
@@ -633,23 +634,23 @@ class XibeiAdapter(Adapter):
     Mongolia, opened its first Youmiancun in Beijing in 2002, and now runs ~370+ outlets in China of
     Northwestern-China oat-noodle-and-mutton cuisine. Chinese origin, so in scope.
 
-    Four US outlets confirmed open in 2026, all in Southern California, trading under three US
+    Four US outlets were confirmed open in 2026, all in Southern California, trading under three US
     sub-labels run by one operator (@xibei.us): the flagship "Xibei" (Arcadia), "Xibei Dumplings"
     (Silver Lake, the Dec 2024 first US store), and "Xibei Eatery" fast-casual (Santa Ana, Westwood).
-    No single national US locator — the Arcadia store uses its own ordering site — so tracked via
-    sightings. (Corporate ownership vs. licensee is not documented in English sources; treated as
-    the Xibei brand's US expansion.)
+    Silver Lake closed (Google/Yelp, 25 Nov 2026); the Arcadia flagship, company-operated and opened
+    Aug 2025, stopped trading 29 Nov 2026, confirmed by Xibei to Jiemian News (2 Dec 2026). Two
+    'Eatery' outlets remain. No single national US locator, so tracked via sightings.
     """
     chain_id, name, name_zh = "xibei", "Xibei", "西贝莜面村"
     name_us = "Xibei"
     aliases = ("Xibei Youmiancun", "Xibei Dumplings", "Xibei Eatery")
     parent, format = "Xibei Catering Group (西贝餐饮集团)", "restaurant"
     ENABLED = False
-    BLOCKED_REASON = ("Northwestern-China chain (西贝莜面村, ~370+ China stores); four open"
-                      " SoCal outlets under three US sub-labels (Arcadia flagship, Silver Lake"
-                      " dumplings, Santa Ana + Westwood 'Eatery'), first US Dec 2024, no national US"
-                      " locator. Tracked via sightings (29 Sep 2026)")
-    RECHECK = ["https://www.xibeiarcadia.com/", "https://www.xibei.com.cn/"]
+    BLOCKED_REASON = ("Northwestern-China chain (西贝莜面村, ~370+ China stores); two open"
+                      " SoCal 'Xibei Eatery' outlets (Santa Ana, Westwood) after the Silver Lake"
+                      " dumpling shop and the Arcadia flagship closed (Nov 2026); first US Dec 2024,"
+                      " no national US locator. Tracked via sightings (4 Dec 2026)")
+    RECHECK = ["https://www.xibei.com.cn/"]
 
 
 class GrandmasHomeAdapter(Adapter):
