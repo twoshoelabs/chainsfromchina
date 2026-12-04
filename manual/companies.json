@@ -3211,7 +3211,22 @@
    "photo": null,
    "photo_credit": null,
    "us_since": "2024",
-   "first_outlet": "Sunnyvale, CA — 1669 Hollenbeck Ave"
+   "first_outlet": "Sunnyvale, CA — 1669 Hollenbeck Ave",
+   "photos": {
+    "origin": "author",
+    "us": {
+     "file": "fengxiaozhang/us.jpg",
+     "label": "Rockville, MD",
+     "caption": "The Rockville Town Center storefront at 199 E Montgomery Ave (Suite D), under twin white awnings reading 冯校长老火锅 / “Feng hotpot.”"
+    },
+    "gallery": [
+     {
+      "file": "fengxiaozhang/g1.jpg",
+      "label": "Rockville, MD",
+      "caption": "The front windows: “Rockville store now open” posters for the Chengdu-style hotpot, with tie-in ads from Fantuan, the Chinese-language delivery app."
+     }
+    ]
+   }
   },
   "insta360": {
    "name": "Insta360",
