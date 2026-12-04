@@ -5811,17 +5811,18 @@
    "chain": "chagee",
    "market": "ID",
    "status": "present",
-   "locations": 51,
+   "locations": 55,
    "first_opened": "2025-04-11",
    "precision": "day",
    "confidence": "high",
-   "reviewed": "2026-11-30",
-   "note": "51 stores on CHAGEE's own store locator (global.chagee.com/id, read 30 Nov 2026): Greater Jakarta, Bandung, Surabaya and Bali. The locator may lag: a 17 Nov 2026 release says CHAGEE has reached Semarang, which is not listed. CHAGEE's largest overseas market after Malaysia. First store Apr 2025 at PIK Avenue; run by PT Chagee Era Indonesia, a joint venture with Erajaya.",
+   "reviewed": "2026-12-04",
+   "note": "55 stores: 51 on CHAGEE's own store locator (global.chagee.com/id, re-read 4 Dec 2026: Greater Jakarta, Bandung, Surabaya and Bali) plus four the locator does not yet list, opened late Nov 2026 per Retail News Asia (2 Dec 2026): Pakuwon Mall Jogja and Plaza Ambarrukmo in Yogyakarta, Pakuwon Mall Solo Baru and Solo Paragon in Solo. A 17 Nov 2026 release also says CHAGEE has reached Semarang; no store named, so not counted. CHAGEE's largest overseas market after Malaysia. First store Apr 2025 at PIK Avenue; run by PT Chagee Era Indonesia, a joint venture with Erajaya.",
    "sources": [
     "https://global.chagee.com/id/en/stores",
-    "https://www.erajaya.com/news/perjalanan-baru-dimulai-chagee-resmikan-gerai-perdana-di-bali"
+    "https://www.erajaya.com/news/perjalanan-baru-dimulai-chagee-resmikan-gerai-perdana-di-bali",
+    "https://retailnews.asia/chagee-opens-four-outlets-in-yogyakarta-and-solo"
    ],
-   "locations_as_of": "2026-11"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "chagee",
