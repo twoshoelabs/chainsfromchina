@@ -13592,10 +13592,11 @@
    "first_opened": "2017",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-11-14",
-   "note": "Vancouver 'iDen & QuanJuDe Beijing Duck House' (2808 Cambie St, 2019, Michelin-listed) + Toronto/Markham (7095 Woodbine Ave, 2017).",
+   "reviewed": "2026-12-04",
+   "note": "Vancouver 'iDen & QuanJuDe Beijing Duck House' (2808 Cambie St, 2019, One MICHELIN Star) + Toronto/Markham (7095 Woodbine Ave, 2017).",
    "sources": [
-    "https://www.retail-insider.com/retail-insider/2019/10/prestigious-chinese-restaurant-quanjude-opens-in-vancouver"
+    "https://www.retail-insider.com/retail-insider/2019/10/prestigious-chinese-restaurant-quanjude-opens-in-vancouver",
+    "https://guide.michelin.com/us/en/british-columbia/ca-vancouver/restaurant/iden-quanjude-beijing-duck-house"
    ]
   },
   {
@@ -14479,6 +14480,20 @@
    "note": "First OFFICIAL Malaysian outlet announced for Sunway Pyramid (Selangor, Greater KL/Klang Valley), reported opening ~December 2026 — NOT yet open. Headline floss-cake (小贝) bakery. Several unrelated Malaysian lookalikes (Petaling Street, Georgetown) are not the real brand. Watch for the opening.",
    "sources": [
     "https://sethlui.com/baos-pastry-first-outlet-opening-sunway-pyramid-malaysia-aug-2026/"
+   ]
+  },
+  {
+   "chain": "baospastry",
+   "market": "CA",
+   "status": "announced",
+   "locations": null,
+   "first_opened": null,
+   "precision": null,
+   "confidence": "medium",
+   "reviewed": "2026-12-04",
+   "note": "First Canadian store announced, NOT yet open: corner unit 1336-8368 Capstan Way, Union Square, Richmond, BC (former nail salon), signage up, no opening date posted (Noms Magazine, 18 Nov 2026). Watch for the opening.",
+   "sources": [
+    "https://nomsmagazine.com/new-baos-pastry-richmond-union-square-spotted/"
    ]
   },
   {
