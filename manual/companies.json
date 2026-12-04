@@ -2450,7 +2450,19 @@
    "photo": null,
    "photo_credit": null,
    "us_since": "2023",
-   "first_outlet": "Bellevue, WA — Crossroads (Seattle area)"
+   "first_outlet": "Bellevue, WA — Crossroads (Seattle area)",
+   "photos": {
+    "china": {
+     "file": "nanhotpot/china.jpg",
+     "caption": "Nan Hotpot (楠火锅) at night at Zhengzhou’s Parkin Mall, its entrance dressed as an old-town alley, in keeping with the brand’s “old hotpot down the lane” concept.",
+     "credit": "Windmemories",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:20241002_Nan_Hotpot_at_Parkin_Mall,_Zhengzhou.jpg",
+     "label": "Zhengzhou",
+     "label_zh": "郑州"
+    }
+   }
   },
   "huaxiaoxiao": {
    "name": "Hwa ShooShoo",
@@ -2636,7 +2648,20 @@
    "photo": null,
    "photo_credit": null,
    "us_since": "2026",
-   "first_outlet": "Lawrenceville GA / Schaumburg IL / Orlando FL / Miami FL"
+   "first_outlet": "Lawrenceville GA / Schaumburg IL / Orlando FL / Miami FL",
+   "photos": {
+    "gallery": [
+     {
+      "file": "ximivogue/g1.jpg",
+      "caption": "A XIMI Vogue Life store on a Glasgow street; the brand trades in the US as XIMI-V.",
+      "credit": "Richard Sutcliffe",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ximi_Vogue_Life_-_geograph.org.uk_-_8236313.jpg",
+      "label": "Glasgow"
+     }
+    ]
+   }
   },
   "derucci": {
    "name": "DeRUCCI",
@@ -2674,7 +2699,29 @@
    "photo": null,
    "photo_credit": null,
    "us_since": "2018",
-   "first_outlet": "Southern California (San Gabriel Valley)"
+   "first_outlet": "Southern California (San Gabriel Valley)",
+   "photos": {
+    "us": {
+     "file": "rbtea/us.jpg",
+     "caption": "An R&B Tea in a Rosemead, California, strip mall (2023), one of dozens across California and Texas.",
+     "credit": "DarkNight0917",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:R%26B_Tea_Rosemead_2023.jpg",
+     "label": "Rosemead, CA"
+    },
+    "gallery": [
+     {
+      "file": "rbtea/g1.jpg",
+      "caption": "Abroad: an R&B Tea counter in the Philippines, sold through a Shakey’s Pizza outlet in Bulacan province; the banner bills it as one of Singapore’s leading milk-tea brands.",
+      "credit": "FBenjr123",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:R%26B_Tea_Philippines.jpg",
+      "label": "Philippines"
+     }
+    ]
+   }
   },
   "tenseconds": {
    "name": "Ten Seconds Yunnan Rice Noodle",
@@ -3017,7 +3064,18 @@
    "category_zh": "火锅（高端一人一锅）",
    "blurb": "The Dolar Shop (豆捞坊) is a premium China-origin hot pot chain built on an individual-pot, premium-ingredient format. It was founded in October 2004 in Shanghai (operator Shanghai Feidelao Catering Management); the name “Dolar” / 豆捞 is a pun drawn from a Macau-dialect phrase and the brand's origin story invokes Macau, but the company was founded and is headquartered in Shanghai. It has grown to roughly 160 stores across China. Abroad it operates through The Dolar Shop International Group, with US restaurants in Manhattan's East Village (its US flagship, opened December 2020) and Bellevue, Washington (at The Bravern), plus locations in Canada (Richmond and Burnaby, BC) and Australia (Sydney).",
    "site_us": "https://www.dolarshop.com/",
-   "us_since": "2020"
+   "us_since": "2020",
+   "photos": {
+    "us": {
+     "file": "dolarshop/us.jpg",
+     "caption": "The Dolar Shop on Third Avenue in Manhattan’s East Village, its awning strung with lights over a run of sidewalk windows. Faces are pixelated.",
+     "credit": "Eden, Janine and Jim",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Dolar_Shop_(51656147954).jpg",
+     "label": "New York, NY"
+    }
+   }
   },
   "xiangtianxia": {
    "name": "Xiang Hotpot",
@@ -3060,7 +3118,31 @@
    "category_zh": "云南过桥米线",
    "blurb": "Meet Rice Noodle (蒙自源) is a China-origin chain built on Yunnan 'crossing-the-bridge' rice noodles (过桥米线). Founded in 2001 in Dongguan, Guangdong by Li Hongwei and named after Mengzi — the Yunnan city where the dish originated — it grew to more than 1,000 restaurants across 80-plus Chinese cities, the rice-noodle category's first 'thousand-store' brand (nicknamed the 'Rice Noodle King'). Abroad it trades as 'Meet Rice Noodle' / 'Meetrice Noodle,' with a US restaurant in Fremont, California (an earlier Fairfax, Virginia location has closed) and three in Metro Vancouver, Canada (Richmond, Burnaby and Vancouver).",
    "site_us": "https://www.meetricenoodlefremont.com/",
-   "us_since": null
+   "us_since": null,
+   "photos": {
+    "china": {
+     "file": "mengziyuan/china.jpg",
+     "caption": "A Mengziyuan (蒙自源) rice-noodle restaurant in the departures hall at Zhengzhou’s airport, open-fronted onto the concourse.",
+     "credit": "Windmemories",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:20231122_Mengziyuan_Restaurant_at_CGO.jpg",
+     "label": "Zhengzhou",
+     "label_zh": "郑州"
+    },
+    "gallery": [
+     {
+      "file": "mengziyuan/g1.jpg",
+      "caption": "A street-front branch in Shenzhen under the green “rice noodle king” sign, with its rainbow-capped mascot.",
+      "credit": "Haxyatamngu Luuo",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E6%BF%B1%E6%B2%B3%E5%A4%A7%E9%81%93_Binhe_Blvd_shop_%E8%92%99%E8%87%AA%E6%BA%90_restaurant_May_2025_R12S_01.jpg",
+      "label": "Shenzhen",
+      "label_zh": "深圳"
+     }
+    ]
+   }
   },
   "bengong": {
    "name": "BenGong's Tea",
@@ -3078,7 +3160,31 @@
    "category_zh": "珠宝黄金",
    "blurb": "Lao Feng Xiang (老凤祥) is China's oldest jewelry company, founded in Shanghai in 1848 as the Feng Xiang silver shop. Now listed as Shanghai Lao Feng Xiang Co., Ltd. (SSE 600612), it is one of China's largest jewelers — roughly 2,700-3,000+ gold, jade and jewelry stores across nearly every Chinese province, second in scale only to Chow Tai Fook. Overseas it operates a Fifth Avenue flagship in New York, along with stores in Sydney, Australia and Vancouver, Canada.",
    "site_us": "https://www.laofengxiang.com/",
-   "us_since": null
+   "us_since": null,
+   "photos": {
+    "china": {
+     "file": "laofengxiang/china.jpg",
+     "caption": "Lao Feng Xiang’s gold-and-silver shop on Changsha’s pedestrian street; the signboard dates the brand to 1848. A passerby’s face is pixelated.",
+     "credit": "Huangdan2060",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Lao_Feng_Xiang_in_Changsha_2024070302.jpg",
+     "label": "Changsha",
+     "label_zh": "长沙"
+    },
+    "gallery": [
+     {
+      "file": "laofengxiang/g1.jpg",
+      "caption": "The Shanghai flagship on Nanjing Road, in a domed historic corner building under a vertical 老凤祥银楼 sign.",
+      "credit": "Livelikerw",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Laofengxiang_on_Nanjing_Road.JPG",
+      "label": "Shanghai",
+      "label_zh": "上海"
+     }
+    ]
+   }
   },
   "fioboc": {
    "name": "Fioboc",
@@ -3120,7 +3226,51 @@
    "category_zh": "中药 / 药店",
    "blurb": "Beijing Tong Ren Tang (北京同仁堂) is China's most famous traditional-Chinese-medicine pharmacy, founded in 1669 as a Qing-dynasty imperial pharmacy and still state-owned today. The Tong Ren Tang (Group) sits behind several listed arms — China Beijing Tong Ren Tang (SSE 600085), Tong Ren Tang Technologies (HKEX 1666) and the overseas unit Beijing Tong Ren Tang Chinese Medicine (HKEX 3613) — and runs on the order of a thousand retail pharmacies across China. In the US it operates herbal-medicine storefronts in Flushing and Brooklyn (New York) and Temple City (Los Angeles County); a San Francisco clinic opened in 2016 but now appears faded. It is distinct from the separate Tianjin Tong Ren Tang.",
    "site_us": "https://cm.tongrentang.com/en/",
-   "us_since": "2016"
+   "us_since": "2016",
+   "photos": {
+    "china": {
+     "file": "tongrentang/china.jpg",
+     "caption": "Tong Ren Tang’s painted, lantern-hung pharmacy front on Qianmen Street in Beijing; the apothecary traces its founding to 1669.",
+     "credit": "Gisling",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Beijing_Qianmen_Tongrentang.JPG",
+     "label": "Beijing",
+     "label_zh": "北京"
+    },
+    "gallery": [
+     {
+      "file": "tongrentang/g1.jpg",
+      "caption": "A station-concourse branch at Tung Chung, Hong Kong: herbal and tonic products behind glass counters, the entrance framed by calligraphy couplets.",
+      "credit": "CGSWGTMH",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_Tung_Chung_Station_shop_Beijing_Tongrentang_Oct-2012.JPG",
+      "label": "Hong Kong",
+      "label_zh": "香港"
+     },
+     {
+      "file": "tongrentang/g2.jpg",
+      "caption": "A street branch on Queen’s Road Central, Hong Kong, under the bilingual “Beijing Tong Ren Tang” sign.",
+      "credit": "KUamE LEI Ma",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E4%B8%AD_120_Queen%27s_Road_Central_%E8%81%AF%E7%9B%9B%E5%A4%A7%E5%BB%88_Luen_Shing_Building_shop_%E5%8C%97%E4%BA%AC%E5%90%8C%E4%BB%81%E5%A0%82_Tong_Ren_Tang_Store_November_2022_Px3_01.jpg",
+      "label": "Hong Kong",
+      "label_zh": "香港"
+     },
+     {
+      "file": "tongrentang/g3.jpg",
+      "caption": "A Zhengzhou branch styled as a traditional medicine hall (中医馆), with boards introducing its consulting doctors out front.",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20220812_Beijing_Tongrentang_Zhengzhou_Jinshui_Donglu_Pharmacy.jpg",
+      "label": "Zhengzhou",
+      "label_zh": "郑州"
+     }
+    ]
+   }
   },
   "vivaia": {
    "name": "VIVAIA",
@@ -3157,7 +3307,20 @@
    "photo": null,
    "photo_credit": null,
    "us_since": null,
-   "first_outlet": "Flushing, NY — 40-13 Main St (US head store)"
+   "first_outlet": "Flushing, NY — 40-13 Main St (US head store)",
+   "photos": {
+    "gallery": [
+     {
+      "file": "chanbaimei/g1.jpg",
+      "caption": "Opening week at the Düsseldorf counter in Germany (May 2025), under a sign billing the candied-hawthorn brand as a “global chain 500+”. One face is pixelated.",
+      "credit": "Kürschner (talk) 15:34, 23 May 2025 (UTC)",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chan_Bai_Mei_Hawthorn,_Sugar_Goud,_Oststra%C3%9Fe_89,_D%C3%BCsseldorf,_Mai_2025_(a).jpg",
+      "label": "Düsseldorf"
+     }
+    ]
+   }
   },
   "singchoikee": {
    "name": "Sing Choi Kee",
