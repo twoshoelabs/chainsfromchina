@@ -24,6 +24,9 @@ from ..usaddr import split_tail
 
 ENDPOINT = "https://www.chagee.us/stores"
 EXPECTED_MIN = 3
+# Typos in CHAGEE's own locator, corrected for display (city only; addr_raw keeps the
+# brand's text). Remove an entry once the locator fixes it.
+CITY_FIXES = {"CUVLER CITY": "CULVER CITY"}  # 6000 Sepulveda Blvd Ste 1557, Westfield Culver City
 _STORE = re.compile(
     r'\{"id":"([0-9a-fA-F-]{36})",'
     r'"name":"((?:[^"\\]|\\.)*)",'
@@ -76,6 +79,7 @@ class ChageeAdapter(Adapter):
         out = []
         for s in _stores(page):
             city, st, zc = split_tail(s["addr"])
+            city = CITY_FIXES.get((city or "").upper(), city)
             out.append(StoreRecord(store_code=s["id"], name=s["name"], addr_raw=s["addr"],
                                    city=city, state=st, zip=zc, lat=s["lat"], lon=s["lon"],
                                    trading=True))
