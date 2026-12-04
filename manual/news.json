@@ -18,6 +18,29 @@
    "tier": "public",
    "status": "published",
    "chains": [
+    "chagee"
+   ],
+   "date": "2026-12-03",
+   "lang": "zh",
+   "publisher": "21st Century Business Herald (21jingji.com)",
+   "author": "金德路",
+   "title": "12.5亿分红之后，张俊杰退后一步",
+   "title_en": "After a 1.25-billion-yuan payout, Zhang Junjie steps back",
+   "url": "https://www.21jingji.com/article/20261203/herald/af3eb29cc6cf633217526b4c332b733c.html",
+   "topic": "operations",
+   "us_relevant": true,
+   "summary": "CHAGEE founder Zhang Junjie, who has handed the global CEO role to co-founder Yin Dengfeng and become chairman, has acknowledged that entering the US took heavy up-front investment and that the cost of trial and error there was high. The remark appears in a profile of his step back, which calls overseas expansion the founder's biggest and costliest bet.",
+   "summary_zh": "霸王茶姬创始人张俊杰已将全球CEO一职交给联合创始人尹登峰，自己转任董事长。他坦言，进入美国市场初期投入大，试错成本高。文章将海外扩张形容为创始人押注最重、也最烧钱的一步。",
+   "note": "Sent by the owner 2026-12-04 for posting, blurb focused on the founder's US remark. Zhang's US comment is reported speech, undated, no venue. The piece also carries Q3 2026 overseas metrics (overseas GMV, store split, overseas same-store GMV) and dividend math; those are Pro material and are NOT in this public item.",
+   "added": "2026-12-04",
+   "source_id": "src_c0e4a357cb5f",
+   "id": "news_9f88f979dcd6"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
+   "chains": [
     "luckin"
    ],
    "date": "2026-11-30",
