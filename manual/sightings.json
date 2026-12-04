@@ -4635,7 +4635,12 @@
      "name": "Mesa",
      "address": "1955 W Guadalupe Rd #105, Mesa, AZ 85202",
      "confidence": "confirmed",
-     "verified_by": "Locations page + Yelp 4.5/581 (claimed), operating, 12 Nov 2026",
+     "verified_by": "Trading, per owner screenshots of 4 Dec 2026: Google listing 'Chubby Skewers Authentic Chinese BBQ | Mesa' (4.5 from 693 reviews, opens 4:30 PM, phone +1 602-759-9153) and claimed Yelp listing 'Chubby Skewers | Mesa' (4.5 from 587 reviews, 4:30 PM-2 AM, same phone). Earlier basis: Locations page + Yelp 4.5/581 (claimed), operating, 12 Nov 2026.",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-12/chubbyskewers-mesa_google_2026-12-04.webp",
+     "evidence_sha256": "8799139cc8152442c88edad5792e78c07139d65c6303582712df14f7265f4ff8",
+     "evidence_ref_2": "evidence/open-store-checks-2026-12/chubbyskewers-mesa_yelp_2026-12-04.webp",
+     "evidence_sha256_2": "0ea6852ca3aae5a751b5b93fbc7ae16f438b7f8fa0fb5d42621bf337dc76deb4",
      "lat": 33.364007,
      "lon": -111.87568
     },
