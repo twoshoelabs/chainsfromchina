@@ -11178,6 +11178,21 @@
    ]
   },
   {
+   "chain": "makkee",
+   "market": "SG",
+   "status": "present",
+   "locations": 1,
+   "locations_as_of": "2026-12",
+   "first_opened": "2026-11",
+   "precision": "month",
+   "confidence": "high",
+   "reviewed": "2026-12-04",
+   "note": "One store: 25 Neil Rd, Singapore 088816 (Chinatown, near Maxwell), signed 麦记牛奶公司 MAKKEE. Trading per the owner's Google screenshot of 4 Dec 2026 (3.8 from 33 reviews, hours posted); reported as a new opening by Eatbook (27 Nov 2026). No other Singapore store found.",
+   "sources": [
+    "https://eatbook.sg/makkee-dessert/"
+   ]
+  },
+  {
    "chain": "guoquan",
    "market": "HK",
    "status": "present",
