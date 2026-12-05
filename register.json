@@ -6175,18 +6175,20 @@
    "chain": "miniso",
    "market": "ID",
    "status": "present",
-   "locations": 357,
+   "locations": 380,
    "first_opened": "2017",
    "precision": "year",
-   "confidence": "medium",
+   "confidence": "high",
    "reviewed": "2026-12-05",
-   "note": "357 stores, attributed to the company by Branding in Asia (2 Nov 2026); MINISO's own release of 4 Nov 2026 says only 'over 300'. One of MINISO's largest overseas markets; the world's largest MINISO opened in Jakarta in Aug 2024. Entered Dec 2016. First MINISO FRIENDS at Summarecon Mall Bekasi (Aug 2026).",
+   "note": "Over 380 stores as of Jun 2026, per MINISO's own release (Jakarta, Surabaya, Bandung and more). Later figures differ: Branding in Asia attributed 357 to the company (2 Nov 2026) and MINISO's release of 4 Nov 2026 says only 'over 300'. One of MINISO's largest overseas markets; Central Park, Jakarta is what MINISO calls the world's largest MINISO LAND. Entered Dec 2016. First MINISO FRIENDS at Summarecon Mall Bekasi (Aug 2026).",
    "sources": [
+    "https://www.miniso.com/brand/news_197.html",
     "https://www.brandinginasia.com/miniso-opens-super-miniso-store-at-jakartas-pondok-indah-mall-5/",
     "https://kyodonewsprwire.jp/release/202611049408",
     "https://www.miniso.com/brand/news_204.html"
    ],
-   "locations_as_of": "2026-11"
+   "locations_as_of": "2026-06",
+   "locations_floor": true
   },
   {
    "chain": "miniso",
