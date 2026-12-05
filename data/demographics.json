@@ -1,0 +1,59 @@
+{
+ "outlets_analyzed": 1162,
+ "with_tract_asian": 1156,
+ "national_pct_asian": 6.2,
+ "asian_density": {
+  "median_tract_pct": 16.2,
+  "ge_national": 75.6,
+  "ge_2x": 57.6,
+  "ge_5x": 31.2,
+  "ge_10x": 11.9
+ },
+ "metro": {
+  "urban_pct": 99.7,
+  "in_csa_pct": 91.1,
+  "top": [
+   {
+    "name": "New York-Newark, NY-NJ-CT-PA CSA",
+    "n": 228
+   },
+   {
+    "name": "Los Angeles-Long Beach, CA CSA",
+    "n": 191
+   },
+   {
+    "name": "San Jose-San Francisco-Oakland, CA CSA",
+    "n": 94
+   },
+   {
+    "name": "Seattle-Tacoma, WA CSA",
+    "n": 44
+   },
+   {
+    "name": "Washington-Baltimore-Arlington, DC-MD-VA-WV-PA CSA",
+    "n": 42
+   },
+   {
+    "name": "Boston-Worcester-Providence, MA-RI-NH-CT CSA",
+    "n": 39
+   },
+   {
+    "name": "Dallas-Fort Worth, TX-OK CSA",
+    "n": 38
+   },
+   {
+    "name": "Chicago-Naperville, IL-IN-WI CSA",
+    "n": 38
+   }
+  ]
+ },
+ "university": {
+  "within_half_mi": 32.3,
+  "within_1mi": 48.6,
+  "within_3mi": 86.9,
+  "median_miles": 1.1
+ },
+ "generated": "2026-12-05",
+ "source": "stores.geojson (open storefronts the site counts; roboshops, announced-not-yet-open and unconfirmed sightings excluded)",
+ "method": "Each located storefront joined to public, key-free sources: tract %Asian from US Census ACS table B03002 (non-Hispanic Asian alone) via CensusReporter, metro/urban from the US Census geographies endpoint, nearest campus from the Urban Institute IPEDS directory. Aggregates only; modeled, not measured."
+}

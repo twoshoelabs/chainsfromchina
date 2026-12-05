@@ -1,0 +1,17 @@
+{
+ "generated": "2026-12-05T00:36:13.824289-05:00",
+ "last_collected": "2026-12-05",
+ "days_collected": 88,
+ "totals": {
+  "open": 674,
+  "hand": 488,
+  "announced": 33,
+  "outlets": 1162,
+  "mapped": 1162,
+  "unmapped": 0,
+  "roboshops": 106,
+  "flagships": 20,
+  "flagships_mapped": 20,
+  "flagship_chains": 9
+ }
+}
