@@ -3402,6 +3402,29 @@
    "us_since": "2026",
    "lane": "brand_flagship",
    "flagship_type": "flagship"
+  },
+  "pingsister": {
+   "name": "Ping Sister Hot Pot",
+   "name_zh": "萍姐火锅",
+   "category": "Hot pot (Chongqing)",
+   "category_zh": "火锅（重庆）",
+   "blurb": "Ping Sister (萍姐火锅) is a China-origin hotpot chain founded in Chongqing in 2021, known for traditional Chongqing-style hotpot with a handmade broth base and handmade dishes; press reports in late 2023 put it at about 190 restaurants. Its first US restaurant, signed “Pingsister Old Hotpot,” is being fitted out at 36-36 Prince St in Flushing, Queens, in the space Nan Hotpot used to occupy, and a soft opening is expected at the end of December 2026. It is not yet open, so it is not in our count.",
+   "blurb_zh": "萍姐火锅是 2021 年创立于重庆的中国火锅连锁品牌，主打手工底料、手工菜的传统重庆老火锅；据 2023 年底的媒体报道，门店约 190 家。美国首店招牌为“PINGSISTER OLD HOTPOT”，正在纽约皇后区法拉盛 Prince St 36-36 号（原楠火锅店址）装修筹备，预计 2026 年 12 月底试营业。该店尚未开业，因此暂不计入本站统计。",
+   "site_cn": null,
+   "site_us": null,
+   "photo": null,
+   "photo_credit": null,
+   "us_since": null,
+   "first_outlet": "Flushing, NY — 36-36 Prince St (coming soon)",
+   "photos": {
+    "origin": "reader",
+    "us": {
+     "file": "pingsister/us.jpg",
+     "label": "Flushing, NY",
+     "caption": "Getting ready to open: the lit 萍姐火鍋 / “Pingsister Old Hotpot” fascia at 36-36 Prince St, Flushing, with “Opening soon” (盛大开业 即将) panels in the windows, Dec 2026.",
+     "credit": "JQ, Chains From China reader"
+    }
+   }
   }
  }
 }

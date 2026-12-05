@@ -18,6 +18,29 @@
    "tier": "public",
    "status": "published",
    "chains": [
+    "pingsister"
+   ],
+   "date": "2026-12-03",
+   "lang": "zh",
+   "publisher": "Hongcan (canyin88.com)",
+   "author": "桂湘",
+   "title": "萍姐火锅美国首店落地纽约法拉盛，预计12月底试营业",
+   "title_en": "Ping Sister Hot Pot's first US store lands in Flushing, New York; soft opening expected late December",
+   "url": "https://www.canyin88.com/kuaixun/2026/1203/114677.html",
+   "topic": "entry",
+   "us_relevant": true,
+   "summary": "Ping Sister (萍姐火锅), a Chongqing hotpot chain, is preparing its first US store in Flushing, New York, with a soft opening expected at the end of December, according to restaurant-trade site Hongcan, citing the store's own Xiaohongshu account. The account has not given an address; posts online point to the Prince Street area. The menu is said to follow its China stores: handmade broth base, traditional Chongqing-style hotpot and house-made desserts. (Thanks to Chains From China reader JQ for bringing the opening and its address to our attention.)",
+   "summary_zh": "据餐饮行业媒体红餐网援引萍姐火锅纽约法拉盛店小红书账号报道，重庆火锅品牌萍姐火锅正在筹备美国首店，选址纽约法拉盛，预计12月底试营业。该账号未披露具体地址，网友发帖显示门店大概率位于法拉盛王子街一带。产品结构与国内门店相近，主打手工底料、传统重庆老火锅，并提供手作甜品。（感谢 Chains From China 读者 JQ 提供开业消息及店址。）",
+   "note": "Owner approved for the feed 2026-12-05. Ping Sister is on the watchlist, not counted; first-hand report (2026-11-24) puts it at 36-36 Prince St #106, ex-Nan Hotpot. The piece also mentions Feng Hotpot's NYC opening (already counted) and Zhu Guang Yu abroad; general market-size claims left out. Linked to the new pingsister chain page 2026-12-05; credit to reader JQ added at the owner's request.",
+   "added": "2026-12-05",
+   "source_id": "src_777fb5b52c8c",
+   "id": "news_b44382ad13e8"
+  },
+  {
+   "stream": "chain",
+   "tier": "public",
+   "status": "published",
+   "chains": [
     "chagee"
    ],
    "date": "2026-12-03",

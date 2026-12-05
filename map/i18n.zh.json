@@ -307,6 +307,8 @@
  "chain.photos.src.licbrand": "Wikimedia Commons 及 {name} 官方渠道，均注明出处",
  "chain.photos.src.brand": "{name} 官方渠道",
  "chain.photos.src.lic": "Wikimedia Commons，依所注明许可",
+ "chain.photos.src.reader": "Chains From China 读者（已注明）",
+ "chain.photos.by": "摄影：",
  "chain.photos.intro": "照片来自 {src}；与 {name} 无关联。",
  "chain.photos.there": "此处与彼处",
  "chain.photos.ph.lead": "在拍到 {name} 的真实照片之前，暂用示意插图。",

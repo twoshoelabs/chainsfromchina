@@ -2289,3 +2289,30 @@ class Insta360Adapter(Adapter):
                       " Brand Flagship: first US store, a Times Square flagship at 1515 Broadway (19 Sep"
                       " 2026). Dealers not counted. Tracked via sightings (30 Nov 2026)")
     RECHECK = ["https://www.insta360.com/support/buy-map"]
+
+
+class PingSisterAdapter(Adapter):
+    """
+    萍姐火锅 (Ping Sister / Pingjie Hot Pot, signed "PINGSISTER OLD HOTPOT") — page added 2026-12-05,
+    before any US store is counted (owner call). A China-origin Chongqing hotpot chain, night-market
+    themed (萍姐火锅·公路夜市), founded Sept 2021 at Guanyinqiao, Chongqing (founder 陈宇森; operator
+    重庆亚特餐饮发展有限公司). Press put it at ~192 stores in Dec 2023; assert no current figure.
+
+    US: its first store is in preparation at 36-36 Prince St #106, Flushing NY (the former Nan Hotpot
+    space). A reader (JQ) reported the address on 24 Nov 2026 and sent a photo on 5 Dec 2026 showing
+    the lit fascia "萍姐火鍋 PINGSISTER OLD HOTPOT" and "Opening soon" (盛大开业 即将) window panels.
+    Hongcan (canyin88.com, 3 Dec 2026), citing the store's own Xiaohongshu account, expects a soft
+    opening at the end of Dec 2026. Held as an uncertain sighting (out of the count) until it opens.
+    Do NOT conflate with 珮姐重庆火锅 Peijie (a separate Chongqing brand).
+    """
+    chain_id, name, name_zh = "pingsister", "Ping Sister Hot Pot", "萍姐火锅"
+    name_us = "Pingsister Old Hotpot"
+    aliases = ("Ping Sister", "Pingsister", "Pingsister Old Hotpot", "Ping Sister Hot Pot",
+               "Pingjie Hot Pot", "Ping Jie Hotpot", "萍姐火锅", "萍姐火鍋", "萍姐重庆火锅", "萍姐")
+    parent, format = "Ping Sister (萍姐火锅, Chongqing)", "hotpot"
+    ENABLED = False
+    BLOCKED_REASON = ("China-origin Chongqing hotpot chain (萍姐火锅 / Ping Sister; founded Chongqing 2021;"
+                      " ~192 stores per Dec 2023 press). US: first store coming soon at 36-36 Prince St,"
+                      " Flushing NY, soft opening expected late Dec 2026; NOT yet open and not counted."
+                      " Tracked via sightings (5 Dec 2026)")
+    RECHECK = ["https://www.canyin88.com/kuaixun/2026/1203/114677.html"]

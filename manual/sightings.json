@@ -5720,6 +5720,28 @@
      "opened": "2026-09-19"
     }
    ]
+  },
+  {
+   "chain": "pingsister",
+   "supplied_on": "2026-12-05",
+   "reviewed": "2026-12-05",
+   "source": "Reader report (JQ, 24 Nov 2026) + reader photo (5 Dec 2026); Hongcan canyin88.com 3 Dec 2026",
+   "scope": "Ping Sister US = 0 open. First store coming soon in Flushing NY, held out of the count until it opens (soft opening expected late Dec 2026). Page added before count on the owner's call, 5 Dec 2026.",
+   "locations": [
+    {
+     "name": "Flushing — COMING SOON",
+     "address": "36-36 Prince St #106, Flushing, NY 11354",
+     "confidence": "uncertain",
+     "verified_by": "Reader JQ's photo (5 Dec 2026): lit fascia 萍姐火鍋 PINGSISTER OLD HOTPOT and 'Opening soon' (盛大开业 即将) window panels, papered doors; neighbor sign reads 3636 Prince St. Brand's Flushing-store Xiaohongshu account (via Hongcan, 3 Dec 2026) says soft opening late Dec.",
+     "lat": 40.761332,
+     "lon": -73.832942,
+     "coord_src": "census",
+     "note": "WATCH for opening. Count when open: owner screenshot of a Google/Yelp listing showing it trading. Former Nan Hotpot space.",
+     "evidence_status": "filed",
+     "evidence_ref": "evidence/open-store-checks-2026-12/pingsister-flushing_reader-photo_2026-12-05.jpg",
+     "evidence_sha256": "b434a14488c64ee66a82d4b6acf8e4f27bfc73eb26229fabfcf8607dd790c455"
+    }
+   ]
   }
  ]
 }

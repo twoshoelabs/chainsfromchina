@@ -209,7 +209,10 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&':'&amp
 // back to the placeholder illustrations for chains that have no manifest yet.
 function photoCredit(o) {
   if (!o || (!o.credit && !o.license)) return '';
-  const who = o.credit ? `<a href="${esc(o.source || '#')}" target="_blank" rel="noopener" style="color:inherit">${esc(o.credit)}</a>` : '';
+  // A reader-contributed photo has a credit but no source page to link to → plain-text credit.
+  const who = !o.credit ? '' : o.source
+    ? `<a href="${esc(o.source)}" target="_blank" rel="noopener" style="color:inherit">${esc(o.credit)}</a>`
+    : `${t('chain.photos.by','Photo:')} ${esc(o.credit)}`;
   const lic = o.license ? `<a href="${esc(o.license_url || '#')}" target="_blank" rel="noopener" style="color:inherit">${esc(o.license)}</a>` : '';
   // Wikimedia photos carry a CC/CC0 license (author linked to the source file, license linked to the
   // deed); brand-supplied photos carry no license — just the brand, linked to its official page. We
@@ -247,11 +250,14 @@ function photosBlock(comp, m) {
     // A brand-supplied photo carries a credit but no license; the project's own author photos carry
     // neither, so test for the credit — otherwise an all-author set reads as !license and is wrongly
     // attributed to the brand's "official channel".
-    const anyLic = all.some(o => o.license), anyBrand = all.some(o => o.credit && !o.license);
+    const anyLic = all.some(o => o.license), anyBrand = ph.origin !== 'reader' && all.some(o => o.credit && !o.license);
     // origin:"author" = the China photos were shot on location by this project (not Wikimedia, not
     // the brand's channel). We still keep any public-domain Wikimedia US photo for the side-by-side,
     // so when an author set also carries a licensed photo the intro credits both sources.
-    const src = ph.origin === 'author'
+    // origin:"reader" = photos sent in by a site reader, credited by name on each photo.
+    const src = ph.origin === 'reader'
+      ? t('chain.photos.src.reader','a Chains From China reader, as credited')
+      : ph.origin === 'author'
       ? (anyLic ? t('chain.photos.src.author.lic','Chains From China, taken on location, and Wikimedia Commons, as credited')
          : anyBrand ? t('chain.photos.src.author.brand', `Chains From China, taken on location in China, and ${esc(m.name)}'s official channel, as credited`, {name:esc(m.name)})
                 : t('chain.photos.src.author','Chains From China, taken on location'))
