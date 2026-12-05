@@ -270,6 +270,7 @@
  "chain.kv.ussite": "美国官网",
  "chain.kv.cnsite": "中国官网",
  "chain.kv.untested": "（未验证）",
+ "chain.kv.site": "官网",
  "chain.sec.bystate": "按州",
  "chain.sec.abroad": "海外",
  "chain.sec.neighbors": "邻近门店",

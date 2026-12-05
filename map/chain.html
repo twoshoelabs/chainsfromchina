@@ -524,6 +524,7 @@ const STATE_NAMES = { AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'Ca
       `<dl class="kv">` +
         (comp.first_outlet ? `<dt>${t('chain.kv.first','First US store')}</dt><dd>${esc(comp.first_outlet)}</dd>` : '') +
         (comp.site_us ? `<dt>${t('chain.kv.ussite','US site')}</dt><dd><a href="${esc(comp.site_us)}" target="_blank" rel="noopener">${esc(comp.site_us.replace(/^https?:\/\//,''))}</a></dd>` : '') +
+        (comp.site_global ? `<dt>${t('chain.kv.site','Website')}</dt><dd><a href="${esc(comp.site_global)}" target="_blank" rel="noopener">${esc(comp.site_global.replace(/^https?:\/\//,''))}</a></dd>` : '') +
         (comp.site_cn ? `<dt>${t('chain.kv.cnsite','Site in China')}</dt><dd><a href="${esc(comp.site_cn)}" target="_blank" rel="noopener">${esc(comp.site_cn.replace(/^https?:\/\//,''))}</a> <span style="color:var(--faint)">${t('chain.kv.untested','(untested)')}</span></dd>` : '') +
       `</dl></section>` : '') +
     listingSec +

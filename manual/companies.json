@@ -1878,7 +1878,8 @@
    "blurb": "A Hangzhou designer-fashion house, listed in Hong Kong, that runs a family of in-house women's and lifestyle labels — JNBY, Croquis, less, jnby by JNBY and Pomme de terre — across roughly 2,100 stores, almost all in China. In the United States its stores trade as “AGoodFun”, run by a local licensee, with locations in San Francisco and Seattle; earlier stores in Bellevue and SoHo, New York have closed.",
    "us_since": "2015",
    "first_outlet": "Seattle, WA — 600 Pine St (Pacific Place), as AGoodFun",
-   "site_cn": "https://www.jnby.com/",
+   "site_cn": null,
+   "site_global": "https://www.jnby.com/",
    "site_us": null,
    "photo": null,
    "photo_credit": null,
@@ -1898,7 +1899,7 @@
       "label_zh": "上海"
      },
      {
-      "file": "jnby/g2.jpg?v=3",
+      "file": "jnby/g2.jpg?v=4",
       "caption": "Autumn-winter looks on the forms — a deconstructed scarf-jacket and a cropped down puffer.",
       "label": "Shanghai",
       "label_zh": "上海"
