@@ -33,12 +33,12 @@
       "note": "Complete US set as of 27 Sep 2026: San Mateo, Santa Clara (Valley Fair), Arcadia, Flushing. The earlier '5' double-counted Arcadia and 'LA' (the same store)."
     },
     "yangs": {
-      "us": 2,
-      "us_text": "~1-3, shrinking",
-      "confidence": "low",
-      "as_of": "2026-09",
-      "source": "Yelp (many listed CLOSED)",
-      "note": "chain in retreat; most US stores have closed"
+      "us": 0,
+      "us_text": "0 (exited)",
+      "confidence": "high",
+      "as_of": "2026-12",
+      "source": "Owner hand-checks of Google/Yelp listings; closings record",
+      "note": "EXITED the US: all known US restaurants closed; last (Tustin) reconfirmed 5 Dec 2026."
     },
     "nayuki": {
       "us": 10,

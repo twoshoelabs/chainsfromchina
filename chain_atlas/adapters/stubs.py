@@ -46,6 +46,13 @@ class HeyteaAdapter(Adapter):
 
 class YangsAdapter(Adapter):
     """
+    *** US EXIT, 5 DEC 2026: NOT REGISTERED. *** Every known US restaurant has closed: Flushing NY
+    (37-11 Prince St), Anaheim (Google permanently closed, 5 Oct 2026), Santa Ana (replaced by
+    Little Pan, 2 Nov 2026), Culver City and Cupertino (Yelp closed, Sep 2026) and finally the first
+    store, Tustin (13824 Red Hill Ave, rebranded "Chuan by Yangs", Google permanently closed, owner
+    screenshots 5 Dec 2026). Owner ruling: record the exit, drop it from the count and from the
+    chain pages. The history below is kept for a possible re-entry.
+
     Yang's Braised Chicken Rice (杨铭宇黄焖鸡) — trading in the US since September 2017.
 
     In the archive because it is HERE, not because it is easy. It opened in Tustin, California in
@@ -97,7 +104,7 @@ class YangsAdapter(Adapter):
     chain_id, name, name_zh = "yangs", "Yang's Braised Chicken Rice", "杨铭宇黄焖鸡"
     parent, format = "Yang's Braised Chicken Rice", "restaurant"
     ENABLED = False
-    BLOCKED_REASON = ("trading in the US since 2017; yangschicken.ca serves browsers and hangs on"
+    BLOCKED_REASON = ("EXITED the US (Dec 2026); was trading in the US since 2017; yangschicken.ca serves browsers and hangs on"
                       " programmatic clients — verified from the operator's own terminal"
                       " (21 Sep 2026)")
     RECHECK = ["https://yangschicken.ca/"]
@@ -942,6 +949,11 @@ class ZhengxinAdapter(Adapter):
 
 class HiBakeAdapter(Adapter):
     """
+    *** US EXIT, 5 DEC 2026: NOT REGISTERED. *** Its only US outlet, 235 N Canon Dr, Beverly Hills,
+    stopped trading in Oct 2026 (Yelp review: found closed 16 Oct 2026, no signage) and Google showed it
+    TEMPORARILY CLOSED with no hours on 25 Nov 2026. Owner ruling 5 Dec 2026: record as exited, drop
+    from the count and the chain pages. Re-register if it is seen trading again.
+
     Hi Bake (嗨呗可) — added 2026-10-04. A premium handmade-bakery chain founded in Chengdu in 2012
     (~50 stores, all in Chengdu — IFS, 天府大悦城, 环贸ICD, etc.; a leading Southwest-China bakery).
     Mixed lineage that the Chains tab should note: the founder comes from a Taiwanese baking family

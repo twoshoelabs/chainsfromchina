@@ -520,11 +520,11 @@
    "name": "Yang's Braised Chicken Rice",
    "name_zh": "杨铭宇黄焖鸡",
    "format": "restaurant",
-   "global": "6,000+ locations, overwhelmingly in China; abroad since 2017",
+   "global": "6,000+ locations, overwhelmingly in China; abroad since 2017. US: entered Sept 2017 (Tustin CA) and has since fully EXITED — every known US restaurant has closed (Tustin, Santa Ana, Anaheim, Culver City, Cupertino CA; Flushing NY), the last confirmed Dec 2026. Still trading in Japan and Indonesia among other markets.",
    "operating_model": "franchise",
    "franchise_available_us": 1,
    "fdd_available": 1,
-   "franchise_note": "Yang's Braised Chicken Rice USA — franchising in the US since ~2018; registered US FDD; ~$35K fee, 6% royalty + 2% marketing, ~$258K-538K total. Actively franchising in CA."
+   "franchise_note": "Yang's Braised Chicken Rice USA franchised in the US from ~2018 (registered US FDD; ~$35K fee, 6% royalty + 2% marketing, ~$258K-538K total). No US restaurant remains open as of Dec 2026."
   },
   "taier": {
    "name": "Tai Er",
@@ -2904,6 +2904,23 @@
    ],
    "franchise_available_us": 0,
    "fdd_available": 0
+  },
+  "hibake": {
+   "name": "Hi Bake",
+   "name_zh": "嗨呗可",
+   "name_intl": "Hi Bake",
+   "aliases": [
+    "Hibake",
+    "HiBAKE",
+    "嗨呗可",
+    "嗨唄可"
+   ],
+   "format": "bakery",
+   "global": "China-origin handmade-bakery chain founded 2012 in Chengdu (~50 stores, all in Chengdu); founder from a Taiwanese baking family and a Hong Kong investor (Champs), but the brand was created and is run in China. Its first overseas store opened Aug 2025 in Beverly Hills CA with US licensee Chubby Group; it stopped trading in Oct 2026, so Hi Bake has EXITED the US. No other market abroad found.",
+   "operating_model": "license",
+   "franchise_available_us": 0,
+   "fdd_available": 0,
+   "franchise_note": "US store run by licensee Chubby Group (Aug 2025 to Oct 2026). No current US presence or FDD."
   }
  },
  "entries": [

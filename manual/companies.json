@@ -882,13 +882,14 @@
    "name": "Yang's Braised Chicken Rice",
    "name_zh": "杨铭宇黄焖鸡",
    "category": "Chinese restaurant",
-   "blurb": "A braised-chicken-over-rice brand that was one of the earliest Chinese chains in America, trading since 2017, but is now in retreat, with most of its US restaurants closed. We include it because it is here, and because tracking a chain that opens and then quietly closes is part of the point of a daily count.",
+   "blurb": "A braised-chicken-over-rice brand that was one of the earliest China-origin chains in America, opening in Tustin, California, in September 2017 and franchising across the state. Every known US restaurant has since closed, the last of them in Tustin, so it has exited the US.",
    "site_cn": null,
    "site_us": "https://yangsbraisedtogo.com/",
    "photo": "img/yangs.jpg",
    "photo_credit": null,
    "us_since": "September 2017",
-   "first_outlet": "Tustin, CA — 13824 Red Hill Ave"
+   "first_outlet": "Tustin, CA — 13824 Red Hill Ave (since closed)",
+   "us_exited": "2026-12"
   },
   "zhangliang": {
    "name": "Zhang Liang Malatang",
@@ -2584,7 +2585,8 @@
    "name": "Hi Bake",
    "us_since": "Aug 2025",
    "us_since_note": "First overseas store Aug 2025 (Beverly Hills), per Chinese trade press.",
-   "first_outlet": "Beverly Hills, CA — 235 N Canon Dr"
+   "first_outlet": "Beverly Hills, CA — 235 N Canon Dr (since closed)",
+   "us_exited": "2026-12"
   },
   "yogost": {
    "name": "Hey! I am Yogost",

@@ -257,14 +257,6 @@
    ]
   },
   {
-   "chain": "yangs",
-   "supplied_on": "2026-09-21",
-   "reviewed": "2026-11-25",
-   "source": "Yang's own store page (yangschicken.ca), supplied by the project operator",
-   "scope": "No counted US store. Yang's first US restaurant, in Tustin CA (13824 Red Hill Ave, opened Sept 2017), was the only one held here and has closed. Yang's is separately attested across other California restaurants plus Australia, Japan and Singapore, none verified by this project; this is not a roster.",
-   "locations": []
-  },
-  {
    "chain": "chabaidao",
    "supplied_on": "2026-09-21",
    "reviewed": "2026-10-18",
@@ -2354,23 +2346,6 @@
      "verified_by": "Visited on site by the Chains From China project, 7 Nov 2026 (open; Zhengxin Chicken Steak counter, 'Boston Flagship Store' brand board and menu photographed). Inside the Novo Marketplace food hall, 122 Brighton Ave #2, Allston (Boston) MA.",
      "lat": 42.352768,
      "lon": -71.13107
-    }
-   ]
-  },
-  {
-   "chain": "hibake",
-   "supplied_on": "2026-10-04",
-   "reviewed": "2026-11-25",
-   "source": "Chinese trade press (赢商网/CEO品牌观察, 23 Sep 2025) + operator verification of the Google listing (4 Oct 2026).",
-   "scope": "Hi Bake (嗨呗可), a Chengdu handmade-bakery chain (~50 stores, all in Chengdu), opened its first overseas store Aug 2025 in Beverly Hills, run with US licensee Chubby Group. That store, its only US outlet, appears closed as of Nov 2026 (Google: temporarily closed) and is held out of the count, so the chain currently has no counted US outlet. Tracked via sightings.",
-   "locations": [
-    {
-     "name": "Beverly Hills (235 N Canon Dr) (temp closed)",
-     "address": "235 N Canon Dr, Beverly Hills, CA 90210",
-     "confidence": "uncertain",
-     "verified_by": "Google listing 'Hibake | Asian Fusion Bakery' (3.9 / 61 reviews) shows TEMPORARILY CLOSED with no hours posted, hand-observed 2026-11-25 (owner screenshot). Yelp's newest review (17 Oct 2026) reports finding it closed on 16 Oct 2026 with no signage or explanation. It did trade; held out of the count until it is seen trading again. Earlier basis, now superseded: Chinese trade press (Aug 2025 opening) + Google/Infatuation listings; US store via Chubby Group (4 Oct 2026)",
-     "lat": 34.068292,
-     "lon": -118.398646
     }
    ]
   },

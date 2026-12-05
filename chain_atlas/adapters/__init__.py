@@ -29,7 +29,7 @@ from .happylamb import HappyLambAdapter
 from .aunteajenny import AunteaJennyAdapter
 from .mollytea import MollyTeaAdapter
 from .moge import MogeTeeAdapter
-from .stubs import (HeyteaAdapter, CottiAdapter, YangsAdapter,
+from .stubs import (HeyteaAdapter, CottiAdapter,
                     TaiErAdapter, ChaPandaAdapter, NaixueAdapter, JueweiAdapter,
                     YangguofuAdapter, FishWithYouAdapter, ZhangliangAdapter, ChahaloAdapter,
                     LelechaAdapter, NonggengjiAdapter, BaosPastryAdapter, TopToyAdapter,
@@ -37,7 +37,7 @@ from .stubs import (HeyteaAdapter, CottiAdapter, YangsAdapter,
                     XibeiAdapter, GrandmasHomeAdapter, XijiadeAdapter, MalubianbianAdapter,
                     FeidachuAdapter, DalongyiAdapter, ShuyiAdapter, MoreYogurtAdapter,
                     AntaAdapter, UrbanRevivoAdapter, JnbyAdapter, MeilleurMomentAdapter,
-                    WallaceAdapter, ZhengxinAdapter, HiBakeAdapter, BingzAdapter, TeapulseAdapter,
+                    WallaceAdapter, ZhengxinAdapter, BingzAdapter, TeapulseAdapter,
                     MakkeeAdapter, DusuAdapter, NanshanAdapter, JuqiAdapter, LeebaiAdapter, QuanjudeAdapter, MamaxitaAdapter, ShanchengLameiziAdapter,
                     BingxueAdapter, WalaidaAdapter, JibeichuanAdapter, BabakehouseAdapter,
                     ChicjocAdapter, DreameAdapter, ShowminihotpotAdapter, RolifeAdapter,
@@ -63,7 +63,9 @@ REGISTRY: list[Adapter] = [
     PopMartUSAdapter(), # validated live 21 Sep 2026; 182 US stores from the app API
     HeyteaAdapter(),    # blocked — see stubs.py
     CottiAdapter(),     # blocked — see stubs.py
-    YangsAdapter(),     # in the US since 2017, no locator found — see stubs.py
+    # YangsAdapter() removed 2026-12-05: Yang's Braised Chicken Rice EXITED the US (all known US
+    # restaurants closed; last, Tustin, reconfirmed 5 Dec 2026). Recorded in pro/closings.json and the
+    # Global register; class kept in stubs.py as history. Re-register only if it re-enters the US.
     TaiErAdapter(),     # in the US, parent discloses counts — see stubs.py
     ChaPandaAdapter(),  # entered the US Aug 2025 — see stubs.py
     NaixueAdapter(),    # US entry reported — see stubs.py
@@ -94,7 +96,8 @@ REGISTRY: list[Adapter] = [
     MeilleurMomentAdapter(), # womenswear 伊芙丽 / Meilleur Moment; SoHo NYC — see stubs.py
     WallaceAdapter(), # fast food 华莱士 / Wallace Chicken; Walnut + West Covina CA — see stubs.py
     ZhengxinAdapter(), # fried chicken 正新鸡排 / Zhengxin Chicken Steak; CA + NYC — see stubs.py
-    HiBakeAdapter(), # bakery 嗨呗可 / Hi Bake (Chengdu); Beverly Hills via Chubby Group — see stubs.py
+    # HiBakeAdapter() removed 2026-12-05: Hi Bake EXITED the US (its only store, Beverly Hills, closed);
+    # recorded in pro/closings.json + the register declaration; class kept in stubs.py as history.
     BingzAdapter(), # roujiamo fast food 西少爷 / Bingz Crispy 'Wich (Beijing); San Gabriel CA — see stubs.py
     TeapulseAdapter(), # grass-jelly tea 悸动烧仙草 / Teapulse (Shanghai); ~7 NYC outlets, Wix locator — see stubs.py
     MakkeeAdapter(), # dessert soups 麦记牛奶 / Makkee Dessert (Huzhou); CA/NY/WA, Chowbus only — see stubs.py
