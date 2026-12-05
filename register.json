@@ -3274,18 +3274,19 @@
    "chain": "miniso",
    "market": "HK",
    "status": "present",
-   "locations": 17,
+   "locations": 18,
    "first_opened": null,
    "precision": null,
    "confidence": "high",
-   "reviewed": "2026-10-18",
-   "note": "17 open HK stores, hand-counted from Google operating listings Oct 2026 (floor): Causeway Bay, isquare (TST), Queensway Plaza (Admiralty), Sheung Wan, MOKO (Mong Kok), Tsing Yi, Tseung Kwan O, Tsuen Wan, V Walk (Sham Shui Po), Yau Ma Tei, Mei Foo MTR, 形點 II (Yuen Long), Fanling, 秀茂坪 (Kwun Tong), Plaza Hollywood (Diamond Hill), Sheung Shui, Ma On Shan. None marked closed.",
+   "reviewed": "2026-12-05",
+   "note": "18 open HK stores (floor). 17 hand-counted from Google operating listings Oct 2026: Causeway Bay, isquare (TST), Queensway Plaza (Admiralty), Sheung Wan, MOKO (Mong Kok), Tsing Yi, Tseung Kwan O, Tsuen Wan, V Walk (Sham Shui Po), Yau Ma Tei, Mei Foo MTR, 形點 II (Yuen Long), Fanling, 秀茂坪 (Kwun Tong), Plaza Hollywood (Diamond Hill), Sheung Shui, Ma On Shan. None marked closed. The 18th is a MINISO FRIENDS at AIRSIDE (Kai Tak), opened Nov 2026; the Causeway Bay store is to reopen as a MINISO FRIENDS after renovation.",
    "sources": [
     "https://insideretail.asia/2024/01/24/miniso-opens-its-largest-flagship-store-in-hong-kong/",
     "https://insideretail.asia/2025/04/28/miniso-opens-flagship-store-in-hong-kongs-causeway-bay/",
-    "Google listings (MINISO 名創優品, 17 open HK stores, hand-counted Oct 2026)"
+    "Google listings (MINISO 名創優品, 17 open HK stores, hand-counted Oct 2026)",
+    "https://marketech-apac.com/miniso-friends-brings-theme-park-style-retail-to-airside-with-yoyo-chouchou-and-global-ip/"
    ],
-   "locations_as_of": "2026-10"
+   "locations_as_of": "2026-12"
   },
   {
    "chain": "popmart",
@@ -3587,11 +3588,12 @@
    "first_opened": null,
    "precision": null,
    "confidence": "high",
-   "reviewed": "2026-11-30",
-   "note": "61 stores on MINISO Australia's own store locator (read 30 Nov 2026): New South Wales 28, Victoria 19, Queensland 7, South Australia 4, Western Australia 2, ACT 1. Its own site says '60+'. Operated by Miniso Winky Australia Pty Ltd. The first Australian MINISO LAND opened at Westfield Chatswood in Nov 2025.",
+   "reviewed": "2026-12-05",
+   "note": "61 stores on MINISO Australia's own store locator (read 30 Nov 2026): New South Wales 28, Victoria 19, Queensland 7, South Australia 4, Western Australia 2, ACT 1. Its own site says '60+'. Operated by Miniso Winky Australia Pty Ltd. The first Australian MINISO LAND opened at Westfield Chatswood in Nov 2025. The first MINISO FRIENDS opened at Melbourne Central in Jun 2026.",
    "sources": [
     "https://miniso-au.com/find-our-store/",
-    "https://miniso-au.com/our-story/"
+    "https://miniso-au.com/our-story/",
+    "https://www.miniso.com/brand/news_196.html"
    ],
    "locations_as_of": "2026-11"
   },
@@ -3617,14 +3619,15 @@
    "first_opened": "2017-04",
    "precision": "month",
    "confidence": "high",
-   "reviewed": "2026-11-30",
+   "reviewed": "2026-12-05",
    "sources": [
     "https://miniso-ca.com",
     "https://www.closeby.co/embed/dc22544199a715dc98a71183b8644462",
-    "https://retail-insider.com/retail-insider/2017/05/miniso-2/"
+    "https://retail-insider.com/retail-insider/2017/05/miniso-2/",
+    "https://retail-insider.com/retail-insider/2026/12/miniso-opens-first-toronto-miniso-land-store-at-cf-toronto-eaton-centre/"
    ],
    "locations_as_of": "2026-11",
-   "note": "132 locations on MINISO Canada's own store locator (read 30 Nov 2026): Ontario 52, Quebec 28, British Columbia 25, Alberta 15, and the rest across Manitoba, New Brunswick, Saskatchewan and Nova Scotia. The list does not separate store formats. First store Apr 2017 on West Broadway, Vancouver; a franchise model under Miniso Lifestyle Canada."
+   "note": "132 locations on MINISO Canada's own store locator (read 30 Nov 2026): Ontario 52, Quebec 28, British Columbia 25, Alberta 15, and the rest across Manitoba, New Brunswick, Saskatchewan and Nova Scotia. The list does not separate store formats. First store Apr 2017 on West Broadway, Vancouver; a franchise model under Miniso Lifestyle Canada. Larger formats: MINISO LAND at West Edmonton Mall (Nov 2025) and Toronto Eaton Centre (Nov 2026); SUPER MINISO in Mississauga, Winnipeg and Montréal."
   },
   {
    "chain": "miniso",
@@ -6067,12 +6070,13 @@
    "first_opened": "2016",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-12-01",
+   "reviewed": "2026-12-05",
    "note": "The Venetian Macao's shop directory, read 1 Dec 2026, lists 'MINISO LAND & TOP TOY' at Shop 878, Level 3; the company's release says Macau's first MINISO LAND opened there on 18 July 2026 and calls it the brand's largest store in Macau, which implies others. MINISO publishes no Macau store list and the street shops could not be confirmed from a citable source, so one is only a floor; the 2016 entry year is carried over from the register, not re-checked.",
    "sources": [
     "https://www.venetianmacao.com/shopping/shoppes/lifestyle-children-gift-specialty-store/miniso-land.html",
     "https://www.prnewswire.com/apac/zh/news-releases/miniso-landip-302835104.html",
-    "https://insideretail.asia/2026/07/23/miniso-opens-first-miniso-land-in-macau/"
+    "https://insideretail.asia/2026/07/23/miniso-opens-first-miniso-land-in-macau/",
+    "https://www.miniso.com/brand/news_201.html"
    ],
    "locations_as_of": "2026-12",
    "locations_floor": true
@@ -6126,13 +6130,14 @@
    "market": "VN",
    "status": "present",
    "locations": 80,
-   "first_opened": "2014",
+   "first_opened": "2016",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "80+ stores across ~30 provinces.",
+   "reviewed": "2026-12-05",
+   "note": "80+ stores across ~30 provinces. Entered 2016 per MINISO; its first MINISO FRIENDS opened at Van Hanh Mall, Ho Chi Minh City, on 25 Apr 2026 for its 10th anniversary in Vietnam.",
    "sources": [
-    "https://www.miniso.com/"
+    "https://www.miniso.com/",
+    "https://www.miniso.com/brand/news_191.html"
    ],
    "locations_as_of": "2026-06"
   },
@@ -6144,10 +6149,11 @@
    "first_opened": "2016",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Dozens of stores; Bangkok Siam Square flagship (2025) and a MINISO LAND (Oct 2025).",
+   "reviewed": "2026-12-05",
+   "note": "Dozens of stores, in Bangkok and in Chiang Mai, Pattaya, Phuket, Hat Yai, Khon Kaen and Nakhon Ratchasima. First MINISO LAND at Siam Square (Oct 2025), a second at CentralWorld (Nov 2026).",
    "sources": [
-    "https://www.miniso.com/"
+    "https://www.miniso.com/",
+    "https://insideretail.asia/2026/11/11/miniso-expands-its-land-concept-in-thailand/"
    ]
   },
   {
@@ -6158,10 +6164,11 @@
    "first_opened": "2017",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-09-29",
-   "note": "Multiple stores; first MINISO LAND at Sunway Pyramid (Feb 2026).",
+   "reviewed": "2026-12-05",
+   "note": "Multiple stores; first MINISO LAND at Sunway Pyramid, Selangor (28 Feb 2026).",
    "sources": [
-    "https://www.miniso.com/"
+    "https://www.miniso.com/",
+    "https://www.prnewswire.com/apac/news-releases/miniso-debuts-malaysias-first-miniso-land-advancing-its-global-ipdriven-retail-strategy-302702529.html"
    ]
   },
   {
@@ -6172,11 +6179,12 @@
    "first_opened": "2017",
    "precision": "year",
    "confidence": "medium",
-   "reviewed": "2026-11-30",
-   "note": "357 stores, attributed to the company by Branding in Asia (2 Nov 2026); MINISO's own release of 4 Nov 2026 says only 'over 300'. One of MINISO's largest overseas markets; the world's largest MINISO opened in Jakarta in Aug 2024. Entered Dec 2016.",
+   "reviewed": "2026-12-05",
+   "note": "357 stores, attributed to the company by Branding in Asia (2 Nov 2026); MINISO's own release of 4 Nov 2026 says only 'over 300'. One of MINISO's largest overseas markets; the world's largest MINISO opened in Jakarta in Aug 2024. Entered Dec 2016. First MINISO FRIENDS at Summarecon Mall Bekasi (Aug 2026).",
    "sources": [
     "https://www.brandinginasia.com/miniso-opens-super-miniso-store-at-jakartas-pondok-indah-mall-5/",
-    "https://kyodonewsprwire.jp/release/202611049408"
+    "https://kyodonewsprwire.jp/release/202611049408",
+    "https://www.miniso.com/brand/news_204.html"
    ],
    "locations_as_of": "2026-11"
   },
@@ -10289,11 +10297,12 @@
    "first_opened": "2025",
    "precision": "year",
    "confidence": "high",
-   "reviewed": "2026-10-05",
-   "note": "First Polish store a Collectible Toy Store at Warsaw's Złote Tarasy (Złota 59) in Aug 2025, followed by a full flagship at the same mall (opened 19 Dec); also open in Kraków. First-party store list on MINISO's site.",
+   "reviewed": "2026-12-05",
+   "note": "First Polish store a Collectible Toy Store at Warsaw's Złote Tarasy (Złota 59) in Aug 2025, followed by a full flagship at the same mall (opened 19 Dec); a Kraków pop-up at Galeria Krakowska ran 1–31 Aug 2026 (not a store). First-party store list on MINISO's site.",
    "sources": [
     "https://www.miniso.com/brand/news_181.html",
-    "https://www.licenseglobal.com/retail-news-trends/miniso-opens-poland-s-first-collectible-toy-store"
+    "https://www.licenseglobal.com/retail-news-trends/miniso-opens-poland-s-first-collectible-toy-store",
+    "https://www.miniso.com/brand/news_203.html"
    ]
   },
   {
