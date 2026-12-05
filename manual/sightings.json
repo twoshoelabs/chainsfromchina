@@ -2372,9 +2372,9 @@
   {
    "chain": "teapulse",
    "supplied_on": "2026-10-06",
-   "reviewed": "2026-10-06",
-   "source": "Google listings (addresses + operating hours/reviews) + brand press (悸动烧仙草 overseas news; amNY, citybiz). teapulseusa.com/locations is a dynamic Wix widget with no readable feed, so collected by hand.",
-   "scope": "Known US Teapulse (悸动烧仙草 / 'Jidong') outlets — the US brand of a Shanghai new-tea/grass-jelly chain. All in the New York City area; first US store Flushing ~2022, with a Manhattan expansion through 2026. Not a complete roster (more Manhattan openings announced).",
+   "reviewed": "2026-12-05",
+   "source": "Teapulse's own store list, https://www.teapulseusa.com/locations (read 5 Dec 2026: 10 US stores, all matching), plus Google listings (addresses, operating hours/reviews) and brand press (悸动烧仙草 overseas news; amNY, citybiz).",
+   "scope": "Known US Teapulse (悸动烧仙草 / 'Jidong') outlets, the US brand of a Shanghai new-tea/grass-jelly chain. All in the New York City area; first US store Flushing ~2022, with a Manhattan expansion through 2026. Reconciled 5 Dec 2026 against the brand's own locations page, which lists exactly these 10 stores (Flushing, Bayside, Doyers St, Canal St, Fresh Meadows, Madison Square Park, Koreatown, Bryant Park, Central Park, Sunset Park).",
    "locations": [
     {
      "name": "Flushing (Prince St)",
